@@ -159,7 +159,7 @@
   }
   function evidenceKind(label) {
     if (/引き継|既存|旧記録|過去/.test(label)) return 'archive';
-    if (/待ち|未確認|候補/.test(label)) return 'pending';
+    if (/待ち|未確認|候補|未照合/.test(label)) return 'pending';
     return 'checked';
   }
   function relationLabel(type) {
@@ -188,6 +188,9 @@
     const heading = element('h3', '', record.title || 'タイトル未設定');
     heading.id = headingId;
     card.append(meta, heading, element('p', 'record-summary', record.summary || '概要を整理しています。'));
+    if (['mirror_saved_only', 'no_matching_saved_x_body'].includes(record.source_review?.route)) {
+      card.append(element('p', 'source-review', record.source_review.text));
+    }
     if (record.version_notice) {
       const notice = element('aside', 'record-version');
       notice.append(element('strong', '', record.version_notice.label || '水運搬のバージョンに注意'));
@@ -233,14 +236,36 @@
     const primary = link(primaryLabel, primaryUrl, 'source-link');
     if (primary) bottom.append(primary);
     card.append(bottom);
+    const contact = element('a', 'record-contact', 'この記録の訂正・掲載取り下げ');
+    contact.href = '#contact';
+    contact.addEventListener('click', () => {
+      const target = byId('contact-record');
+      if (target) { target.textContent = `対象：${record.title}（${record.id}）`; target.hidden = false; }
+      const issue = document.querySelector('#contact a[href*="issues/new"]');
+      if (issue) {
+        const url = new URL('https://github.com/Bashii1646/pokopia-circuit-atlas/issues/new');
+        url.searchParams.set('template', 'correction.yml');
+        url.searchParams.set('title', `訂正・取り下げ：${record.title}`);
+        url.searchParams.set('record', `${record.id}\n${record.source_url}`);
+        issue.href = url.href;
+      }
+    });
+    card.append(contact);
 
     const secondaryUrls = [...new Set(list(record.source_urls).map(safeUrl).filter((url) => url && url !== primaryUrl))];
     if (record._scope || record._notes.length || record._relations.length || secondaryUrls.length) {
       const details = element('details', 'record-details');
       details.append(element('summary', '', '条件・確認した範囲'));
       const content = element('div', 'record-detail-content');
+      if (record.source_review) {
+        content.append(element('span', 'detail-label', '保存資料の追加点検（2026年12月14日）'));
+        content.append(element('p', '', `今回の原文照合：${record.source_review.original_comparison}`));
+        content.append(element('p', '', record.source_review.text));
+        content.append(element('p', '', '取得方法の許諾・規約適合、第三者素材の再配布許諾は未確認です。本文の保存や内容の照合とは区別しています。'));
+        content.append(link('出典と取得方法の扱い', 'https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/RIGHTS.md'));
+      }
       if (record._scope) {
-        content.append(element('span', 'detail-label', '確認した範囲'));
+        content.append(element('span', 'detail-label', 'これまでの調査で確認した範囲'));
         content.append(element('p', '', record._scope));
       }
       if (record._notes.length) {

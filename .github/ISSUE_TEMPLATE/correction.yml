@@ -1,0 +1,29 @@
+name: 訂正・掲載取り下げ
+description: 掲載内容・出典の訂正、掲載取り下げの連絡
+title: "訂正・取り下げ："
+body:
+  - type: markdown
+    attributes:
+      value: "このIssueは公開されます。住所・電話番号・身分証や非公開の事情は記入しないでください。GitHubを使わない場合はXの@Bashii1646へご連絡ください。"
+  - type: dropdown
+    id: request
+    attributes:
+      label: 希望する対応
+      options:
+        - 訂正
+        - 掲載取り下げ
+        - 出典・作者の記載について
+    validations:
+      required: true
+  - type: textarea
+    id: record
+    attributes:
+      label: 対象の記録・原投稿
+      description: 資料URLまたは記録ID、原投稿URLをご記入ください。
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 対応してほしい内容
+      description: 公開して差し支えない範囲で構いません。個人情報や証明書は不要です。

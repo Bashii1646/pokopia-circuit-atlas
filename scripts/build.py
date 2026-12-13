@@ -3,16 +3,19 @@ from pathlib import Path
 import collections
 import json
 import re
+from review_policy import apply as apply_reviews
 
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
 records=d['records']
+apply_reviews(records)
 notice_path=ROOT/'data/water-version-notices.json'
 if notice_path.exists():
     policy=json.loads(notice_path.read_text(encoding='utf-8'))
     missing=set(policy['records'])-{r['id'] for r in records}
     if missing: raise ValueError('Unknown water-version record IDs: '+str(sorted(missing)))
     for record in records:
+        record.pop('version_notice',None)
         if record['id'] in policy['records']:
             record['version_notice']={**policy['default_notice'],**policy['records'][record['id']]}
     (ROOT/'data/records.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -34,11 +37,15 @@ def card(r):
         notice=r['version_notice']
         version=notice.get('version_status_label') or ('使用Ver：'+notice['used_version'] if notice.get('used_version') else '使用Ver未確認')
         out.append('> **'+notice['label']+'**\n>\n> '+notice['text']+'\n>\n> '+version+' · [バージョンの注意点](../guide/water-versions.md)')
+    if r.get('source_review'):
+        out.append('確認経路：'+r['source_review']['text']+' [出典・取得方法の扱い](../RIGHTS.md)')
+        out.append('今回の原文照合：'+r['source_review']['original_comparison'])
     extras=[u for u in r['source_urls'] if u!=r['source_url']]
     if extras: out.append('補足・続き：'+' / '.join(f'[出典{i+2}]({u})' for i,u in enumerate(extras)))
     if r['relations']: out.append('関連：\n\n'+'\n'.join(f'- [{x["type"]}]({x["url"]})：{x.get("note","")}' for x in r['relations']))
     if r['notes']: out.append('読み方・条件：\n\n'+'\n'.join('- '+s for s in r['notes']))
-    out.append('<details>\n<summary>確認した範囲</summary>\n\n'+r['review_scope']+'\n\n</details>')
+    out.append('<details>\n<summary>これまでの確認範囲</summary>\n\n'+r['review_scope']+'\n\n</details>')
+    out.append('[この記録の訂正・掲載取り下げ](../CONTACT.md)（記録ID：'+r['id']+'）')
     return '\n\n'.join(out)
 
 months=collections.defaultdict(list)

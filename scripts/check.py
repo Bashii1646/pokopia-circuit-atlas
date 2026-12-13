@@ -41,6 +41,35 @@ for p in ROOT.glob('**/*.md'):
                 require('id="'+fragment+'"' in destination,str(p.relative_to(ROOT))+': missing anchor '+target)
 require(d['meta']['record_count']==len(rs),'record_count mismatch')
 require(d['meta']['collection_counts']==dict(Counter(r['record_kind'] for r in rs)),'collection_counts mismatch')
+audit=json.loads((ROOT/'data/source-audit.json').read_text(encoding='utf-8'))
+audited={r['id']:r for r in audit['records']}
+require(len(audit['records'])==len(rs) and set(audited)=={r['id'] for r in rs},'Source audit must cover every record exactly once')
+require(audit['record_count']==len(rs),'Source audit record count mismatch')
+require(all(x.get('editorial_review',{}).get('text_fields_read') for x in audit['records']),'Some records have not received editorial text review')
+require(sum(x['editorial_review']['original_comparison']=='未照合' for x in audit['records'])==audit['editorial_review']['no_original_text_matched_count'],'Unmatched source count mismatch')
+overrides=json.loads((ROOT/'data/editorial-overrides.json').read_text(encoding='utf-8'))['records']
+require(len(overrides)==audit['editorial_review']['editorially_changed_records'],'Editorial correction record count mismatch')
+require(sum(len(v) for v in overrides.values())==audit['editorial_review']['changed_fields'],'Editorial correction field count mismatch')
+for r in rs:
+    narrative=json.dumps({k:r[k] for k in ['title','summary','review_scope','notes','relations']},ensure_ascii=False)
+    require('research/' not in narrative,r['id']+': private evidence path offered to public readers')
+policy=json.loads((ROOT/'data/water-version-notices.json').read_text(encoding='utf-8'))
+for r in rs:
+    require(r.get('source_review')==audited.get(r['id'],{}).get('source_review'),r['id']+': source review drift')
+    require(r['evidence_label']==r.get('source_review',{}).get('label'),r['id']+': evidence label drift')
+    if r['id'] in policy['records']:
+        require(r['date_jst'][:10]<'2026-08-05',r['id']+': broad water notice outside requested period')
+        require(r.get('version_notice')=={**policy['default_notice'],**policy['records'][r['id']]},r['id']+': water notice policy drift')
+    else:require('version_notice' not in r,r['id']+': stale water notice')
+sources=json.loads((ROOT/'data/sources.json').read_text(encoding='utf-8'))
+source_audits={s['url']:s for s in audit['sources']}
+require(len(sources)==audit['source_count'] and {s['url'] for s in sources}==set(source_audits),'Source acquisition audit coverage mismatch')
+for s in sources:
+    require('current_body_retrieval' not in s,'Legacy misleading retrieval flag remains')
+    require(s.get('saved_body_evidence')==source_audits.get(s['url'],{}).get('saved_body_evidence'),'Source route evidence drift: '+s['url'])
+index=(ROOT/'docs/index.html').read_text(encoding='utf-8')
+require('id="contact"' in index and index.count('href="#contact"')>=2,'Contact must be accessible from header and footer')
+require('issues/new?template=correction.yml' in index and 'https://x.com/Bashii1646' in index,'Contact channels missing')
 queue_path=ROOT/'data/research-queue.json'
 if queue_path.exists():
     queue=json.loads(queue_path.read_text(encoding='utf-8'))

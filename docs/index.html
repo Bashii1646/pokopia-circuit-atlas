@@ -21,6 +21,7 @@
       <a href="#read-first">読み方</a>
       <a href="#history-results" data-history-start>歴史を読む</a>
       <a href="#find-tools" data-open-find>探す</a>
+      <a href="#contact">訂正・取り下げ</a>
     </nav>
   </header>
 
@@ -63,9 +64,9 @@
         </a>
       </div>
       <aside class="version-notice" id="water-versions" aria-labelledby="water-version-title">
-        <h3 id="water-version-title">水でアイテムを運ぶ仕組みは、バージョンに注意</h3>
-        <p>水による運搬は、ゲームの更新で挙動が大きく変わっています。<strong>昔の動画や配置を、今の版でそのまま再現できるとは限りません。</strong>特に、滝でアイテムを上まで浮かせる農園には、更新後に動かなくなったという作者の報告があります。</p>
-        <p>投稿の日付と、実際に動作を確認したVerは別です。版番号が確認できない記録には「使用Ver未確認」と表示しています。</p>
+        <h3 id="water-version-title">水運搬：8月5日より前の記録に注意</h3>
+        <p><strong>第1弾DLC配信日（2026年8月5日）より前の、水でアイテムを運ぶ作例が対象です。</strong>更新後は運搬の挙動が変わっているため、当時の配置や測定値をそのまま使えるとは限りません。8月5日当日と、それ以降の記録には一律の旧方式注意枠を付けていません。</p>
+        <p>後日の失敗・訂正は各記録に残しています。複数時期をまとめたメモでは古い方式の部分だけを対象にします。投稿日から使用Verを決めたり、注意枠のない方式の動作を保証したりするものではありません。</p>
         <details class="version-history">
           <summary>変更前後の報告を見る</summary>
           <ul>
@@ -84,7 +85,7 @@
         <div class="rules-content">
           <p><strong>歴史として読む：</strong>当時の発見や試作、後日の訂正・改良を残しています。古い記録には、現在のゲームでは条件が変わったものもあります。</p>
           <p><strong>前後の投稿も読む：</strong>「前後の投稿・参考元」から、本人の補足や別の作者による工夫へ進めます。確認できたつながりを掲載しています。</p>
-          <p><strong>確認度を見る：</strong>今回原文を確認した項目と、以前の調査を引き継いだ項目を分けています。本文の確認、画像の確認、動画の抽出場面の確認は同じ範囲ではありません。</p>
+          <p><strong>確認経路を見る：</strong>X配信本文の保存、ミラー経由、過去メモの継承を区別しています。保存本文があることは、全出典の照合や取得方法の許諾確認が完了したという意味ではありません。画像・動画の確認範囲も各記録に残しています。</p>
           <p><strong>自分に合うか確かめる：</strong>必要なアイテムや広さ、操作手順、方角や初期状態を元の投稿で確認します。記事だけでは分からない条件は、各記録の「条件・確認した範囲」に残しています。</p>
           <p><strong>出典について：</strong>Xの投稿・返信を中心に、本人の解説記事なども併記しています。全投稿を網羅したものではなく、いちばん古く見つかった投稿だけで発祥者を確定しません。</p>
           <p>回路の言葉に迷ったら、<a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">入力・出力などの基礎ガイド（GitHub）</a>へ。</p>
@@ -158,12 +159,29 @@
       <div class="load-more-wrap"><button id="load-more" class="load-more" type="button" hidden>続きを表示する</button><p id="shown-count"></p></div>
       <noscript><p class="noscript-note">検索と年表の表示にはJavaScriptが必要です。<a href="https://github.com/Bashii1646/pokopia-circuit-atlas">GitHubの資料一覧</a>からも読むことができます。</p></noscript>
     </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">訂正・掲載取り下げの連絡先</h2>
+      <p>要約の誤り、作者・参考元の記載、掲載の取り下げについては、運営の<strong>ばっしー（@Bashii1646）</strong>へお知らせください。</p>
+      <p id="contact-record" class="contact-record" hidden></p>
+      <div class="contact-actions">
+        <a class="primary-link" href="https://x.com/Bashii1646" target="_blank" rel="noopener noreferrer">Xでばっしーに連絡</a>
+        <a class="secondary-link" href="https://github.com/Bashii1646/pokopia-circuit-atlas/issues/new?template=correction.yml" target="_blank" rel="noopener noreferrer">GitHubで訂正・取り下げを依頼</a>
+      </div>
+      <p>Xでは返信など利用できる方法でご連絡ください。DMの受信可否はX側の設定によります。GitHubを使わなくても連絡できます。</p>
+      <p>対象の記録・原投稿のURLと、ご希望の対応（訂正／取り下げ）、理由を分かる範囲でお知らせください。<strong>公開の返信やIssueに住所・電話番号・証明書などを載せる必要はありません。</strong></p>
+      <details><summary>文章と取得方法の点検について</summary>
+        <p>2026年12月14日に全705件の掲載文を点検しました。507件は保存原文と部分照合し、198件は今回原文と照合できていません。各記録の「条件・確認した範囲」に区別を表示しています。</p>
+        <p>過去の調査にはX配信エンドポイントや公開ミラーへの自動アクセスが含まれます。取得方法の許諾・規約適合を個別に確認できておらず、従来の自動取得処理は停止しています。今回の点検で、過去の取得が適法・規約準拠になったと判断したものではありません。</p>
+        <a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/RIGHTS.md" target="_blank" rel="noopener noreferrer">出典の扱い・点検方針</a>
+      </details>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div><strong>ぽこあ ギミックと仕様の歴史資料室</strong><p>Xに残る工夫の歩みから、自分に合うものを見つける。</p></div>
     <p>非公式の歴史資料です。<br>第三者の画像・動画は転載せず、元の投稿へ案内します。<br><a href="https://github.com/Bashii1646/pokopia-circuit-atlas" target="_blank" rel="noopener noreferrer">資料・出典一覧（GitHub）</a></p>
-    <a href="#page-title">ページの先頭へ</a>
+    <div><a href="#contact">訂正・掲載取り下げの連絡先</a><br><a href="#page-title">ページの先頭へ</a></div>
   </footer>
 </body>
 </html>
