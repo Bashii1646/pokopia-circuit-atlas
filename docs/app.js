@@ -73,7 +73,8 @@
     const evidence = text(item.evidence_label || '補足確認待ち');
     const combinedText = [item.title, item.summary, author, authorName, ...names,
       ...names.map((id) => categoryMap.get(id)?.label || ''), ...notes, scope,
-      ...relations.map((entry) => entry.note || '')].join(' ');
+      ...relations.map((entry) => entry.note || ''), item.version_notice?.label,
+      item.version_notice?.text].join(' ');
     return {
       ...item, _index: index, _date: date, _time: Date.parse(date),
       _month: /^\d{4}-\d{2}/.test(date) ? date.slice(0, 7) : '',
@@ -187,6 +188,17 @@
     const heading = element('h3', '', record.title || 'タイトル未設定');
     heading.id = headingId;
     card.append(meta, heading, element('p', 'record-summary', record.summary || '概要を整理しています。'));
+    if (record.version_notice) {
+      const notice = element('aside', 'record-version');
+      notice.append(element('strong', '', record.version_notice.label || '水運搬のバージョンに注意'));
+      notice.append(element('p', '', record.version_notice.text));
+      const version = record.version_notice.used_version;
+      notice.append(element('span', 'version-status', record.version_notice.version_status_label || (version ? `確認した使用Ver：${version}` : '使用Ver未確認')));
+      const explanation = element('a', '', 'バージョンの注意点を読む');
+      explanation.href = '#water-versions';
+      notice.append(explanation);
+      card.append(notice);
+    }
     const relatedPosts = [];
     const seenRelated = new Set();
     for (const relation of record._relations) {

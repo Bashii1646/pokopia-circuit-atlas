@@ -4,14 +4,14 @@
     "title": "ぽこあ ギミックと仕様の歴史資料室",
     "checked_at": "2026-12-14",
     "release_date": "2026-03-05",
-    "record_count": 568,
-    "source_count": 995,
-    "author_count": 96,
+    "record_count": 580,
+    "source_count": 1012,
+    "author_count": 99,
     "coverage_note": "公開投稿・返信・引用先と既存記録からの選集。全投稿・全返信を網羅しておらず、発祥者の確定一覧ではありません。",
     "date_note": "日時はJST。複数投稿の要約は最古の参照日で並び、後の訂正を含む場合があります。",
     "months": {
-      "2026-03": 132,
-      "2026-04": 153,
+      "2026-03": 140,
+      "2026-04": 157,
       "2026-05": 106,
       "2026-06": 16,
       "2026-07": 8,
@@ -22,7 +22,7 @@
       "2026-12": 73
     },
     "collection_counts": {
-      "post": 355,
+      "post": 367,
       "notebook": 213
     }
   },
@@ -90,11 +90,41 @@
       "source_urls": [
         "https://x.com/kami_kun24/status/2029247739427733685"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。 2026-12-14追加確認：2026-12-14に公式syndication・公開ミラーの本文を再照合し、添付画像1枚を視認。全返信の網羅ではない。",
       "relations": [],
       "notes": [
-        "開始地点を作者自身が「岩盤？」と留保している。111段をゲーム全体の絶対的な高さ上限とは扱わない。添付画像の計数は今回未実施。"
+        "開始地点を作者自身が「岩盤？」と留保している。111段をゲーム全体の絶対的な高さ上限とは扱わない。添付画像の計数は今回未実施。",
+        "画像では高い細い柱の上から街を見下ろす様子を確認。地下の開始点から柱全体は写っておらず、111段の計数を画像から独立に確認したものではない。作者の「岩盤？」という留保を維持する。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "id": "post-2029498989796860290",
+      "title": "モクローが顔を出す時計の定時動作を紹介",
+      "date_jst": "2026-03-05T19:07:20+09:00",
+      "date_end": "2026-03-05",
+      "author": "ev_kbsp",
+      "author_name": "テツオ",
+      "categories": [
+        "basics",
+        "other-mechanisms"
+      ],
+      "summary": "テツオが、1時間に1回モクローが出てくる時計を紹介。添付動画では時計の扉が開き、モクローが現れてから閉じる一度の動作を確認できる。家具の時間に応じた演出に目を向けた発売日の記録。",
+      "source_url": "https://x.com/ev_kbsp/status/2029498989796860290",
+      "source_urls": [
+        "https://x.com/ev_kbsp/status/2029498989796860290"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。約19.7秒の添付動画を0〜18秒の10点で視認。14秒付近で扉の開放とモクロー、16〜18秒で閉じる様子を確認。音声は未確認。 全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "1時間の周期は作者の説明。約20秒の動画で周期を計測したものではなく、センサー出力やクロック回路への利用は確認していない。"
       ],
       "source_type": "x",
       "date_precision": "second",
@@ -220,6 +250,34 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "今回確認できた発売直後の公表記録。発祥・最初の発見という断定はしない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2030820944995143843",
+      "title": "地下鉄入口風の地下倉庫と、表示を添えた収納",
+      "date_jst": "2026-03-09T10:40:18+09:00",
+      "date_end": "2026-03-09",
+      "author": "nidone_exe",
+      "author_name": "二度寝💤",
+      "categories": [
+        "basics",
+        "other-mechanisms"
+      ],
+      "summary": "二度寝が、Xの投稿を参考にした地下倉庫を公開。動画では街の地下鉄入口風の階段から倉庫へ降り、上下に並べた収納箱と、中身を見分けるためのアイテム表示が見える。地下に収納機能をまとめて街の景観と両立する作例。",
+      "source_url": "https://x.com/nidone_exe/status/2030820944995143843",
+      "source_urls": [
+        "https://x.com/nidone_exe/status/2030820944995143843"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。約29.8秒の添付動画を0〜27.3秒の10点で視認。入口、地下への階段、二段の収納箱、アイテム表示、奥の作業設備を確認。音声は未確認。 全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "本文が参考にしたX投稿を明記しているが、その作者や投稿URLは今回特定できていない。自動仕分けや施工手順を実証した動画としては扱わない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -690,17 +748,19 @@
       "source_urls": [
         "https://x.com/longyearsago5/status/2032046599762034773"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。全返信の網羅・添付媒体の視認は未実施。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。全返信の網羅・添付媒体の視認は未実施。 2026-12-14追加確認：2026-12-14に公式syndicationと公開ミラーを新規取得し、本文・日時・作者を照合。今回取得した両metadataには添付媒体・本文URLはない。全返信の網羅ではない。",
       "relations": [],
       "notes": [
-        "作者自身が概算として述べ、他エリアに共通するかは不明と留保している。まっさらな街・クラウド島の寸法へ一般化しない。"
+        "作者自身が概算として述べ、他エリアに共通するかは不明と留保している。まっさらな街・クラウド島の寸法へ一般化しない。",
+        "この投稿について今回取得したmetadataに添付媒体はなく、寸法の記録は本文のメモとして扱う。作者自身の数値への留保を維持する。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "x-2032109887006916932",
@@ -1463,7 +1523,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "当時の浮上例／現在の再現性未確認",
+        "text": "2026年3月の水路末端から浮上させる成功報告です。後に滝での浮上変更が報告されており、現在の版で同じ配置が動くとは確認できていません。使用Verは未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2033553697893171440",
@@ -1616,7 +1682,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2033917131226812428",
@@ -1650,7 +1722,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2033918974019424767",
@@ -1688,7 +1766,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-external-rokina-20260318",
@@ -1764,19 +1848,28 @@
       "summary": "いのせがエレベーターグリッチを調整し、閉じる操作で上昇する中継地点を追加。",
       "source_url": "https://x.com/innocentroad/status/2034104591823081610",
       "source_urls": [
-        "https://x.com/innocentroad/status/2034104591823081610"
+        "https://x.com/innocentroad/status/2034104591823081610",
+        "https://www.reddit.com/r/Pokopia/comments/1s15twd/comment/obzuv6v/"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。",
-      "relations": [],
+      "evidence_label": "原文を追加確認",
+      "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。 2026-12-14追加確認：2026-12-14に公式syndicationと公開ミラーを新規取得し、本文・日時・作者を再照合。Redditの本人による参考元明記も確認。添付動画は今回未視認。",
+      "relations": [
+        {
+          "type": "他媒体で言及された後の応用",
+          "url": "https://x.com/aminisi/status/2035781186073833951",
+          "note": "根拠はReddit本人コメント。https://www.reddit.com/r/Pokopia/comments/1s15twd/comment/obzuv6v/"
+        }
+      ],
       "notes": [
-        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。"
+        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。",
+        "Redditのaminisi名義の本人コメントが、このエレベーターを自身の初期着想の参考元と明記し、いのせから同スレッドを教わったと述べている。X上の直接返信・引用と同一視しない。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "post-2034234502722326840",
@@ -1999,6 +2092,33 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2034877485553524974",
+      "title": "送電とセンサー数で間隔を調整するクロック案",
+      "date_jst": "2026-03-20T15:19:33+09:00",
+      "date_end": "2026-03-20",
+      "author": "ar481uma",
+      "author_name": "アルマ",
+      "categories": [
+        "clock-timing"
+      ],
+      "summary": "アルマが新型としてクロック回路を紹介。切り替え送電機のオン・オフや配置、センサー数を変えると、信号の間隔や複雑なタイミングを調整できると説明する。一方で高さと組み立ての手間が増え、水とマグマでも挙動が変わると記している。",
+      "source_url": "https://x.com/ar481uma/status/2034877485553524974",
+      "source_urls": [
+        "https://x.com/ar481uma/status/2034877485553524974"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "作者は既出の可能性を留保している。今回の確認は本文であり、新旧の速度比較、フレーム数、動画内の構造は検証していない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-post-2034880550507618592",
       "title": "ドア・センサー・水流で論理回路を構築する公開スライド",
       "date_jst": "2026-03-20T15:31:44+09:00",
@@ -2187,7 +2307,13 @@
       "date_precision": "second",
       "date_basis": "X公式syndicationのcreated_at（UTC）をJSTへ変換。",
       "origin_status": "今回確認できた公開記録。初出・発祥を断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2035603887357640961",
@@ -2225,6 +2351,151 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2035746448608993382",
+      "title": "作物を運ぶ代わりに、吸い込み中のメタモンを動かす案",
+      "date_jst": "2026-03-23T00:52:30+09:00",
+      "date_end": "2026-03-23",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "automation",
+        "movement"
+      ],
+      "summary": "あみにしが、畑の作物回収に向けて、吸い込み状態のメタモン自体を動かす案を提示。水で作物を集める方法に対し、回収する側を移動させる試作へつながる投稿。",
+      "source_url": "https://x.com/aminisi/status/2035746448608993382",
+      "source_urls": [
+        "https://x.com/aminisi/status/2035746448608993382"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "本文は着想と試作の提示。完全自動化の完成報告ではなく、添付動画の移動距離や回収効率は今回計測していない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2035778321167118522",
+      "title": "高速クロック動作中に置く洗濯機の描画不安定を報告",
+      "date_jst": "2026-03-23T02:59:09+09:00",
+      "date_end": "2026-03-23",
+      "author": "bottical",
+      "author_name": "ぼってぃ",
+      "categories": [
+        "clock-timing",
+        "other-mechanisms"
+      ],
+      "summary": "ぼってぃがアルマのクロック案を引用し、参考にして作った回路の通電中に洗濯機を配置すると、排出途中の描画が不安定になると報告。見た目が不安定でもブロック状の当たり判定は残るとして、描画と接触判定を区別している。",
+      "source_url": "https://x.com/bottical/status/2035778321167118522",
+      "source_urls": [
+        "https://x.com/bottical/status/2035778321167118522"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/ar481uma/status/2034877485553524974",
+          "note": "今回、公開ミラーのquoteと公式本文の関連情報を照合。 / リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "作者がバグとして報告した観察。今回動画は未視認で、再現条件や現在のバージョンでも同じかは確認していない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2035779057686855752",
+      "title": "回収案を参考に、プレイヤーの高速横移動を試す",
+      "date_jst": "2026-03-23T03:02:04+09:00",
+      "date_end": "2026-03-23",
+      "author": "bottical",
+      "author_name": "ぼってぃ",
+      "categories": [
+        "movement",
+        "automation"
+      ],
+      "summary": "ぼってぃが、あみにしの吸い込み中の移動案を引用し、プレイヤーを高速で横へ動かせないか試していたと説明。直前のクロック試作に続く返信だが、この時点では試験を打ち切ったとしており、完成した横移動装置とは区別できる。",
+      "source_url": "https://x.com/bottical/status/2035779057686855752",
+      "source_urls": [
+        "https://x.com/bottical/status/2035779057686855752"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/aminisi/status/2035746448608993382",
+          "note": "今回、公開ミラーのquoteと公式本文の関連情報を照合。 / リンク関係の確認。これだけで発祥を意味しない。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/bottical/status/2035778321167118522",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "高速横移動の完成や速度は主張していない。引用した着想と試作の目的を記録する投稿。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2035781186073833951",
+      "title": "横方向への押し出しと上方向優先の課題を考察",
+      "date_jst": "2026-03-23T03:10:32+09:00",
+      "date_end": "2026-03-23",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "movement",
+        "automation"
+      ],
+      "summary": "あみにしがぼってぃの横移動テストを引用し、横方向へ移動できる可能性を考えつつ、エレベーターと同じ原理では上への移動が優先されるのではないかと考察。後にnin10Donutsがこの投稿を参考元として横移動通路を公開した。",
+      "source_url": "https://x.com/aminisi/status/2035781186073833951",
+      "source_urls": [
+        "https://x.com/aminisi/status/2035781186073833951"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "他媒体で明記された参考元",
+          "url": "https://x.com/innocentroad/status/2034104591823081610",
+          "note": "Redditのaminisiによるコメントで、着想の元としていのせのエレベーターを挙げている。根拠: https://www.reddit.com/r/Pokopia/comments/1s15twd/comment/obzuv6v/"
+        },
+        {
+          "type": "後の応用",
+          "url": "https://www.reddit.com/r/Pokopia/comments/1s15twd/i_made_horizontal_fast_travel/",
+          "note": "nin10Donutsが本文でこのX投稿を参考にしたと明記して横移動通路を紹介。"
+        },
+        {
+          "type": "引用先",
+          "url": "https://x.com/bottical/status/2035779057686855752",
+          "note": "今回、公開ミラーのquoteと公式本文の関連情報を照合。 / リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "上方向優先はこの時点での作者の考察。添付動画は未視認で、全配置での優先順位を断定しない。Redditへのつながりはそこでの作者の明記であり、Xの返信関係ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -2267,19 +2538,28 @@
       "summary": "いのせが比較的単純な構造の横移動・往復通路を紹介。",
       "source_url": "https://x.com/innocentroad/status/2036034534131872017",
       "source_urls": [
-        "https://x.com/innocentroad/status/2036034534131872017"
+        "https://x.com/innocentroad/status/2036034534131872017",
+        "https://www.reddit.com/r/Pokopia/comments/1s15twd/comment/oc5lgve/"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。",
-      "relations": [],
+      "evidence_label": "原文を追加確認",
+      "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。 2026-12-14追加確認：2026-12-14に公式syndicationと公開ミラーを新規取得し、本文・日時・作者を再照合。Redditの本人会話から利用例への関係を確認。添付動画は今回未視認。",
+      "relations": [
+        {
+          "type": "後の利用例",
+          "url": "https://x.com/aminisi/status/2036086255608557813",
+          "note": "X本文の作者明記とReddit本人のリンクを合わせて確認。https://www.reddit.com/r/Pokopia/comments/1s15twd/comment/oc5lgve/"
+        }
+      ],
       "notes": [
-        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。"
+        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。",
+        "あみにしの3月23日半自動回収投稿は横移動回路をいのせの考案と明記。Redditのaminisiコメントはこの具体的な往復通路URLを示し、その形を使ったと説明している。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "post-2036056447147229642",
@@ -2333,6 +2613,45 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2036086255608557813",
+      "title": "横移動しながら吸い込む畑の半自動回収を動作確認",
+      "date_jst": "2026-03-23T23:22:46+09:00",
+      "date_end": "2026-03-23",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "automation",
+        "movement"
+      ],
+      "summary": "あみにしがメタモンを移動させる畑の半自動回収について、ひとまず動作を確認したと報告。プランターがさらさらいわの効果を通すため1列1個で成立すると説明し、横移動回路はいのせの考案であると明記。まだ調整が必要な試作として公開している。",
+      "source_url": "https://x.com/aminisi/status/2036086255608557813",
+      "source_urls": [
+        "https://x.com/aminisi/status/2036086255608557813"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "作者が明記した参考元",
+          "url": "https://x.com/innocentroad/status/2036034534131872017",
+          "note": "X本文はいのせの横移動回路を明記。Reddit本人コメントがこの具体的な投稿URLを示している。根拠: https://www.reddit.com/r/Pokopia/comments/1s15twd/comment/oc5lgve/"
+        },
+        {
+          "type": "他媒体での改良のやりとり",
+          "url": "https://www.reddit.com/r/Pokopia/comments/1s15twd/i_made_horizontal_fast_travel/",
+          "note": "Redditの本人会話でnin10Donutsの案への謝意と、いのせの形を使った旨を説明。Xの直接引用とは区別。"
+        }
+      ],
+      "notes": [
+        "本文中の動作確認は作者によるもの。今回添付動画は未視認で、効果範囲や回収率を独立に再測定していない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -2394,7 +2713,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "当時の浮上測定値",
+        "text": "14マス以下で浮上・15マス以上で落下という値は2026年3月の作者報告です。後の水運搬の変更報告があるため、現在の上限値として使わないでください。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2036835774310855113",
@@ -5214,7 +5539,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当時の報告・検討経緯として記録。発祥や全環境共通の仕様を確定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2039966002361110935",
@@ -5572,6 +5903,40 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2040373383381348839",
+      "title": "エモート40種類を入手経路別に整理した公開表",
+      "date_jst": "2026-04-04T19:18:17+09:00",
+      "date_end": "2026-04-04",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるが、協力者からの情報も集めてゲーム内のエモート40種類を動画と一覧表に整理。添付表は初期習得・拾うもの、自分の島のポケモン、フレンドのポケモンに分けており、動作表現を集めるための公開資料として記録する。",
+      "source_url": "https://x.com/Mel_shota/status/2040373383381348839",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2040373383381348839"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付一覧画像1枚を視認。3分類と40種類の表題、作者による不備の可能性の注記を確認。併載動画は今回未視聴。",
+      "relations": [
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/Mel_shota/status/2041124657500393591",
+          "note": "本人がこの一覧投稿を引用し、4月6日にエモートを受け取った手順を追記。"
+        }
+      ],
+      "notes": [
+        "40種類という範囲は投稿者が当時まとめた範囲。今後の追加を含む恒久的な全種類数ではない。",
+        "作者自身が内容の不備の可能性を明記している。表の全入手条件を独立に再検証したものではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
       "record_kind": "post"
     },
     {
@@ -6021,6 +6386,36 @@
       "source_type": "x"
     },
     {
+      "id": "post-2040774822888898953",
+      "title": "壁ブロックの舗装が道として扱われないという報告",
+      "date_jst": "2026-04-05T21:53:28+09:00",
+      "date_end": "2026-04-05",
+      "author": "sasayaka_31",
+      "author_name": "笹川クツゾ子❖ぴよ",
+      "categories": [
+        "other-mechanisms",
+        "movement"
+      ],
+      "summary": "笹川クツゾ子が、壁ブロックを敷いて作った道をポケモンが道として認識してくれなかったと報告。添付写真では青い舗装の街と、足元の部材名「いしレンガのカベ」を確認できる。見た目の舗装とアイテム分類による道の扱いを区別する手掛かり。",
+      "source_url": "https://x.com/sasayaka_31/status/2040774822888898953",
+      "source_urls": [
+        "https://x.com/sasayaka_31/status/2040774822888898953",
+        "https://ascii.jp/elem/000/004/387/4387968/"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付画像3枚を全て視認。2枚は街の舗装全景、1枚はゲーム内の「いしレンガのカベ」という表示を確認。ASCII 4月7日記事から同一原投稿へのリンクも再発見したが、記事側の追加実験はこの作者の実験として混ぜない。",
+      "relations": [],
+      "notes": [
+        "ポケモンの移動や比較試験を映像で確認した投稿ではなく、道として扱われなかったという本人の観察として採録する。",
+        "写真で具体的に確認できる部材はいしレンガのカベ。全ての壁・床ブロックの条件や経路探索の仕組みまでは確定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2041087469219942853",
       "title": "建築キットの家の上限を内部空間の数で考える",
       "date_jst": "2026-04-06T18:35:48+09:00",
@@ -6088,27 +6483,70 @@
         "clock-timing",
         "other-mechanisms"
       ],
-      "summary": "ふねのハンドル、ふたつきまど、つみきを各100個並べて比較。ハンドルの再操作間隔を約5秒とし、つみきの伝達はより遅いと報告した。",
+      "summary": "ふねのハンドル、ふたつきまど、つみきを各100個並べて比較。ハンドルの再操作間隔を約5秒とし、つみきの伝達はより遅いと報告した。 この比較の前に、空狐は反応の遅い家具を探し、センサー間隔・向き・計測方法の切り分けを課題としていた。五十鈴が「ハンドルを試して見ます？」と提案し、その返信として100個の比較結果が報告されている。",
       "source_url": "https://x.com/IzunaKhuko/status/2041113259869434333",
       "source_urls": [
-        "https://x.com/IzunaKhuko/status/2041113259869434333"
+        "https://x.com/IzunaKhuko/status/2041113259869434333",
+        "https://x.com/IzunaKhuko/status/2040941077155471423",
+        "https://x.com/gbwind_r/status/2041026649794433381"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 4月6日08:54:06 JSTの問題提起→14:34:08の五十鈴の提案→20:18:17の100個比較という返信親を3投稿で照合。問題提起と比較の添付動画は今回未視聴。",
       "relations": [
         {
           "type": "返信先",
           "url": "https://x.com/gbwind_r/status/2041026649794433381",
-          "note": "本文APIの返信先"
+          "note": "本文APIの返信先 / 五十鈴のハンドルを試す提案への返信として比較を報告。"
+        },
+        {
+          "type": "同じ作者の関連投稿",
+          "url": "https://x.com/IzunaKhuko/status/2040941077155471423",
+          "note": "同日朝の反応が遅い物・計測方法についての問題提起。五十鈴の提案の返信親。"
         }
       ],
       "notes": [
-        "この投稿だけから方向差や厳密なフレーム数は確定しない。"
+        "この投稿だけから方向差や厳密なフレーム数は確定しない。",
+        "向きや1・2マス間隔の影響は、この時点では作者が疑っていた要因。方向順位や確定したフレーム差という結論には読み替えない。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "id": "post-2041124657500393591",
+      "title": "エモートをもらうための声掛け待ちを経験から補足",
+      "date_jst": "2026-04-06T21:03:35+09:00",
+      "date_end": "2026-04-06",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるが自身のエモート一覧を引用し、自分の島のポケモンとは親密度が上がっている時に近くで声を掛けられるとエモートをもらえたと説明。対象と同じ家で待つ方法や、別の用事で呼ばれた場合に日を変える方法を、自分が集めた際の手順として紹介した。",
+      "source_url": "https://x.com/Mel_shota/status/2041124657500393591",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2041124657500393591"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 公式に返った短縮本文と引用元の本文・著者・日時を確認。長文後半はFxTwitterで補助取得したことを分離して記録。自分の島についての前半だけを要約。投稿自体の画像・動画添付はない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/Mel_shota/status/2040373383381348839",
+          "note": "本人による4月4日のエモート一覧を引用。"
+        }
+      ],
+      "notes": [
+        "早く集める方法は本人の経験にもとづく提案で、毎回の入手保証や厳密な発生間隔を示した検証ではない。",
+        "公式syndicationでは長文の前半のみを取得。ミラーで後半も取得したが、来島人数・時間操作・確率など後半のみの記述は採録本文に取り込んでいない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
       "record_kind": "post"
     },
     {
@@ -6219,6 +6657,34 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開報告・検討過程の記録。発祥・世界初の断定なし。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2041209475483451512",
+      "title": "ランプ設置時に上限を示すメッセージが出た報告",
+      "date_jst": "2026-04-07T02:40:37+09:00",
+      "date_end": "2026-04-07",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるがランプの設置制限に遭遇したと報告。添付動画では天井から下がるランプを扱っている途中で「これ以上置いても 意味がなさそうだ」と表示される。照明を多用した建築で上限に当たった事例として残す。",
+      "source_url": "https://x.com/Mel_shota/status/2041209475483451512",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2041209475483451512"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 6.93秒の動画を0〜6秒の1秒間隔7場面で視認。4〜6秒で上限を示すメッセージを確認。全フレーム・音声は未確認。",
+      "relations": [],
+      "notes": [
+        "動画と本文には設置上限の具体的な個数がない。ランプ全種類で共通の上限か、電力・点灯の上限と同じかもここでは確定しない。",
+        "警告後もランプが画面に存在するため、メッセージだけからアイテムを物理的に一切置けない仕様とは断定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
       "record_kind": "post"
     },
     {
@@ -9011,7 +9477,13 @@
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
       "record_kind": "post",
-      "last_reviewed": "2026-12-14"
+      "last_reviewed": "2026-12-14",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2049035757416038690",
@@ -9045,7 +9517,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開報告・検討過程の記録。発祥・世界初の断定なし。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2049045170407252206",
@@ -9079,7 +9557,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開報告・検討過程の記録。発祥・世界初の断定なし。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XS26",
@@ -9153,7 +9637,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2049112298346938756",
@@ -9195,7 +9685,13 @@
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
       "record_kind": "post",
-      "last_reviewed": "2026-12-14"
+      "last_reviewed": "2026-12-14",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XE51",
@@ -9263,7 +9759,13 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "last_reviewed": "2026-12-14",
-      "source_type": "x"
+      "source_type": "x",
+      "version_notice": {
+        "label": "旧滝浮上農園／更新後の不成立報告あり",
+        "text": "収穫物を滝で浮かせて扉で押し出す旧方式です。作者は後にver2.00で使えなくなったと説明しています。構造の歴史として残し、現在そのまま動く設計としては扱いません。使用Verの画面確認はしていません。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XM07",
@@ -9383,7 +9885,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差・通信条件に注意",
+        "text": "2026年4月のクラウド島で、非ホスト側の水運搬が止まったという報告です。ホストとの違い、使用Ver、現在の再現性は分けて確認する必要があります。後の版でも同じ通信制約があるとは断定していません。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XE54",
@@ -9444,7 +9952,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2049509233042059520",
@@ -9471,7 +9985,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XE55",
@@ -9500,7 +10020,13 @@
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
-      "source_type": "x"
+      "source_type": "x",
+      "version_notice": {
+        "label": "旧滝浮上農園／更新後の不成立報告あり",
+        "text": "滝で収穫物を集め、止水後に扉で押し出す当時の手順です。関連する旧農園には更新後の不成立報告があります。現在そのまま再現できる手順とは確認していません。使用Verは未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XS02",
@@ -9532,7 +10058,14 @@
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
-      "source_type": "x"
+      "source_type": "x",
+      "version_notice": {
+        "label": "作者がver2.00で不成立と説明",
+        "text": "作者は2026年8月7日にver2.00と明記し、浮き上がり方の変更でこの旧農園が使えなくなったと説明しています。これは作者の観察で、公式更新履歴の運搬仕様記載や使用Ver画面の確認とは区別します。",
+        "used_version": null,
+        "current_compatibility": "未確認",
+        "version_status_label": "作者の説明：ver2.00／使用Ver画面は未確認"
+      }
     },
     {
       "id": "existing-XM28",
@@ -13776,7 +14309,13 @@
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
-      "source_type": "x"
+      "source_type": "x",
+      "version_notice": {
+        "label": "更新後の滝浮上農園の不成立報告",
+        "text": "2026年8月5日の作者確認では、滝浮上農園は動かず、水源アートと足し算機は動いています。浮上高さの説明は当初暫定で、川は不明としています。水を使う全回路の不成立には一般化しません。使用Verの画面確認はしていません。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XS28",
@@ -14116,7 +14655,13 @@
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
-      "source_type": "x"
+      "source_type": "x",
+      "version_notice": {
+        "label": "更新後の搬送試作／失敗の続報あり",
+        "text": "2026年8月7〜8日の試作と訂正をまとめた記録です。8マス落下の試作は後に不成立と訂正されています。投稿日時だけでは使用Verは確定できず、現在の再現性も未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2086059044759044412",
@@ -14405,7 +14950,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "調査内で見つかった公開例。世界初の認定ではない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2087792101056790881",
@@ -14432,7 +14983,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XS31",
@@ -15733,7 +16290,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該著者の公開記録。初出・世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "水運搬の版差に注意",
+        "text": "水によるアイテム運搬はバージョンで挙動が大きく変わっています。この記録は投稿当時の例です。使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XS40",
@@ -17175,7 +17738,13 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該著者の公開記録。初出・世界初・発祥者の断定なし",
-      "record_kind": "post"
+      "record_kind": "post",
+      "version_notice": {
+        "label": "一段ずつ上げる試作／使用Ver未確認",
+        "text": "2026年12月の、一段ずつアイテムを上げる別案です。旧滝浮上農園と同じ方式ではありません。返信に旧方式が更新後に使えなくなった説明がありますが、この試作の使用Verと現在の再現性は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "existing-XDN18",
@@ -17202,7 +17771,13 @@
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
-      "source_type": "x"
+      "source_type": "x",
+      "version_notice": {
+        "label": "旧農園の更新後の不成立を説明",
+        "text": "作者は、水中の街の解放前に使っていた滝浮き上げ扉押し出し農園が、更新後に使えなくなったと説明しています。この返信自体に版番号はありません。8月7日の別投稿にはver2.00の明記がありますが、使用Ver画面は未確認です。",
+        "used_version": null,
+        "current_compatibility": "未確認"
+      }
     },
     {
       "id": "post-2130188352431472716",

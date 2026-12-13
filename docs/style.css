@@ -208,6 +208,11 @@ h1{font-size:clamp(30px,3.2vw,40px);letter-spacing:0;line-height:1.6}
 .collection-note{padding:24px}.collection-note .note-kicker{font-size:14px}.note-title{font-size:21px}
 .history-themes{list-style:none;padding:0;margin:0 0 22px;font-size:14px;line-height:1.9}
 .brand-part{display:inline-block}
+.version-notice,.record-version{border:1px solid #b6cdd5;border-left:4px solid #346b7b;background:#edf5f7;border-radius:8px;color:#25434c;padding:18px 20px;margin:20px 0;line-height:1.85;overflow-wrap:anywhere}
+.version-notice h3{font-size:18px;margin:0 0 10px}.version-notice p,.record-version p{font-size:16px;margin:8px 0}.version-notice a,.record-version a{color:#225565;text-underline-offset:3px;display:inline-block;padding:6px 0;font-size:14px;min-height:44px}
+.record-version{padding:14px 16px;margin:0 0 18px}.record-version>strong{display:block;font-size:16px}.version-status{display:block;font-size:14px;font-weight:600}
+.version-history{border-top:1px solid #b6cdd5;margin-top:12px}.version-history summary{padding:10px 0;font-size:16px;min-height:44px}.version-history li{font-size:16px;margin:12px 0}.version-history li a,.version-history p a{display:inline;font-size:inherit;padding:0;min-height:0}.version-history ul{padding-left:1.4em}
+@media(max-width:650px){.version-notice{padding:16px}.record-version{padding:12px 14px}}
 .history-themes li{border-left:2px solid #a5b99c;padding-left:11px;margin:10px 0}
 .collection-stats span{font-size:12px}
 .guide-section{padding-bottom:30px}.guide-card h3{font-size:17px}.guide-card p,.rules-content p{font-size:16px;line-height:1.85}

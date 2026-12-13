@@ -8,6 +8,66 @@
   },
   "items": [
     {
+      "id": "https://ascii.jp/elem/000/004/390/4390481/",
+      "source_url": "https://ascii.jp/elem/000/004/390/4390481/",
+      "date_jst": "2026-03-05",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "4月10日記事はドズルじまの走ると曲が鳴る音符エリアを紹介。",
+      "remaining": "作成者本人のX投稿と具体的な公開日時を探す。記事を本人のX原文に置き換えない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://hyperts.net/pokopoke/manekko-event/",
+      "source_url": "https://hyperts.net/pokopoke/manekko-event/",
+      "date_jst": "2026-03-05",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "4月1日付検索結果にウソッキーバルーンはセンサーに検知されなかった旨。ページ直接取得は失敗。",
+      "remaining": "原文・当時のX告知または添付検証を確認。検索断片だけでは採録しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/splatoonweapon/n/n0c7d1da22923",
+      "source_url": "https://note.com/splatoonweapon/n/n0c7d1da22923",
+      "date_jst": "2026-03-05",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "4月10日付のちらかす・しわける自動化の記事を読んだ。X原投稿へのリンクは見つからなかった。",
+      "remaining": "現記事に後日のジラーチ関連追記が含まれるため全内容を4月へ遡及させない。著者の当時のX投稿を探す。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
+      "source_url": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
+      "date_jst": "2026-03-05",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "4月7日付スレッドの公開本文・返信。ZertolurianがDiscordのSutopia/Spesusへ謝辞。あみにしの返信からwinter8636とIzunaKhukoのX参照を確認。",
+      "remaining": "既採録の日本語X投稿と重複するためカードを増やさず、Discord由来の範囲は未確認として残す。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.twstalker.com/wakaba_gosan",
+      "source_url": "https://www.twstalker.com/wakaba_gosan",
+      "date_jst": "2026-03-05",
+      "title": "未採録のちらかす自動化・倉庫判定候補",
+      "status": "partly_checked",
+      "what_checked": "公開検索結果にbuchi1320のちらかす自動化、s_89_910の倉庫の住処判定への言及を発見。投稿IDと日付は未確認。",
+      "remaining": "次巡はページ内の元post IDと日付を抽出し、3月以前の重複を除いて原文へ戻る。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=T7AytoIhcYk",
+      "source_url": "https://www.youtube.com/watch?v=T7AytoIhcYk",
+      "date_jst": "2026-03-05",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "西田の小ネタ。4月8日動画の検索結果・Yutura概要にnin10Donuts・いのせ・あみにしへの謝辞と窓ダッシュ/畑延長の章立て。",
+      "remaining": "YouTube原ページの概要・動画内とX告知の原典確認。現段階では新規Xカードにはしない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=fDtv_ECCYws",
       "source_url": "https://www.youtube.com/watch?v=fDtv_ECCYws",
       "date_jst": "2026-03-05",
@@ -28,6 +88,26 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2029498989796860290",
+      "source_url": "https://x.com/ev_kbsp/status/2029498989796860290",
+      "date_jst": "2026-03-05T19:07:20+09:00",
+      "title": "モクローが顔を出す時計の定時動作を紹介",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。約19.7秒の添付動画を0〜18秒の10点で視認。14秒付近で扉の開放とモクロー、16〜18秒で閉じる様子を確認。音声は未確認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2030820944995143843",
+      "source_url": "https://x.com/nidone_exe/status/2030820944995143843",
+      "date_jst": "2026-03-09T10:40:18+09:00",
+      "title": "地下鉄入口風の地下倉庫と、表示を添えた収納",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。約29.8秒の添付動画を0〜27.3秒の10点で視認。入口、地下への階段、二段の収納箱、アイテム表示、奥の作業設備を確認。音声は未確認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。参考にしたX投稿の特定。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2031023326014111760",
       "source_url": "https://x.com/ininin_dayo/status/2031023326014111760",
       "date_jst": "2026-03-10T00:04:30+09:00",
@@ -45,6 +125,26 @@
       "status": "resolved",
       "what_checked": "本文・日時・返信親を確認し、提案として追加。",
       "remaining": "全返信・実演による再現条件は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://automaton-media.com/articles/newsjp/pokemon-pokopia-428210/",
+      "source_url": "https://automaton-media.com/articles/newsjp/pokemon-pokopia-428210/",
+      "date_jst": "2026-03-11",
+      "title": "水車の回転方向・設置失敗の原投稿",
+      "status": "partly_checked",
+      "what_checked": "記事中2リンクを辿ったが、特定X投稿ではなく「水力発電 建築」「水車 反対」のX検索だった。記事内容から特定作者や発祥は採録しない。",
+      "remaining": "画像キャプションや他の紹介経路で具体的な投稿IDが見つかった場合に戻る。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/moa_ch1",
+      "source_url": "https://x.com/moa_ch1",
+      "date_jst": "2026-03-11",
+      "title": "もあちの電柱地中化の元X投稿",
+      "status": "partly_checked",
+      "what_checked": "3月11日だいふく動画の紹介ページに引用された概要欄で、もあち @moa_ch1 を参考作者として明記する経路を発見。YouTube原ページ本文は取得できず、元XのIDも未特定。",
+      "remaining": "https://www.youtube.com/watch?v=dq4WCNC5gFc の原概要欄と冒頭画面から元Xを特定。X検索の同一語句再試行だけは避ける。",
       "last_checked": "2026-12-14"
     },
     {
@@ -228,6 +328,76 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2034856682376110121",
+      "source_url": "https://x.com/i/status/2034856682376110121",
+      "date_jst": "2026-03-20",
+      "title": "掲示板に出ていた送電を隠す工夫の候補",
+      "status": "partly_checked",
+      "what_checked": "公開掲示板にX URLを発見した段階。今回は3月初旬を先に調査しており原文未取得。",
+      "remaining": "次巡で公式本文・作者・日時・媒体を取得し、もあちの経路と同じ話かも含めて照合。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2034877485553524974",
+      "source_url": "https://x.com/ar481uma/status/2034877485553524974",
+      "date_jst": "2026-03-20T15:19:33+09:00",
+      "title": "送電とセンサー数で間隔を調整するクロック案",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2035746448608993382",
+      "source_url": "https://x.com/aminisi/status/2035746448608993382",
+      "date_jst": "2026-03-23T00:52:30+09:00",
+      "title": "作物を運ぶ代わりに、吸い込み中のメタモンを動かす案",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2035778321167118522",
+      "source_url": "https://x.com/bottical/status/2035778321167118522",
+      "date_jst": "2026-03-23T02:59:09+09:00",
+      "title": "高速クロック動作中に置く洗濯機の描画不安定を報告",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2035779057686855752",
+      "source_url": "https://x.com/bottical/status/2035779057686855752",
+      "date_jst": "2026-03-23T03:02:04+09:00",
+      "title": "回収案を参考に、プレイヤーの高速横移動を試す",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2035781186073833951",
+      "source_url": "https://x.com/aminisi/status/2035781186073833951",
+      "date_jst": "2026-03-23T03:10:32+09:00",
+      "title": "横方向への押し出しと上方向優先の課題を考察",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2036086255608557813",
+      "source_url": "https://x.com/aminisi/status/2036086255608557813",
+      "date_jst": "2026-03-23T23:22:46+09:00",
+      "title": "横移動しながら吸い込む畑の半自動回収を動作確認",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。添付媒体は未視認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2036979216835846356",
       "source_url": "https://x.com/Nishiyu2424/status/2036979216835846356",
       "date_jst": "2026-03-26T10:31:05.194000+09:00",
@@ -395,6 +565,16 @@
       "status": "partly_checked",
       "what_checked": "2026-12-14に公開ミラーを新規取得し、著者・日時・本文・引用または返信先を確認。X公式syndicationは本文を返さなかった。添付媒体は未視認、全返信の網羅ではない。",
       "remaining": "未取得の返信/引用の確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2038086615294529856",
+      "source_url": "https://x.com/midona_poke/status/2038086615294529856",
+      "date_jst": "2026-03-29T11:51:29.561000+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "3月30日ASCII記事がポケセン内の収納箱を紹介し原投稿へリンク。",
+      "remaining": "4月担当の範囲外のためカードは作成していない。本文・著者・日時・既存重複を次巡で確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -768,6 +948,26 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2040941077155471423",
+      "source_url": "https://x.com/IzunaKhuko/status/2040941077155471423",
+      "date_jst": "2026-04-06T08:54:06.302000+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公式本文・日時・著者と動画メタデータ。",
+      "remaining": "動画の視聴と、その時点での向き・間隔条件の整理。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2041026649794433381",
+      "source_url": "https://x.com/gbwind_r/status/2041026649794433381",
+      "date_jst": "2026-04-06T14:34:08.409000+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公式本文・日時・著者・返信親。提案だけを独立した発見カードにはしない。",
+      "remaining": "会話のその他の返信は未網羅。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2041087469219942853",
       "source_url": "https://x.com/komomonaka/status/2041087469219942853",
       "date_jst": "2026-04-06T18:35:48.890000+09:00",
@@ -775,6 +975,16 @@
       "status": "partly_checked",
       "what_checked": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 対象は文字の投稿で、配置一覧や上限表示の添付はない。",
       "remaining": "全返信の網羅と、当時以降の全ての修正報告は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2041124657500393591",
+      "source_url": "https://x.com/Mel_shota/status/2041124657500393591",
+      "date_jst": "2026-04-06T21:03:35.267000+09:00",
+      "title": "エモートをもらうための声掛け待ちを経験から補足",
+      "status": "partly_checked",
+      "what_checked": "公式の前半本文と引用元。FxTwitterの長文後半は補助取得だけ。",
+      "remaining": "来島誘致の人数・待ち時間など長文後半を原X表示で照合する。",
       "last_checked": "2026-12-14"
     },
     {

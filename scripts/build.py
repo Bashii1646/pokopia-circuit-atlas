@@ -7,6 +7,15 @@ import re
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
 records=d['records']
+notice_path=ROOT/'data/water-version-notices.json'
+if notice_path.exists():
+    policy=json.loads(notice_path.read_text(encoding='utf-8'))
+    missing=set(policy['records'])-{r['id'] for r in records}
+    if missing: raise ValueError('Unknown water-version record IDs: '+str(sorted(missing)))
+    for record in records:
+        if record['id'] in policy['records']:
+            record['version_notice']={**policy['default_notice'],**policy['records'][record['id']]}
+    (ROOT/'data/records.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 labels={c['id']:c['label'] for c in d['categories']}
 def write(name,text):
     p=ROOT/name
@@ -21,6 +30,10 @@ def card(r):
       f'**{author}** · {kind} · {r["evidence_label"]}',r['summary'],
       '分類：'+ ' / '.join(labels[c] for c in r['categories']),
       '[原投稿・記事]('+r['source_url']+')']
+    if r.get('version_notice'):
+        notice=r['version_notice']
+        version=notice.get('version_status_label') or ('使用Ver：'+notice['used_version'] if notice.get('used_version') else '使用Ver未確認')
+        out.append('> **'+notice['label']+'**\n>\n> '+notice['text']+'\n>\n> '+version+' · [バージョンの注意点](../guide/water-versions.md)')
     extras=[u for u in r['source_urls'] if u!=r['source_url']]
     if extras: out.append('補足・続き：'+' / '.join(f'[出典{i+2}]({u})' for i,u in enumerate(extras)))
     if r['relations']: out.append('関連：\n\n'+'\n'.join(f'- [{x["type"]}]({x["url"]})：{x.get("note","")}' for x in r['relations']))
