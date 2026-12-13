@@ -13,8 +13,12 @@ def write(name,text):
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(text.rstrip()+'\n',encoding='utf-8')
 def card(r):
-    out=[f'<a id="{r["id"]}"></a>',f'### {r["date_jst"][:10]} · {r["title"]}',
-      f'**{r["author_name"]} (@{r["author"]})** · {r["evidence_label"]}',r['summary'],
+    date=r['date_jst'][:10]
+    if r.get('date_end',date)!=date: date+=' 〜 '+r['date_end']
+    kind='過去メモ' if r.get('record_kind')=='notebook' else '公開記事' if r.get('source_type')=='article' else '動画の説明欄' if r.get('source_type')=='youtube' else '公開投稿・返信'
+    author=r['author_name']+((' (@'+r['author']+')') if ':' not in r['author'] else '')
+    out=[f'<a id="{r["id"]}"></a>',f'### {date} · {r["title"]}',
+      f'**{author}** · {kind} · {r["evidence_label"]}',r['summary'],
       '分類：'+ ' / '.join(labels[c] for c in r['categories']),
       '[原投稿・記事]('+r['source_url']+')']
     extras=[u for u in r['source_urls'] if u!=r['source_url']]
@@ -43,7 +47,7 @@ by_author=collections.defaultdict(list)
 for r in records: by_author[r['author']].append(r)
 authorlines=['# 作者別の参照先','[資料室トップ](README.md)','ここに名前があることは、全分野の発祥者という認定ではありません。投稿の著者・公開した工夫をたどる索引です。']
 for handle,rs in sorted(by_author.items(),key=lambda x:x[0].lower()):
-    authorlines.append('## '+rs[0]['author_name']+' (@'+handle+')\n\n'+'\n'.join(f'- {r["date_jst"][:10]} [{r["title"]}](timeline/{r["date_jst"][:7]}.md#{r["id"]})' for r in rs))
+    authorlines.append('## '+rs[0]['author_name']+(' (@'+handle+')' if ':' not in handle else '')+'\n\n'+'\n'.join(f'- {r["date_jst"][:10]} [{r["title"]}](timeline/{r["date_jst"][:7]}.md#{r["id"]})' for r in rs))
 write('authors.md','\n\n'.join(authorlines))
 (ROOT/'docs').mkdir(exist_ok=True)
 write('docs/data.js','window.ATLAS_DATA = '+json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')

@@ -59,12 +59,12 @@
     },
     {
       "id": "2036979216835846356",
-      "source_url": "https://x.com/i/status/2036979216835846356",
+      "source_url": "https://x.com/Nishiyu2424/status/2036979216835846356",
       "date_jst": "2026-03-26T10:31:05.194000+09:00",
-      "title": "@i の返信・参照先",
-      "status": "still_unavailable",
-      "what_checked": "[retry_still_unavailable] KYU公開資料harvest.mdに参照があるIDを再取得。FxTwitterは404、公式syndicationはHTTP200でも空オブジェクトで本文・著者・日時を得られなかった。",
-      "remaining": "削除・非公開・取得障害のいずれかは判別不可。内容を資料の周辺文から推定採録しない。",
+      "title": "@Nishiyu2424 の追加確認",
+      "status": "partly_checked",
+      "what_checked": "だいふくの2026年3月30日動画説明欄から、にし湯への明示参照URLを確認。X公式syndicationは本文なし、補助APIも取得できず。",
+      "remaining": "本人本文・日時・媒体・返信を確認する。第三者の「おそらく起源」という評価だけで発祥認定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -818,6 +818,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2097528096723439659",
+      "source_url": "https://x.com/kaoringo12/status/2097528096723439659",
+      "date_jst": "2026-09-09T12:30:43.103000+09:00",
+      "title": "@kaoringo12 の追加確認",
+      "status": "partly_checked",
+      "what_checked": "本人の引用元本文にYouTubeを見て真似したとの記述。",
+      "remaining": "動画URLと元作者を追う。現段階で元作者を推測しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2103791084388352096",
       "source_url": "https://x.com/daizya3100/status/2103791084388352096",
       "date_jst": "2026-09-26T19:17:35+09:00",
@@ -848,6 +858,26 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2118321160849104924",
+      "source_url": "https://x.com/ooomochikunnn/status/2118321160849104924",
+      "date_jst": "2026-11-05T21:34:55.907000+09:00",
+      "title": "@ooomochikunnn の追加確認",
+      "status": "partly_checked",
+      "what_checked": "11月5日の初心者向けツリークロック解説動画案内とURL https://youtu.be/mXJArMcMi9Y を確認。",
+      "remaining": "動画本体と概要欄の参考元を確認し、既存11月6日作品と統合して初心者の導線にする。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2127241282301108402",
+      "source_url": "https://x.com/daizya3100/status/2127241282301108402",
+      "date_jst": "2026-11-30T12:20:18.589000+09:00",
+      "title": "@daizya3100 の追加確認",
+      "status": "partly_checked",
+      "what_checked": "11月30日のジャンケン装置の機能分割説明を予告する本人本文・写真2枚の存在。",
+      "remaining": "具体的な説明は返信欄なので、そこを読んでから既存11月25日作例に追記する。告知1件を独立作例として増やさない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2129187111853281456",
       "source_url": "https://x.com/auber0gine/status/2129187111853281456",
       "date_jst": "2026-12-05T21:12:20+09:00",
@@ -858,6 +888,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2129576860933910603",
+      "source_url": "https://x.com/aminisi/status/2129576860933910603",
+      "date_jst": "2026-12-06T23:01:03.928000+09:00",
+      "title": "蓄積の幅を変えた際の停止条件を試す",
+      "status": "partly_checked",
+      "what_checked": "2マス幅と2×2の比較本文、引用元、動画添付。",
+      "remaining": "自己返信にある追加試験を確認する。本文にある暫定的な観測を確定仕様にしない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2130075223844368778",
       "source_url": "https://x.com/hya_sa/status/2130075223844368778",
       "date_jst": "2026-12-08T08:01:22+09:00",
@@ -865,6 +905,16 @@
       "status": "partly_checked",
       "what_checked": "段差水路、窓の手操作、アイテム移動と相談内容を確認。",
       "remaining": "正確な上昇条件と高さ、自動搬送化、変更前後のバージョン比較は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2130441029648331111",
+      "source_url": "https://x.com/nom_Dre/status/2130441029648331111",
+      "date_jst": "2026-12-09T08:14:57.805000+09:00",
+      "title": "@nom_Dre の追加確認",
+      "status": "partly_checked",
+      "what_checked": "本人が12月9日にワープロ解説 https://youtu.be/fowla-WcNIk を案内。",
+      "remaining": "動画内容確認後、既存ワープロ作例へ補足する。案内投稿だけで作例数は増やさない。",
       "last_checked": "2026-12-14"
     },
     {

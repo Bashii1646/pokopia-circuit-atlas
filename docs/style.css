@@ -175,4 +175,20 @@ select{width:100%;min-width:0;max-width:100%;height:42px;border:1px solid #d7ded
   .collection-note{column-gap:10px;padding:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media print{body{background:white;font-size:11px}.site-header nav,.guide-section,.filter-panel,.category-section,.load-more-wrap,.site-footer>a{display:none}.hero{padding:20px 0;gap:30px}.primary-link{display:none}.record-card{break-inside:avoid;box-shadow:none}.source-link:after{content:" (" attr(href) ")";font-size:9px}.timeline{padding:0}.timeline:before,.month-marker:before{display:none}.collection-note{background:white}main,.site-header,.site-footer{width:100%}}
+.collection-picker{margin:24px 0;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.collection-picker h3{font-size:16px;margin-bottom:12px}
+.collection-options{display:flex;flex-wrap:wrap;gap:8px}
+.collection-options button,.author-choices button{font:inherit;font-size:14px;min-height:46px;border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--white);color:var(--ink);text-align:left}
+.collection-options button[aria-pressed="true"],.author-choices button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.collection-options span{font-variant-numeric:tabular-nums;margin-left:8px}
+.collection-picker p{font-size:14px;line-height:1.85;margin:14px 0 0;color:var(--body)}
+.author-directory{margin:0 0 22px;border-bottom:1px solid var(--line)}
+.author-directory summary{font-size:16px;min-height:48px}
+.author-directory p{font-size:14px;line-height:1.8}
+.author-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;max-height:320px;overflow:auto;padding-bottom:16px}
+.author-choices button{overflow-wrap:anywhere}
+.related-authors{display:flex;gap:7px 10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px;margin:0 0 14px;font-size:14px;line-height:1.8}
+.related-authors>span:first-child{flex-basis:100%;font-weight:600;color:var(--muted)}
+.related-authors a{display:inline-flex;align-items:center;min-height:36px;overflow-wrap:anywhere;color:var(--green);text-underline-offset:3px}
+@media(max-width:650px){.collection-picker{padding:16px}.collection-options{display:grid;grid-template-columns:1fr;width:100%}.collection-options button{display:flex;justify-content:space-between;font-size:16px}.collection-picker p{font-size:15px}.author-choices{grid-template-columns:1fr}.author-choices button{font-size:16px}.related-authors a{min-height:44px}.related-authors{font-size:14px}}
+@media print{body{background:white;font-size:11px}.site-header nav,.guide-section,.filter-panel,.category-section,.collection-picker,.author-directory,.load-more-wrap,.site-footer>a{display:none}.hero{padding:20px 0;gap:30px}.primary-link{display:none}.record-card{break-inside:avoid;box-shadow:none}.source-link:after{content:" (" attr(href) ")";font-size:9px}.timeline{padding:0}.timeline:before,.month-marker:before{display:none}.collection-note{background:white}main,.site-header,.site-footer{width:100%}}

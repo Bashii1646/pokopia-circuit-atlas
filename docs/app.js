@@ -7,6 +7,7 @@
   const pageSize = 24;
   let visibleLimit = pageSize;
   let searchTimer;
+  let collection = 'posts';
   const fields = {
     q: byId('search-input'), category: byId('category-filter'),
     author: byId('author-filter'), month: byId('month-filter'),
@@ -77,6 +78,7 @@
       ...item, _index: index, _date: date, _time: Date.parse(date),
       _month: /^\d{4}-\d{2}/.test(date) ? date.slice(0, 7) : '',
       _categories: names, _author: author, _authorName: authorName,
+      _kind: item.record_kind || (text(item.id).startsWith('existing-') ? 'notebook' : 'post'),
       _scope: scope, _notes: notes, _relations: relations, _evidence: evidence,
       _search: normalize(combinedText),
     };
@@ -88,8 +90,9 @@
     categoryCounts.set(id, (categoryCounts.get(id) || 0) + 1);
   }
 
-  byId('record-total').textContent = niceNumber(records.length);
-  byId('author-total').textContent = niceNumber(authors.size);
+  const postRecords = records.filter((record) => record._kind === 'post');
+  byId('record-total').textContent = niceNumber(postRecords.length);
+  byId('author-total').textContent = niceNumber(new Set(postRecords.map((record) => record._author)).size);
   if (data.meta?.checked_at) byId('archive-date').textContent = `${dateLabel(data.meta.checked_at)} 更新`;
   if (data.meta?.coverage_note) byId('coverage-note').textContent = text(data.meta.coverage_note);
 
@@ -114,7 +117,7 @@
     addChip(text(category.id), text(category.label), categoryCounts.get(text(category.id)) || 0);
   }
   for (const [author, name] of [...authors.entries()].sort((a, b) => a[1].localeCompare(b[1], 'ja'))) {
-    option(fields.author, author, name === author ? name : `${name}（${author.startsWith('@') ? author : `@${author}`}）`);
+    option(fields.author, author, name === author || author.includes(':') ? name : `${name}（${author.startsWith('@') ? author : `@${author}`}）`);
   }
   for (const month of [...new Set(records.map((item) => item._month).filter(Boolean))].sort()) {
     option(fields.month, month, monthLabel(month));
@@ -124,6 +127,7 @@
   }
 
   const params = new URLSearchParams(window.location.search);
+  if (['posts', 'notebook', 'all'].includes(params.get('collection'))) collection = params.get('collection');
   for (const [key, field] of Object.entries(fields)) {
     const value = params.get(key);
     if (value != null && (key === 'q' || [...field.options].some((item) => item.value === value))) field.value = value;
@@ -131,6 +135,8 @@
   function updateUrl() {
     try {
       const url = new URL(window.location.href);
+      if (collection === 'posts') url.searchParams.delete('collection');
+      else url.searchParams.set('collection', collection);
       for (const [key, field] of Object.entries(fields)) {
         if (field.value && !(key === 'sort' && field.value === 'oldest')) url.searchParams.set(key, field.value);
         else url.searchParams.delete(key);
@@ -154,16 +160,41 @@
     const headingId = `record-heading-${record._index}`;
     card.setAttribute('aria-labelledby', headingId);
     const meta = element('div', 'record-meta');
-    const date = element('time', 'record-date', dateLabel(record._date));
+    const range = record.date_end && text(record.date_end).slice(0, 10) !== record._date.slice(0, 10);
+    const date = element('time', 'record-date', dateLabel(record._date) + (range ? ` 〜 ${dateLabel(record.date_end)}` : ''));
     if (Number.isFinite(record._time)) date.dateTime = record._date;
     meta.append(date);
     meta.append(element('span', 'record-author', record._authorName));
+    if (record._kind === 'notebook') meta.append(element('span', 'record-kind', '過去メモ'));
+    else if (record.source_type === 'article') meta.append(element('span', 'record-kind', '解説記事'));
+    else if (record.source_type === 'youtube') meta.append(element('span', 'record-kind', '動画の説明欄'));
+    else if (collection === 'all') meta.append(element('span', 'record-kind', '投稿・返信'));
     const badge = element('span', 'evidence-badge', record._evidence);
     badge.dataset.kind = evidenceKind(record._evidence);
     meta.append(badge);
     const heading = element('h3', '', record.title || 'タイトル未設定');
     heading.id = headingId;
     card.append(meta, heading, element('p', 'record-summary', record.summary || '概要を整理しています。'));
+    const relatedAuthors = [];
+    const seenRelated = new Set();
+    for (const relation of record._relations) {
+      const match = text(relation.url).match(/^https:\/\/(?:x|twitter)\.com\/([^/?#]+)(?:\/status\/\d+)?\/?$/);
+      if (!match || match[1].toLowerCase() === record._author.toLowerCase() || match[1] === 'i') continue;
+      const key = `${match[1].toLowerCase()}:${relation.type}`;
+      if (seenRelated.has(key)) continue;
+      seenRelated.add(key);
+      relatedAuthors.push({handle: match[1], ...relation});
+    }
+    if (relatedAuthors.length) {
+      const credits = element('div', 'related-authors');
+      credits.append(element('span', '', '関連する投稿者'));
+      for (const relation of relatedAuthors.slice(0, 4)) {
+        const item = link(`${relationLabel(relation.type)} · @${relation.handle}`, relation.url);
+        if (item) credits.append(item);
+      }
+      if (relatedAuthors.length > 4) credits.append(element('span', '', `ほか${relatedAuthors.length - 4}件は補足へ`));
+      card.append(credits);
+    }
     const bottom = element('div', 'record-bottom');
     const tags = element('div', 'record-tags');
     for (const id of record._categories) tags.append(element('span', 'record-tag', categoryMap.get(id)?.label || id));
@@ -219,6 +250,7 @@
   function filteredRecords() {
     const terms = normalize(fields.q.value).split(/\s+/).filter(Boolean);
     const filtered = records.filter((record) =>
+      inCollection(record) &&
       (!fields.category.value || record._categories.includes(fields.category.value)) &&
       (!fields.author.value || record._author === fields.author.value) &&
       (!fields.month.value || record._month === fields.month.value) &&
@@ -231,8 +263,42 @@
       return (a._time - b._time) * direction || a._index - b._index;
     });
   }
+  function inCollection(record) {
+    return collection === 'all' || record._kind === (collection === 'posts' ? 'post' : 'notebook');
+  }
+  const collectionButtons = [...document.querySelectorAll('#collection-options [data-collection]')];
+  for (const button of collectionButtons) {
+    const value = button.dataset.collection;
+    button.querySelector('span').textContent = niceNumber(value === 'all' ? records.length : records.filter((r) => r._kind === (value === 'posts' ? 'post' : 'notebook')).length);
+    button.addEventListener('click', () => { collection = value; refresh(true); });
+  }
+  function refreshCollection() {
+    const selected = records.filter(inCollection);
+    for (const button of collectionButtons) button.setAttribute('aria-pressed', String(button.dataset.collection === collection));
+    byId('collection-description').textContent = collection === 'posts'
+      ? '作者を問わず、公開投稿・返信・本人の解説資料を一つずつ読む年表です。初期表示は古い順。記事や動画の説明欄は種類を明記し、複数投稿をまとめた過去メモは別の一覧で読めます。'
+      : collection === 'notebook'
+        ? '以前の検証メモを保存した別冊です。ばっしーの記録が中心で、複数投稿や後日の訂正をまとめた項目を含みます。'
+        : '投稿単位の記録と、複数投稿をまとめた過去メモの両方を表示します。どちらも公開出典の要約で、整理単位が異なります。確認範囲は各項目に記載しています。';
+    for (const button of chipButtons) {
+      button.querySelector('small').textContent = niceNumber(selected.filter((r) => !button.dataset.category || r._categories.includes(button.dataset.category)).length);
+    }
+    const authorCounts = new Map();
+    for (const record of selected) authorCounts.set(record._author, (authorCounts.get(record._author) || 0) + 1);
+    const directory = document.createDocumentFragment();
+    for (const [author, count] of [...authorCounts.entries()].sort((a, b) => authors.get(a[0]).localeCompare(authors.get(b[0]), 'ja'))) {
+      const button = element('button', '', `${authors.get(author)}（${niceNumber(count)}）`);
+      button.type = 'button';
+      button.setAttribute('aria-pressed', String(fields.author.value === author));
+      button.addEventListener('click', () => { fields.author.value = fields.author.value === author ? '' : author; refresh(true); });
+      directory.append(button);
+    }
+    byId('author-directory').replaceChildren(directory);
+    return selected.length;
+  }
   function refresh(resetPage) {
     if (resetPage) visibleLimit = pageSize;
+    const collectionCount = refreshCollection();
     const results = filteredRecords();
     const shown = results.slice(0, visibleLimit);
     const fragment = document.createDocumentFragment();
@@ -245,7 +311,7 @@
       fragment.append(renderCard(record));
     }
     timeline.replaceChildren(fragment);
-    byId('results-count').textContent = `${niceNumber(results.length)}件の記録${results.length !== records.length ? ` / 全${niceNumber(records.length)}件` : ''}`;
+    byId('results-count').textContent = `${niceNumber(results.length)}件の記録${results.length !== collectionCount ? ` / この資料の全${niceNumber(collectionCount)}件` : ''}`;
     byId('shown-count').textContent = results.length ? `${niceNumber(results.length)}件中 ${niceNumber(shown.length)}件を表示` : '';
     byId('load-more').hidden = shown.length >= results.length;
     byId('empty-state').hidden = results.length > 0;

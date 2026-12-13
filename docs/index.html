@@ -37,8 +37,8 @@
         <p class="note-title">発見も、改良も、<br>その途中の訂正も。</p>
         <p>作者と原典を添えて記録します。「最古の確認例」と「発祥」は分けて読みます。</p>
         <div class="collection-stats">
-          <div><strong id="record-total">—</strong><span>収録項目</span></div>
-          <div><strong id="author-total">—</strong><span>投稿者・著者</span></div>
+          <div><strong id="record-total">—</strong><span>投稿・返信・記事</span></div>
+          <div><strong id="author-total">—</strong><span>年表の投稿者</span></div>
         </div>
       </aside>
     </section>
@@ -76,10 +76,26 @@
       </div>
       <p class="coverage-note" id="coverage-note">公開投稿・返信をもとにした、確認できた範囲の記録です。全投稿の網羅や発祥の断定を意味しません。</p>
 
+      <section class="collection-picker" aria-labelledby="collection-heading">
+        <h3 id="collection-heading">読む資料を選ぶ</h3>
+        <div id="collection-options" class="collection-options" role="group" aria-label="資料の種類">
+          <button type="button" data-collection="posts" aria-pressed="true">投稿・記事の年表 <span></span></button>
+          <button type="button" data-collection="notebook" aria-pressed="false">過去の検証メモ <span></span></button>
+          <button type="button" data-collection="all" aria-pressed="false">すべて <span></span></button>
+        </div>
+        <p id="collection-description">投稿単位の年表を古い順に表示します。</p>
+      </section>
+
       <div class="category-section">
         <h3 id="category-heading">ジャンルから探す</h3>
         <div id="category-chips" class="category-chips" aria-label="ジャンル"></div>
       </div>
+
+      <details class="author-directory">
+        <summary>投稿者から探す</summary>
+        <p>現在の資料に含まれる投稿者を名前順に表示します。件数は収録した記録数です。</p>
+        <div id="author-directory" class="author-choices"></div>
+      </details>
 
       <form class="filter-panel" id="filter-form" role="search" aria-label="資料を絞り込む">
         <div class="search-field">
@@ -97,7 +113,7 @@
 
       <div class="results-heading"><p id="results-count" role="status" aria-live="polite">資料を読み込んでいます…</p><p id="category-description"></p></div>
       <div id="timeline" class="timeline" aria-label="投稿の年表"></div>
-      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>該当する記録がありません</h3><p>キーワードを短くするか、絞り込みを解除してみてください。</p><button id="empty-reset" type="button" class="secondary-button">すべての記録を見る</button></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>該当する記録がありません</h3><p>キーワードを短くするか、絞り込みを解除してみてください。</p><button id="empty-reset" type="button" class="secondary-button">絞り込みを解除する</button></div>
       <div class="load-more-wrap"><button id="load-more" class="load-more" type="button" hidden>もっと表示する <span aria-hidden="true">↓</span></button><p id="shown-count"></p></div>
       <noscript><p class="noscript-note">検索と年表の表示にはJavaScriptが必要です。<a href="https://github.com/Bashii1646/pokopia-circuit-atlas">GitHubの資料一覧</a>からも読むことができます。</p></noscript>
     </section>
