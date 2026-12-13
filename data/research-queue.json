@@ -38,6 +38,26 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2029772401144434983",
+      "source_url": "https://x.com/hyjules_/status/2029772401144434983",
+      "date_jst": "2026-03-06T13:13:46+09:00",
+      "title": "雨が地面の水やりを助ける、と発売翌日に注意喚起",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14に公式syndicationと公開ミラーを新規取得。本文・作者・3月6日13:13:46 JSTの投稿日時、返信/引用なしを照合。原投稿はテキストのみで添付媒体なし。翌3月7日5:12:15 JSTの本人によるtipsスレッド案内2030013609645068635がこの投稿を公式引用することも確認。",
+      "remaining": "スレッド全返信・雨の定量条件は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2030013609645068635",
+      "source_url": "https://x.com/hyjules_/status/2030013609645068635",
+      "date_jst": "2026-03-07T05:12:15+09:00",
+      "title": "本人のtipsスレッド案内",
+      "status": "partly_checked",
+      "what_checked": "公式本文はtipsのスレッド案内。引用先2029772401144434983と一致。UTCでは3月6日、JSTでは3月7日。",
+      "remaining": "個別返信は未取得。案内文だけで全tipsを読んだ扱いにしない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2030017420350607469",
       "source_url": "https://x.com/btml1320/status/2030017420350607469",
       "date_jst": "2026-03-07T05:27:23+09:00",
@@ -2423,8 +2443,8 @@
       "date_jst": "2026-05-23T17:19:17+09:00",
       "title": "センサーで花火を一斉発射",
       "status": "partly_checked",
-      "what_checked": "X添付動画の外観・点火・花火の広がりを12点で確認。",
-      "remaining": "本文が言及する解説YouTubeショートの個別URLと手順全体は未確認。",
+      "what_checked": "公式チャンネル内検索から5/22一斉発射と5/23連続発射の2本を特定し、公式日時・本人概要欄・代表13時点を確認。",
+      "remaining": "X本文は個別Short URLを含まないため、告知先の一意な対応は未確定。全フレームと音声未確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2725,6 +2745,16 @@
       "status": "partly_checked",
       "what_checked": "既存の説明欄のみの確認に加え、実使用章13点と住みか作り/誘致章11点を視認。複数炉の炎と煙、ポケモンの仕事引受表示、施設内の住みか配置を確認。",
       "remaining": "素材が散らかされてから運ばれ、投入、加工、回収されるまでの連続工程と長時間の無人継続は未確認。建築全編/音声/説明欄の初版差分も未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2070535302817689921",
+      "source_url": "https://x.com/daizya3100/status/2070535302817689921",
+      "date_jst": "2026-06-27T00:50:59+09:00",
+      "title": "水車と電力が足りても通電しない現象",
+      "status": "still_unavailable",
+      "what_checked": "投稿ID完全一致、作者＋通電・水車・止まる、およびXドメイン限定の別検索を実施。本人の後続訂正・原因説明の個別一次URLは新たに確保できず。",
+      "remaining": "通電停止の原因を確定する本人返信と成立条件。検索で取得できなかったことは返信が存在しないことを意味しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -3648,6 +3678,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://medaka.5ch.io/test/read.cgi/poke/1772595815/",
+      "source_url": "https://medaka.5ch.io/test/read.cgi/poke/1772595815/",
+      "date_jst": null,
+      "title": "発売日早朝の水車と水路の匿名会話",
+      "status": "partly_checked",
+      "what_checked": "3月5日の水源から水車へ掘る失敗と、奥側へ掘ると成功したという匿名レスが検索結果に見える。X/動画への裏付けはない。",
+      "remaining": "個々の配置と作者を確認できないため、回路の発祥や確定した水流条件には使用しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://note.com/hya_sa",
       "source_url": "https://note.com/hya_sa",
       "date_jst": null,
@@ -3728,6 +3768,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.letsplayindex.com/channels/911978-96-kokonoe/videos",
+      "source_url": "https://www.letsplayindex.com/channels/911978-96-kokonoe/videos",
+      "date_jst": null,
+      "title": "九楼ココノエの一気に地面を潤す方法の紹介",
+      "status": "partly_checked",
+      "what_checked": "一覧に3月8日「水やり界隈に革命！一気に地面を潤す方法」が表示。3月5〜6日の候補ではない。",
+      "remaining": "個別動画ID・公開時刻・実演は未確認。この一覧URLの公開日として3月8日を設定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://www.reddit.com/r/Pokopia/comments/1s6umqk/how_to_build_a_fast_semiautomatic_farm_using_a/",
       "source_url": "https://www.reddit.com/r/Pokopia/comments/1s6umqk/how_to_build_a_fast_semiautomatic_farm_using_a/",
       "date_jst": null,
@@ -3745,6 +3795,16 @@
       "status": "partly_checked",
       "what_checked": "公開本文と返信にはSutopia/Spesusへの謝辞、winter8636・IzunaKhukoのXリンク。JSON直接取得は403。",
       "remaining": "Discord内の内容や正確な個別返信日時を未確認のまま、発祥や新規X投稿へ変換しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.whatsitlike.com.au/how-to-add-water-sources-in-pokemon-pokopia/",
+      "source_url": "https://www.whatsitlike.com.au/how-to-add-water-sources-in-pokemon-pokopia/",
+      "date_jst": null,
+      "title": "水源追加ガイドの公開日と検索表示の食い違い",
+      "status": "partly_checked",
+      "what_checked": "検索の一覧は3月6日と見えたが、本人記事HTMLはdatePublished=2026-03-08T18:24:44+10:00、dateModified=2026-03-09T09:56:24+10:00。本文にはRen-sy6iqのYouTubeコメントによる条件補足を明記。",
+      "remaining": "動画・コメント個別URL・本人X告知は未取得。公開当初に補足が存在したかは未確認。次の調査候補に残す。",
       "last_checked": "2026-12-14"
     },
     {

@@ -4,15 +4,15 @@
     "title": "ぽこあ ギミックと仕様の歴史資料室",
     "checked_at": "2026-12-14",
     "release_date": "2026-03-05",
-    "record_count": 702,
-    "source_count": 1186,
-    "author_count": 154,
+    "record_count": 705,
+    "source_count": 1189,
+    "author_count": 155,
     "coverage_note": "公開投稿・返信・引用先と既存記録からの選集。全投稿・全返信を網羅しておらず、発祥者の確定一覧ではありません。",
     "date_note": "日時はJST。複数投稿の要約は最古の参照日で並び、後の訂正を含む場合があります。",
     "months": {
-      "2026-03": 164,
+      "2026-03": 165,
       "2026-04": 179,
-      "2026-05": 120,
+      "2026-05": 122,
       "2026-06": 22,
       "2026-07": 11,
       "2026-08": 50,
@@ -22,7 +22,7 @@
       "2026-12": 80
     },
     "collection_counts": {
-      "post": 489,
+      "post": 492,
       "notebook": 213
     }
   },
@@ -166,6 +166,43 @@
       "date_precision": "second",
       "date_basis": "YouTube公式watch HTMLのplayerMicroformatRenderer.publishDateをJSTへ変換。現在の概要欄を初公開時へ遡及しない。",
       "origin_status": "公開された観察・解説の記録。最初の発見者や発祥者とは断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2029772401144434983",
+      "title": "雨が地面の水やりを助ける、と発売翌日に注意喚起",
+      "date_jst": "2026-03-06T13:13:46+09:00",
+      "date_end": "2026-03-06",
+      "author": "hyjules_",
+      "author_name": "Jules 🌱",
+      "categories": [
+        "basics",
+        "other-mechanisms"
+      ],
+      "summary": "Jules が、後で雨が降るため、地図全体を一か所ずつ手作業で水やりする必要はないとプレイヤーへ注意喚起。雨を利用して作業の手間を減らす、発売翌日の本人報告として記録する。",
+      "source_url": "https://x.com/hyjules_/status/2029772401144434983",
+      "source_urls": [
+        "https://x.com/hyjules_/status/2029772401144434983"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公式syndicationと公開ミラーを新規取得。本文・作者・3月6日13:13:46 JSTの投稿日時、返信/引用なしを照合。原投稿はテキストのみで添付媒体なし。翌3月7日5:12:15 JSTの本人によるtipsスレッド案内2030013609645068635がこの投稿を公式引用することも確認。",
+      "relations": [
+        {
+          "type": "後の本人による引用",
+          "url": "https://x.com/hyjules_/status/2030013609645068635",
+          "note": "翌3月7日5:12:15 JSTのtipsスレッド案内がこの投稿を引用。直接返信とは区別。"
+        }
+      ],
+      "notes": [
+        "原文は雨で水やりの手間を減らせるという経験談。雨の範囲、発生条件、うるおいの数値や持続時間を測定した投稿ではない。",
+        "原文にない雨を発生させる手順を、後の紹介記事からこの投稿の内容へ追加しない。",
+        "後続スレッドの全返信は未確認。",
+        "使用ゲーム版と現在の再現性は未確認。投稿日時から版を断定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "公式syndicationのcreated_atをJSTへ変換。",
+      "origin_status": "初期の公開報告として記録し、雨の仕様の最初の発見者とは認定しない。",
       "record_kind": "post"
     },
     {
@@ -15285,6 +15322,44 @@
       "last_reviewed": "2026-12-14"
     },
     {
+      "id": "post-youtube-1tEgijGE8pM",
+      "title": "花火の砲台32門をセンサーで一斉発射",
+      "date_jst": "2026-05-22T18:00:02+09:00",
+      "date_end": "2026-05-22",
+      "author": "kami_kun24",
+      "author_name": "かーくん",
+      "categories": [
+        "display-performance",
+        "basics"
+      ],
+      "summary": "かーくんが、設置上限と説明する32門の花火の砲台を、モーションセンサーでまとめて発射する作例を解説。確認した映像には窓とセンサーの連結、段に分けた砲台とセンサー、多数の導火線の点火と花火が映る。末尾では次回の連続発射を予告している。",
+      "source_url": "https://www.youtube.com/watch?v=1tEgijGE8pM",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=1tEgijGE8pM",
+        "https://twitter.com/kami_kun24"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "最終再確認。公式チャンネル内の花火・センサー検索から発見。公式watch metadataで作者・公開timestamp・現在概要欄を照合し、[0, 10, 20, 30, 40, 50, 60]秒の7点を視認。音声未確認。",
+      "relations": [
+        {
+          "type": "概要欄の本人Xリンク",
+          "url": "https://twitter.com/kami_kun24",
+          "note": "公式YouTube概要欄に直接リンク。5月23日のX告知には個別のShort URLがなく、どちらの動画を指したかは確定しない。"
+        }
+      ],
+      "notes": [
+        "32門が設置上限という値は作者の説明。ゲームの全条件・使用Verで独立確認したものではない。",
+        "映像は代表時点の部分確認で、音声と全フレームは未確認。発射の正確な同時性・間隔のF数・全配線の成立条件は測定していない。",
+        "動画内に別作品DQB2のスライム花火の挿入映像がある。この挿入部分をぽこあポケモンの作例として扱わない。",
+        "作者IDは公式YouTube概要欄の本人Xリンクに基づきkami_kun24へ統一。YouTubeチャンネルはUCda5lBvxdlS1SYgyH74QGzg。"
+      ],
+      "source_type": "youtube",
+      "date_precision": "second",
+      "date_basis": "YouTube公式watch由来の公開timestampをJSTに変換。現在概要欄を初公開時の内容へ遡及しない。",
+      "origin_status": "本人が公開した作例の記録。発祥・最初の発明とは断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XSP43",
       "title": "低いフィードバック配置",
       "date_jst": "2026-05-22T22:30:30+09:00",
@@ -15344,6 +15419,49 @@
       "last_reviewed": "2026-12-14"
     },
     {
+      "id": "post-youtube-2JZq_NE8cGI",
+      "title": "花火の砲台を並べて高速連続発射",
+      "date_jst": "2026-05-23T16:31:07+09:00",
+      "date_end": "2026-05-23",
+      "author": "kami_kun24",
+      "author_name": "かーくん",
+      "categories": [
+        "display-performance",
+        "basics"
+      ],
+      "summary": "かーくんが、モーションセンサーを利用して並べた花火の砲台を連続発射する作例を公開。確認した映像では長い通路脇の砲台、移動するプレイヤー、複数箇所で点火した導火線が見える。字幕は花火の補充を手動で行うと明記している。",
+      "source_url": "https://www.youtube.com/watch?v=2JZq_NE8cGI",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=2JZq_NE8cGI",
+        "https://twitter.com/kami_kun24"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "最終再確認。公式チャンネル内の花火・センサー検索から発見。公式watch metadataで作者・公開timestamp・現在概要欄を照合し、[0, 15, 30, 45, 60, 75]秒の6点を視認。音声未確認。",
+      "relations": [
+        {
+          "type": "概要欄の本人Xリンク",
+          "url": "https://twitter.com/kami_kun24",
+          "note": "公式YouTube概要欄に直接リンク。5月23日のX告知には個別のShort URLがなく、どちらの動画を指したかは確定しない。"
+        },
+        {
+          "type": "同じ作者の前日の一斉発射作例",
+          "url": "https://www.youtube.com/watch?v=1tEgijGE8pM",
+          "note": "前日動画末尾は次回の連続発射を予告。翌日の本人動画が連続発射を扱う。現在概要欄に動画相互の個別URLはない。"
+        }
+      ],
+      "notes": [
+        "32門が設置上限という値は作者の説明。ゲームの全条件・使用Verで独立確認したものではない。",
+        "映像は代表時点の部分確認で、音声と全フレームは未確認。発射の正確な同時性・間隔のF数・全配線の成立条件は測定していない。",
+        "高速は作者の表現。花火の補充は手動と字幕で説明されており、完全無人の補充・発射装置とはしない。",
+        "作者IDは公式YouTube概要欄の本人Xリンクに基づきkami_kun24へ統一。YouTubeチャンネルはUCda5lBvxdlS1SYgyH74QGzg。"
+      ],
+      "source_type": "youtube",
+      "date_precision": "second",
+      "date_basis": "YouTube公式watch由来の公開timestampをJSTに変換。現在概要欄を初公開時の内容へ遡及しない。",
+      "origin_status": "本人が公開した作例の記録。発祥・最初の発明とは断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2058100441649651897",
       "title": "センサーで花火を一斉発射",
       "date_jst": "2026-05-23T17:19:17+09:00",
@@ -15354,18 +15472,32 @@
         "display-performance",
         "basics"
       ],
-      "summary": "モーションセンサーを使って複数の花火を一斉に発射する作例を紹介した。 添付動画で、花火を上下に並べ、ふたつき窓や縦の扉とセンサーを組み合わせた配置を確認。扉・窓の状態が変わった後、複数の花火が点火し、空へ色違いの花火がまとまって上がる場面を示している。",
+      "summary": "モーションセンサーを使って複数の花火を一斉に発射する作例を紹介した。 添付動画で、花火を上下に並べ、ふたつき窓や縦の扉とセンサーを組み合わせた配置を確認。扉・窓の状態が変わった後、複数の花火が点火し、空へ色違いの花火がまとまって上がる場面を示している。 同じ作者の公式YouTubeで、前日5月22日の32門一斉発射解説と、5月23日の連続発射作例を確認。一斉発射動画には段状の砲台・窓・センサーが映り、Xの作例と対応する構造が見られる。",
       "source_url": "https://x.com/kami_kun24/status/2058100441649651897",
       "source_urls": [
-        "https://x.com/kami_kun24/status/2058100441649651897"
+        "https://x.com/kami_kun24/status/2058100441649651897",
+        "https://www.youtube.com/watch?v=1tEgijGE8pM",
+        "https://www.youtube.com/watch?v=2JZq_NE8cGI"
       ],
       "evidence_label": "原文を追加確認",
-      "review_scope": "第20巡より前の確認：公開投稿本文を確認。全返信・添付動画全編は未確認。 第20巡の確認：第20巡。公式本文・著者・日時を照合。約22.29秒の添付動画を0〜22秒の2秒間隔12点で視認。音声は未確認。",
-      "relations": [],
+      "review_scope": "第20巡より前の確認：公開投稿本文を確認。全返信・添付動画全編は未確認。 第20巡の確認：第20巡。公式本文・著者・日時を照合。約22.29秒の添付動画を0〜22秒の2秒間隔12点で視認。音声は未確認。 2026-12-14追加確認：最終再確認。Xに個別のYouTube URLはないため、同じ作者・内容・構造から対応候補を発見した補足。どのShortを告知したかの直接リンク照合ではない。",
+      "relations": [
+        {
+          "type": "同じ作者の対応する解説候補",
+          "url": "https://www.youtube.com/watch?v=1tEgijGE8pM",
+          "note": "一斉発射という題材と段状の配置が一致。Xから個別URLの直接リンクは確認できない。"
+        },
+        {
+          "type": "同じ作者の同日連続発射作例",
+          "url": "https://www.youtube.com/watch?v=2JZq_NE8cGI",
+          "note": "X告知と同じ日だが、個別URLがないため告知対象の確定には使わない。"
+        }
+      ],
       "notes": [
         "初回整理時の確認範囲：動画は未確認で、個数や信号経路は未整理。",
         "14〜16秒で多数の導火線が光り、18秒で複数色の弾道、20秒で広がった花火が見える。一斉発射の見た目は確認できるが、全段が同じゲームフレームで出力したとは測定していない。",
-        "動画は装置の外観と実演を示すが、全センサーの方向や全信号経路を再構成したわけではない。本文が案内するYouTubeショートの個別URLは今回特定していない。"
+        "動画は装置の外観と実演を示すが、全センサーの方向や全信号経路を再構成したわけではない。第20巡時点では本文が案内するYouTubeショートの個別URLを特定していなかった。最終再確認で本人動画2本を確認したが、X告知先の一意な対応は未確定。",
+        "Xの告知日時とYouTube公開日時は別々の一次資料として保持する。現在の説明欄を当時のX本文に含まれていた内容とはしない。"
       ],
       "source_type": "x",
       "date_precision": "second",

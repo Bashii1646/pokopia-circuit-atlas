@@ -123,7 +123,9 @@
     "author": "",
     "current_body_retrieval": true,
     "record_ids": [
-      "post-youtube-fDtv_ECCYws"
+      "post-youtube-fDtv_ECCYws",
+      "post-youtube-1tEgijGE8pM",
+      "post-youtube-2JZq_NE8cGI"
     ]
   },
   {
@@ -818,6 +820,15 @@
     "current_body_retrieval": true,
     "record_ids": [
       "post-youtube-fDtv_ECCYws"
+    ]
+  },
+  {
+    "url": "https://x.com/hyjules_/status/2029772401144434983",
+    "date_jst": "2026-03-06T13:13:46+09:00",
+    "author": "hyjules_",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2029772401144434983"
     ]
   },
   {
@@ -7089,6 +7100,16 @@
     ]
   },
   {
+    "url": "https://www.youtube.com/watch?v=1tEgijGE8pM",
+    "date_jst": "2026-05-22T18:00:02+09:00",
+    "author": "kami_kun24",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-youtube-1tEgijGE8pM",
+      "post-2058100441649651897"
+    ]
+  },
+  {
     "url": "https://x.com/Bashii1646/status/2057796570368917695",
     "date_jst": "2026-05-22T21:11:49+09:00",
     "author": "Bashii1646",
@@ -7140,6 +7161,16 @@
     "current_body_retrieval": true,
     "record_ids": [
       "post-2058003963535053302"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2JZq_NE8cGI",
+    "date_jst": "2026-05-23T16:31:07+09:00",
+    "author": "kami_kun24",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-youtube-2JZq_NE8cGI",
+      "post-2058100441649651897"
     ]
   },
   {
