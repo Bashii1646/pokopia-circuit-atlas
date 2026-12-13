@@ -62,7 +62,7 @@
 
   const categories = list(data.categories).filter((item) => item && item.id && item.label);
   const categoryMap = new Map(categories.map((item) => [text(item.id), item]));
-  const records = data.records.filter((item) => item && typeof item === 'object').map((item, index) => {
+  const records = data.records.filter((item) => item && typeof item === 'object' && item.publication_status !== 'temporarily_hidden').map((item, index) => {
     const date = text(item.date_jst);
     const names = list(item.categories).map(text);
     const author = text(item.author || item.author_name || '著者未確認');
@@ -258,11 +258,15 @@
       details.append(element('summary', '', '条件・確認した範囲'));
       const content = element('div', 'record-detail-content');
       if (record.source_review) {
-        content.append(element('span', 'detail-label', '保存資料の追加点検（2026年12月14日）'));
-        content.append(element('p', '', `今回の原文照合：${record.source_review.original_comparison}`));
+        content.append(element('span', 'detail-label', '出典・保存資料の追加点検（2026年12月14日）'));
+        content.append(element('p', '', `今回の本文照合：${record.source_review.original_comparison}`));
         content.append(element('p', '', record.source_review.text));
         content.append(element('p', '', '取得方法の許諾・規約適合、第三者素材の再配布許諾は未確認です。本文の保存や内容の照合とは区別しています。'));
         content.append(link('出典と取得方法の扱い', 'https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/RIGHTS.md'));
+      }
+      if (record.publication_review) {
+        content.append(element('span', 'detail-label', '未照合項目の再点検'));
+        content.append(element('p', '', record.publication_review.scope));
       }
       if (record._scope) {
         content.append(element('span', 'detail-label', 'これまでの調査で確認した範囲'));

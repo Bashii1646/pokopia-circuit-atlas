@@ -1,0 +1,1824 @@
+{
+  "checked_at": "2026-12-14",
+  "baseline_commit": "5d74330363e15d19b39677486fc604645817753c",
+  "baseline_ids_sha256": "467fccc9b31a7762f357f5bddc2eb3dbc8ad2cc02d2d8b9022876c8b72d158ac",
+  "reviewed_count": 198,
+  "decision_counts": {
+    "keep": 170,
+    "revise": 22,
+    "hide": 6
+  },
+  "comparison_counts": {
+    "original_partial": 165,
+    "unmatched": 25,
+    "search_excerpt": 2,
+    "owner_report": 6
+  },
+  "policy": "未照合だけでは非表示にしません。個別の根拠と表現を確認し、解消できない具体的な懸念が残る説明だけ掲載を保留します。原文の再配布許諾や法的適合を認定するものではありません。",
+  "records": [
+    {
+      "id": "post-youtube-fDtv_ECCYws",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのYouTube概要欄・作者・動画IDを部分照合。映像の具体描写は以前の部分視認記録を継承し、今回の全編再視聴ではない。",
+      "reason": "水の挙動を調べたことと飛沫差の原因未解明を概要欄から再照合。通路の具体描写は以前の10時点の媒体観察記録に依拠。 公開文は短い事実紹介で、未確認区間や音声の限界を既存注記が明示している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2029983396525658546",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "旧記録には転がり移動・ブロック破壊・ドロップ変化を6場面で観察した具体的根拠がある。現行文はその短い実演紹介に限られ、仕組みや最初の発見を断定していないため維持。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2030889039994458261",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "旧8場面の水流入・下段への流下・消失の観察で水門式の紹介は維持できる。ただし材料の集計根拠がない低コストという評価を削る。返信の着想と完成動作は引き続き区別する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-article-akilab-pocoa-clock",
+      "decision": "keep",
+      "comparison": "search_excerpt",
+      "scope": "著者サイトの検索インデックスに表示された本文と部分照合。元ページの直接表示は失敗し、図・動画本編は再確認していない。",
+      "reason": "著者ページの検索インデックス本文で、センサー1個・ドア1個、水を使った試作過程と開発者島紹介への参照を確認。 既存の短い要約と整合する。直接ページの再取得失敗と区別し、検索インデックスの範囲で部分照合とする。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-youtube-KpuV3VEd-uk",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのYouTube概要欄・作者・動画IDを部分照合。映像の具体描写は以前の部分視認記録を継承し、今回の全編再視聴ではない。",
+      "reason": "保存概要欄は畑作りという紹介のみ。10×10は作者の動画タイトル、地下施工の手順は以前の14時点の媒体観察記録に依拠。 公開文は短い事実紹介で、未確認区間や音声の限界を既存注記が明示している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-article-akilab-pocoa-calculator-explain",
+      "decision": "keep",
+      "comparison": "search_excerpt",
+      "scope": "著者サイトの検索インデックスに表示された本文と部分照合。元ページの直接表示は失敗し、図・動画本編は再確認していない。",
+      "reason": "著者ページの検索インデックス本文で、水による二入力、XORを下位桁・ANDを桁上がりにする説明と二つの表示を確認。 既存の短い要約と整合する。直接ページの再取得失敗と区別し、検索インデックスの範囲で部分照合とする。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2033479777764667670",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "旧9場面で扇風機・センサー列を確認した記録がある。KYU本人の公開資料でも2回に1回の検知による分周を解説し、同一の親投稿IDを埋め込む。具体的分周比は当時の投稿説明として扱い、映像での独立計数済みとはしない。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2033479779715076214",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "本人の説明だった8分・10分・20分を現在の原文でも独立計測でも裏付けられない。分周による長周期化という概要は親投稿を参照するKYU本人資料でも確認できるため、時間の断言を削って維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2033485722427203683",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "周期の精度に留保を付ける補足であり、具体的な未裏付けの測定値を新たに広める内容ではない。時計による分周そのものはKYU本人資料でも確認できる。訂正の文意を原文再照合済みとは表示しない。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "existing-external-rokina-20260318",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "公開中の著者note本文を該当節まで再照合。画像・埋め込み動画本編やゲーム内の独立実験は今回行っていない。",
+      "reason": "公開中の著者記事で四つの数値を再照合できたため、旧ノート参照だけという古い説明を更新する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-video-tlOAMA9hxo0",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのYouTube概要欄・作者・動画IDを部分照合。映像の具体描写は以前の部分視認記録を継承し、今回の全編再視聴ではない。",
+      "reason": "作者・動画ID・地下倉庫の紹介という概要欄を再照合。収納の具体配置は以前の17時点の媒体観察記録に依拠。 公開文は短い事実紹介で、未確認区間や音声の限界を既存注記が明示している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038137112697131163",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "KYU本人の公開資料に、じお・アルマ・Lueの3件への役割付き脚注がある。4件目の回避方法への名指し帰属は今回同じ形で再裏付けできないため、その断定を除き3件の参照に縮める。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/water.md"
+      ]
+    },
+    {
+      "id": "post-2038147733136232858",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "現行文は本人の考察を仮説として扱い、確定した内部仕様や数値を断言していない。旧本文確認記録からの継承と明示して維持し、今回の原文確認とは数えない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE01",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "相補状態での出力合成と後日の水への応用を、各投稿の時期を分けて要約している。常時電圧との混同も注記で回避されている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE02",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "一度きりの起動という制作報告を短く要約しており、全条件で成立する保証や発祥断定を加えていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038641817466654746",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "KYUへの水なし高速回路の紹介は保存本文と宛先対応で確認できる。参考関係と発祥認定を分けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038647753740628226",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "L字のみという説明を作者の当時の試行範囲に限定し、ゲーム全体の唯一の成立配置とは明確に区別している。旧確認記録として維持し、新たな原文照合済みとはしない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038648118452035783",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "方向依存は可能性、クラウド島は試験場所、本編は未検証と区別されており、未確定の仮説を一般仕様にしていない。旧本文確認記録を継承して維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038650470542254244",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "旧写真確認の対象と、北向き・起動・再ログインの条件が本文申告だったことを明示した記録がある。現行文は当時の制約を残しており、写真だけで方角や動作を確定していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038664386295009643",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "KYU本人資料の現象発見節でルカるかの先行実演への参照を確認できる。ただしこの個別返信の強い文意までは未照合なので、引用リンクと公開資料で確認できる紹介の関係に縮める。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2038664822058000669",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "KYU本人資料は相補状態の家具を二つずつ使う構成を説明している。一方、この返信でアルマの方式をどう理解したかという個人の認識は再裏付けできないため、比較・心理の説明を削って機構の補足へ縮める。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2038665302352003448",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "旧確認記録に引用先IDが保存され、現在文は公開例への短い応答に限定されている。独立発明や共同開発を断定していないため、原文未再照合の記録として維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038673166508458476",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "個別返信で参考になったと明言したことやマグマ用途の見通しは、現在本文で再照合できていない。本人公開資料から一般的参照は分かるが同じ発言の証拠ではないため、返信先の記録に縮める。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2038758037104775271",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "ランダム演出への提案を未完成の着想として区別している。完成した乱数回路や動作値を断言する内容ではないため、旧本文確認記録として維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2038781387717927167",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "旧8場面の時計・センサー列とつみきの変化の観察記録があり、KYU本人の回路資料も時計置換と時計自体の電源不要を裏付ける。画面全体が無電源という誤読を既存注記が防いでいる。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2038813823386394703",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。 KYU本人の公開回路資料で関連する機構・参照を補助確認したが、個別返信の全文確認とは区別する。",
+      "reason": "時計置換そのものは本人公開資料で確認できるが、知らなかったという個人の認識や受容の強い文意は元返信を再照合できていない。引用応答の記録と公開資料の部品指定へ縮める。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/circuit/clock.md"
+      ]
+    },
+    {
+      "id": "post-2038822037016490359",
+      "decision": "revise",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "旧8場面にブロック設置・撤去と窓の状態変化の具体観察があるため、その実演紹介は残す。全操作の非反応と5×5を個別本文なしで断言する部分を削り、条件付き範囲は別資料の補足として区別する。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://github.com/KYU49/Pokopia/blob/main/docs/water.md"
+      ]
+    },
+    {
+      "id": "post-2038850255803068695",
+      "decision": "hide",
+      "comparison": "unmatched",
+      "scope": "保存資料・公開資料を再確認しましたが、説明の核心となる根拠を確保できませんでした。本文を保留しています。",
+      "reason": "方向別の適用範囲を裏付ける根拠が不足し、再現条件を誤って案内する懸念が残るため。",
+      "unresolved_concern": "方向別の適用範囲を裏付ける根拠が不足し、再現条件を誤って案内する懸念が残るため。",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE03",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "高速入力時の表示異常についての観察であり、表示と内部状態を同一視していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE04",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "めざまし時計への置換の報告に限定され、すべての家具の無条件な置換へ広げていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE05",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "旧OR案を成功例として残さず、本人の訂正・撤回を中心に紹介している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE14",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文6件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "高速クロックで見た目に生じる現象の報告として要約しており、回路仕様の確定表にはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE07",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "同時入力と方角差についての本人試験として限定されている。内部処理の完全解明とはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE08",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "保存本文はセンサー検知について伝聞の言い方であり、本人の独立検証と誤認されないよう紹介情報と用途案に修正する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE10",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "窓と水源の同居を扱う本人報告と対応し、用途や成立条件を不必要に一般化していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-video-0UGopBOarLg",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのYouTube概要欄・作者・動画IDを部分照合。映像の具体描写は以前の部分視認記録を継承し、今回の全編再視聴ではない。",
+      "reason": "作者・動画ID・収納箱2種の章立てを概要欄で再照合。カメラ操作・額縁・階段状配置は以前の44時点の媒体観察記録に依拠。 公開文は短い事実紹介で、未確認区間や音声の限界を既存注記が明示している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE13",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "エアコンの入力ごとの反応パターンを扱う本文と対応する。電圧の常時状態ではなくイベント出力として読む注記を維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE15",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "同時ONの方角・高さ試験としての範囲を維持しており、全配置への一般則を作っていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE16",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "操作方法と寸法の報告が保存本文に対応しており、初期の伝聞紹介とは別の報告として扱われている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE17",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "同時性の条件と方向非依存を試した範囲が区別されている。任意のタイミングの論理XORとはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE18",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "AND試作の制約を残しており、未完成案を完成回路として紹介していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE20",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "ライトの遅延を初期の不安定観測として位置付けている。後の確定値を当初から既知だったように書いていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-youtube-T7AytoIhcYk",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのYouTube概要欄・作者・動画IDを部分照合。映像の具体描写は以前の部分視認記録を継承し、今回の全編再視聴ではない。",
+      "reason": "概要欄に参考作者3名の明記と窓ダッシュ・農園・省スペースの章立てを再照合。具体映像は以前の26時点の媒体観察記録に依拠。 公開文は短い事実紹介で、未確認区間や音声の限界を既存注記が明示している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE21",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "スキャン遅延表の訂正を含む本文に対応する。旧表だけを仕様として再利用する書き方を避けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE22",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "スキャン遅延だけで説明できないという本人の留保を保持している。推測を確定した内部仕様へ変更していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE23",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "天井抜けの報告内容と対応し、全建材や全高さでの再現性まで付け足していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM05",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "ブロックとドアでの水の挙動差を記録した要約で、未測定条件を一般化しない注記がある。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE24",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "うきくさを通行ゲートへ利用する本人の制作報告として対応する。参照例への関係を独占的な発祥と扱っていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE25",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "ボートとマグマの試行と後続補足を分けており、失敗を含む着想を完成品と誤認させない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE26",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "クラウド島の回収箱に関する本人報告と対応し、収録時の条件が一般仕様と混同されていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE35",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "給電エッジの言い間違いを訂正として記録している。誤記だけを抜き出す危険を避けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2042974432210358473",
+      "decision": "keep",
+      "comparison": "unmatched",
+      "scope": "個別X本文は今回再照合できず、以前の確認記録を参照。通常検索と元ページの確認でも本文を確保できなかった。新たな原文照合済みとは扱わない。",
+      "reason": "旧確認記録を継承しており、現行文は測定表の存在と限界の紹介に留め、未裏付けの各CT数値を掲載していない。確定CTへの転用を明確に止める注記もあるため維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE27",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "2Fから1Fへの本人訂正を中心に整理しており、初回測定値の確定扱いを避けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE28",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "見かけの点灯とセンサー信号の区別が本文に対応する。表示だけから信号の周期を断定していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE29",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "壁・床スイッチの初期点灯観測としての限定を保っている。後の測定結果との時系列も混同しない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE30",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "積み木・砂場の動作可能時間と出力可能時間を分けた初期の絞り込みとして記録している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE31",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "受け手との組合せに依存するという本文の仮説性を残し、アイテム固有の確定遅延へ書き換えていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE32",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "液体の初期速度測定の範囲に限定した記述であり、全版・全条件で不変な値として扱っていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE33",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "水流を使った送電機の往復という制作例と本文が対応している。速度や耐久性を別途保証していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM25",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "浸食による複数の検知を本人の検証例として記録している。全液体で常に二重出力という一般化をしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE34",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "直接操作とセンサー操作の違いという観察が保存本文に対応している。方角や他の遅延との区別も維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE37",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "周辺更新と蓄積解放の関係を初期仮説として扱っている。内部実装を解析した証拠とはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE38",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "液体切替の構成を本人の説明として紹介し、第三者の停電関連報告を自身の発見へ取り込む書き方を避けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-note-nbe66214baa28",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "公開中の著者note本文を該当節まで再照合。画像・埋め込み動画本編やゲーム内の独立実験は今回行っていない。",
+      "reason": "著者記事は半自動動画の元方式を2回のスイッチ操作と説明し、遅延で2回目を自動化する案を分けている。一度起動する方式という要約を、手動停止・再給水の方式に直して混同を防ぐ。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM26",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "大型ドアを中継範囲拡張へ使う案として対応する。完成回路や全寸法での成立とはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE41",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "ソースアートという作品紹介の要約で、作品の説明文そのものを転載していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE43",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "許可切替時にも出力されるという重要な制約が本文・要約ともに残り、純粋なゲートと混同しない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE44",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "タッツーを使う復帰の本人試行と対応する。任意の状態へ無条件にリセットできる説明を加えていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE45",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "カウンタのリセットと入力制限を分けた説明に対応する。リセット完了中の入力可否を曖昧にしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE46",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "上限ストッパーを持つ制作例の紹介に限定され、すべてのカウンタへ自動適用できるとはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE47",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "本人の上限設定式として扱う記述と保存本文が対応する。式の適用先を無制限に広げていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE48",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "16−N回の出力の構成と記憶案を分けて紹介している。後者を完成済みと誤認させない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE49",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "リセット中の入力禁止と追加1回の問題を残しており、成功例だけの紹介になっていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM27",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "分周出力の合成という本人説明に対応し、入力間隔や初期状態の制約を無視した万能性を付け足していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE52",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "噴水と蓄積の初期比較として限定され、後続の結論を過去にさかのぼらせていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE53",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "噴水と水の両方を検知する構成についての本文に対応する。全配置で二重検知になるとはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XE54",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "噴水本体と水流のどちらを読むかという方式の違いが本文に対応している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM28",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "本文の31F・18F・24Fは観察に基づく当時の見積りを含むため、後半も断定ではなく見積りであることを統一する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP05",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "滝・川の検知を扱う本人試験と対応する。液体運搬の現在仕様へ一般化していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP07",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "さらさらいわとの関係を扱う本人報告と対応する。内部処理が確定したという書き方はしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM09",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "相補的な二系統を使う説明が保存本文に対応する。イベントの合成と状態電圧の違いを維持している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM29",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "排他選択と周期変更の制作報告として対応する。設定や初期状態が不要であるとは書いていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP10",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文7件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "密着した複数スイッチを分離する本人報告に対応する。成功した構成と全配置の保証を区別している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM11",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文6件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "非水流の順序入力という制作報告が本文に対応する。複数日をまとめた記録を最初の投稿だけの内容としない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP18",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文9件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "保存本文内のON/OFF記載の矛盾を既存注記が明示しているため、未修正の誤記を仕様化する問題は解消済み。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP23",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文7件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "単品CT表だけでは説明できない方角条件の留保が本文と一致している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP21",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "方向依存を減らすANDの説明として対応する。すべての入力タイミングで論理ANDを保証する書き方を避けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP25",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文4件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "3マス間隔の旧構成として対応する。後日の密着改良と混同しない記述を維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-note-n4f926d7656fa",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "公開中の著者note本文を該当節まで再照合。画像・埋め込み動画本編やゲーム内の独立実験は今回行っていない。",
+      "reason": "マグマの到達・消失で約8秒ごとに反転し、上の窓で読み出す説明を本文で確認。約8秒は往復周期ではなく状態変化の間隔。 独立した短い要約であり、作者の留保と条件を維持する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP26",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文9件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "出力CT18Fは本人見積りとして記載されており、密着改良の条件を超えた断定になっていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP27",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "9・8・7等の距離検証と後続の補足を区別し、単一の普遍的上限にしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM30",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "逃げ水側を読むという本人の構成説明と対応する。単なる排水先ではなく監視対象としての役割を保持している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP28",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "循環リセットを旧水流カウンタの構成として紹介している。現在の全回路で無条件に復帰する保証はしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP29",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "ステップアップで処理を再利用する制作報告に対応する。任意の回路への一般化をしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP30",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文5件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "水源解放と閉鎖の記述差を既存注記が区別しており、リセット操作を一律の手順として断定していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM13",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "並列入力を含むワンショットの本人制作報告として対応する。完全な同時性や無制限の入力速度を付け足していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP33",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文3件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "風車と液体の試行結果に対応し、他の風・水家具へ無条件に広げていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM31",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文2件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "帰還信号を読む方角という配置条件が本文に対応している。方角非依存の保証へ変えていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP37",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "保存済みのミラー由来本文1件を投稿ID・URLと照合。X原ページと添付媒体は今回再確認していない。",
+      "reason": "送電切替を利用するクロックの制作報告と保存本文が対応する。ループの動作条件を単品CTと混同しない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM32",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "二進数の入力・出力例と4bit部の給電制御を、各保存投稿の役割を混同せずに要約している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP41",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "花火の連続出力と回数に関する制作報告の範囲を保持している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP43",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "小型帰還回路の構成と用途は保存本文の説明に対応している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP44",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "リセットと初期状態に関する当時の補足を要約しており、一般的な保証にはしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS22",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "16Fの暫定報告と5月30日の16F/32F訂正、6月13日の用途説明の時系列を修正する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS13",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水アートの構成説明と制作上の注意を保存本文と対応付けた。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM18",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水の到達範囲の報告を当時の条件に限定して扱っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP50",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "泥水に関する観察・提案を確定した一般仕様に拡張していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP52",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "遅延とパルスの用途を元の制作説明に沿って要約している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM33",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "無給電時の切替挙動と条件の説明が保存本文にある。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP53",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "コケ・カビゴン関連の制作内容と条件を独自の短い事実要約にしている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XSP59",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "逃げ道の役割の説明を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM34",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "エレベーターの階指定と回路の制作経緯を事実要約として保持できる。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM20",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "プレイヤーが押す挙動について、観察条件を超えた保証にしていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS01",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水中の木の成長に関する訂正を訂正前の主張と区別している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS39",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "液体と木の挙動の報告を保存本文の範囲で記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS12",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "疑似乱数の報告を内部原因の確定と混同しない注意が残っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS05",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "タッツーと水の条件に関する報告を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS28",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "潜水時の水源についての観察と解釈を区別している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM36",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "液体・変身・通路についての報告を短く言い換えている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS10",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水中の乾いた岩について、当時の条件を示す事実要約になっている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS33",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "原文は暫定的な整理なので、ガラス位置による液体表示を確定仕様と読まれない表現にする。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM37",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ブドウ・スイカと液体の挙動を、報告された条件に限って記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM39",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "32Fは原文で単にCTと記され、動作CTとの断定はできないため区分を保留する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS08",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "バブルマシンの出力についての保存本文と対応する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS07",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "バブルマシンの範囲についての実験報告であることを保持している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS32",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "スイカ運搬の失敗を成功例として誤掲載していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS29",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "海の水源を取り除く際の観察を当時の記録として扱っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM21",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "タッツーの条件説明と留保を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS04",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "更新前後の変化を扱っており、古い水の挙動を現在の仕様として一般化しない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS30",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水源と水流の違いについての報告を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS06",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "液体同士の切替でセンサー反応しないという条件付き報告を要約している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS14",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "交互入力・ステップの回路説明を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS15",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "折り返しタイミングの制作説明に沿っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS31",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "浅い・深い液体の比較は留保付きで、全面的な成立を断定していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS36",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "エレベーターの装飾とセンサーに関する注意を保存本文の範囲で記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM38",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水による単発出力の構成説明を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM40",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "チャイムのCTは未確定である旨が明示されており、未測定値を補っていない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM22",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "交互給電による中継の説明が保存本文にある。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM41",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "送電棒の表示上の不具合を、実際の給電状態と区別している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS21",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水車の給電についての実験報告を当時の条件で扱っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2098440775805923404",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "作者取材記事が当該返信を直接引用・リンクしている箇所を部分照合。X原ページと添付動画は未照合。",
+      "reason": "作者取材記事が当該返信を直接引用・リンクしており、追加機能の帰属と内容を部分照合できた。",
+      "unresolved_concern": "",
+      "supporting_urls": [
+        "https://automaton-media.com/articles/newsjp/20260914-467184/"
+      ]
+    },
+    {
+      "id": "existing-XM42",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ロード時のポケモンによる動作の報告を、普遍的な保証にせず記録している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS19",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "分周器の用途と動作について保存本文と対応している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM43",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "4拍の音楽回路に関する説明を制作例として要約している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XS16",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "偶数回リセットの説明を保存本文と照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM44",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ゴースト煙の457Fは暫定的な測定としての留保を保持している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN01",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "エンコーダーに関する構成・用途を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN05",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "洗濯機を使った挙動の説明を元投稿の範囲に限っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN03",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "2Fの帰還についての投稿内容と対応している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN04",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "速度選択の報告を別回路の値と混同していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM46",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "速度選択器の制作説明に沿っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN06",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "マップのタイル色についての観察を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN07",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "マップ表示の重みに関する観察と解釈を分けている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN08",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "マップ表示の高さに関する報告を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM47",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "タイルと区画についての説明を、発祥や確定内部実装と断定していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN09",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "区画に関する訂正と、無限動作を証明したものではない留保が残っている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN10",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "遠隔蓄積の挙動と使用条件を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN11",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "上下方向の同期についての報告を保存本文と対応付けた。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN12",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "境界に関する実験報告を範囲を限定して記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN13",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "遠隔周期についての説明を元の観察の範囲で記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN15",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "遠隔入力の再受付間隔についての保存本文と対応している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM48",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水の最初と末端の挙動を混同せず記述している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN16",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "指定回数による出力の制作経過が保存本文にある。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM49",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "蓄積CTに関する考察を確定した内部仕様とせず記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN17",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "蓄積式ステップカウンターの構成説明を保存本文と照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2130067616337444894",
+      "decision": "hide",
+      "comparison": "unmatched",
+      "scope": "保存資料・公開資料を再確認しましたが、説明の核心となる根拠を確保できませんでした。本文を保留しています。",
+      "reason": "元投稿の本文を確認できず、作者の観察と編集側の推測を区別できないため。",
+      "unresolved_concern": "元投稿の本文を確認できず、作者の観察と編集側の推測を区別できないため。",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN19",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "2列ずらしのリセットに関する結果と留保を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN20",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水クロックについての報告を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM50",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ドローンについての動作報告を短く独自に要約している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM54",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "おもちゃの電車の出力・CT・設置条件を保存本文で確認した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN21",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "棚の設置・挙動についての記録を保存本文と照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN22",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ラッパのCT・1対1出力と方角差について、動作条件の区別が保たれている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XDN23",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "カーテンと蓄積の組合せに関する制作説明を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM52",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "カーテンの1・1・0出力と連動制御の説明が保存本文にある。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM51",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "カーテンのCTと連動時間を区別した記載である。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM56",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "アイテム名とウッウに関する未確定箇所を注記しており、名称を勝手に確定していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM53",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "サイコロの直接操作時とセンサー入力時を区別した報告である。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-XM55",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "カーテンと蓄積の動作を保存本文と対応付けた。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-USR_I14",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ポケじゃらしの数値・追加ラグに関する本人報告と保存本文を照合した。媒体を今回再測定したという意味ではない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-USR_I15",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ビッグカーテンの2マス単位の伝達について保存本文を確認した。F/マスの平均と各段の時間を混同しない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-USR_I16",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "アートバルーンの遅延を確定内部原因とせず、つみき等との比較報告として記載している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131282645896265891",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水源配置の案は未確定の提案として扱われている。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131333325549982057",
+      "decision": "revise",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "開閉の両操作で動作するという本文は確認できた。過去の媒体確認を今回の観察と読める文を除く。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131363701332881641",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "窓の置換案を実証済みの一般手法として記載していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131365392937611590",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "ステージ収納と蓄積に関する報告を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131369403510104440",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "水の配置案は仮説としての留保を保持している。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131370075588624821",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "乾いた岩と窓のクロックに関する報告を保存本文に照合した。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "existing-evening-2131376796310630525",
+      "decision": "keep",
+      "comparison": "original_partial",
+      "scope": "以前のミラー取得で保存されたX本文を、投稿IDと対応付けて部分照合。X原ページの現状、添付媒体の全編、返信一覧全件は未照合。",
+      "reason": "144F・288Fの計測に関する投稿の範囲を保持し、全録画で同じ値と保証していない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131497231727690028",
+      "decision": "hide",
+      "comparison": "unmatched",
+      "scope": "保存資料・公開資料を再確認しましたが、説明の核心となる根拠を確保できませんでした。本文を保留しています。",
+      "reason": "配置と動作条件の根拠が不足し、再現方法を誤って案内する懸念が残るため。",
+      "unresolved_concern": "配置と動作条件の根拠が不足し、再現方法を誤って案内する懸念が残るため。",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131672660417663477",
+      "decision": "revise",
+      "comparison": "owner_report",
+      "scope": "運営者本人が直接説明した構成・条件に基づいて補足。公開X本文の再照合とは区別し、投稿動画全編の再確認とはしない。",
+      "reason": "以前の高速入力対応回路を再利用する本人説明はあるが、X本文の再紹介内容とは区別して記載する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131700261492269549",
+      "decision": "revise",
+      "comparison": "owner_report",
+      "scope": "運営者本人が直接説明した構成・条件に基づいて補足。公開X本文の再照合とは区別し、投稿動画全編の再確認とはしない。",
+      "reason": "指定初期状態が必要という本人説明に反するように読める「状態を問わず」を削除し、配置条件を明確にする。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131709704879403347",
+      "decision": "revise",
+      "comparison": "owner_report",
+      "scope": "運営者本人が直接説明した構成・条件に基づいて補足。公開X本文の再照合とは区別し、投稿動画全編の再確認とはしない。",
+      "reason": "4回上限・最後のNOT・方角・初期状態は本人説明で裏付けられる。X本文の照合や未確認の引用関係とは分ける。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131742996291104905",
+      "decision": "hide",
+      "comparison": "unmatched",
+      "scope": "保存資料・公開資料を再確認しましたが、説明の核心となる根拠を確保できませんでした。本文を保留しています。",
+      "reason": "提案と後続報告の対応が確かめられず、結果の経緯を誤って結び付ける懸念が残るため。",
+      "unresolved_concern": "提案と後続報告の対応が確かめられず、結果の経緯を誤って結び付ける懸念が残るため。",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131746973627912702",
+      "decision": "revise",
+      "comparison": "owner_report",
+      "scope": "運営者本人が直接説明した構成・条件に基づいて補足。公開X本文の再照合とは区別し、投稿動画全編の再確認とはしない。",
+      "reason": "時間内の蓄積開放回数とカーテン延長・各階の応用は本人説明で裏付けられる。X本文や引用関係を確認済みとはしない。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131752145905233920",
+      "decision": "revise",
+      "comparison": "owner_report",
+      "scope": "運営者本人が直接説明した構成・条件に基づいて補足。公開X本文の再照合とは区別し、投稿動画全編の再確認とはしない。",
+      "reason": "左カーテン・中レール・時計の役割は本人が直接説明している。窓の左右位置など投稿動画未照合の部分を除いて整理する。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131752615449133303",
+      "decision": "hide",
+      "comparison": "unmatched",
+      "scope": "保存資料・公開資料を再確認しましたが、説明の核心となる根拠を確保できませんでした。本文を保留しています。",
+      "reason": "原文と返信先の対応を確かめられず、結果を確定報告として扱えないため。",
+      "unresolved_concern": "原文と返信先の対応を確かめられず、結果を確定報告として扱えないため。",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131900543425823217",
+      "decision": "hide",
+      "comparison": "unmatched",
+      "scope": "保存資料・公開資料を再確認しましたが、説明の核心となる根拠を確保できませんでした。本文を保留しています。",
+      "reason": "利用条件を裏付ける本文を確認できず、適用範囲の誤案内が残るため。",
+      "unresolved_concern": "利用条件を裏付ける本文を確認できず、適用範囲の誤案内が残るため。",
+      "supporting_urls": []
+    },
+    {
+      "id": "post-2131931750100340872",
+      "decision": "revise",
+      "comparison": "owner_report",
+      "scope": "運営者本人が直接説明した構成・条件に基づいて補足。公開X本文の再照合とは区別し、投稿動画全編の再確認とはしない。",
+      "reason": "上下2段・前後に連動する幕・センサー隠しの制作は本人説明で確認できる。X動画の尺や本文を再確認したような記載は除く。",
+      "unresolved_concern": "",
+      "supporting_urls": []
+    }
+  ]
+}

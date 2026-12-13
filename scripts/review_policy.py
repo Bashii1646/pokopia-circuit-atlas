@@ -17,6 +17,20 @@ def apply(records):
     sourcefile=ROOT/'data/sources.json'
     sources=json.loads(sourcefile.read_text(encoding='utf-8'))
     source_audits={s['url']:s for s in audit['sources']}
+    # A private import may predate supporting sources added during publication review.
+    publication_path=ROOT/'data/publication-review.json'
+    if publication_path.exists():
+        publication=json.loads(publication_path.read_text(encoding='utf-8'))
+        sources_by_url={s['url']:s for s in sources}
+        for decision in publication['records']:
+            for url in decision.get('supporting_urls',[]):
+                if url not in source_audits:
+                    raise ValueError('Supporting source lacks an acquisition audit: '+url)
+                if url not in sources_by_url:
+                    sources_by_url[url]={'url':url,'date_jst':'','author':'','record_ids':[]}
+                if decision['id'] not in sources_by_url[url]['record_ids']:
+                    sources_by_url[url]['record_ids'].append(decision['id'])
+        sources=sorted(sources_by_url.values(),key=lambda s:s['url'])
     if {s['url'] for s in sources}!=set(source_audits):
         raise ValueError('Source URL set differs from acquisition audit; review it before publishing.')
     for s in sources:

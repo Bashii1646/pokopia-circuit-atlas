@@ -2,8 +2,10 @@
 from pathlib import Path
 import json
 import re
+import hashlib
 from collections import Counter
 from urllib.parse import urlparse,unquote
+from publication_policy import is_visible
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
 rs=d['records']; errors=[]
@@ -41,6 +43,11 @@ for p in ROOT.glob('**/*.md'):
                 require('id="'+fragment+'"' in destination,str(p.relative_to(ROOT))+': missing anchor '+target)
 require(d['meta']['record_count']==len(rs),'record_count mismatch')
 require(d['meta']['collection_counts']==dict(Counter(r['record_kind'] for r in rs)),'collection_counts mismatch')
+visible=[r for r in rs if is_visible(r)]
+hidden=[r for r in rs if not is_visible(r)]
+require(d['meta'].get('published_record_count')==len(visible),'Published count mismatch')
+require(d['meta'].get('temporarily_hidden_count')==len(hidden),'Withheld count mismatch')
+require(d['meta'].get('published_collection_counts')==dict(Counter(r['record_kind'] for r in visible)),'Published collection counts mismatch')
 audit=json.loads((ROOT/'data/source-audit.json').read_text(encoding='utf-8'))
 audited={r['id']:r for r in audit['records']}
 require(len(audit['records'])==len(rs) and set(audited)=={r['id'] for r in rs},'Source audit must cover every record exactly once')
@@ -50,6 +57,29 @@ require(sum(x['editorial_review']['original_comparison']=='未照合' for x in a
 overrides=json.loads((ROOT/'data/editorial-overrides.json').read_text(encoding='utf-8'))['records']
 require(len(overrides)==audit['editorial_review']['editorially_changed_records'],'Editorial correction record count mismatch')
 require(sum(len(v) for v in overrides.values())==audit['editorial_review']['changed_fields'],'Editorial correction field count mismatch')
+publication_path=ROOT/'data/publication-review.json'
+if publication_path.exists():
+    publication=json.loads(publication_path.read_text(encoding='utf-8'))
+    decisions={r['id']:r for r in publication['records']}
+    require(len(decisions)==len(publication['records'])==publication['reviewed_count'],'Publication decisions must be unique and complete')
+    require(publication['reviewed_count']==198,'Follow-up must cover the original 198 records')
+    require(hashlib.sha256(('\n'.join(sorted(decisions))+'\n').encode()).hexdigest()==publication['baseline_ids_sha256'],'Follow-up target ID set differs from the recorded baseline')
+    require(set(decisions)<={r['id'] for r in rs},'Unknown publication record')
+    require(Counter(r['decision'] for r in publication['records'])==publication['decision_counts'],'Publication decision totals mismatch')
+    for r in rs:
+        if r['id'] in decisions:
+            decision=decisions[r['id']]
+            require(bool(decision['scope'] and decision['reason']),r['id']+': missing individual review reason')
+            require(r.get('publication_review',{}).get('decision')==decision['decision'],r['id']+': publication decision drift')
+            require(is_visible(r)==(decision['decision']!='hide'),r['id']+': hidden status drift')
+    for r in hidden:
+        require(bool(decisions.get(r['id'],{}).get('unresolved_concern')),r['id']+': hidden without a specific concern')
+        require(r['id'] not in overrides,r['id']+': withdrawn prose remains in public overrides')
+        require(r['title']=='説明文を確認中の記録' and r['summary']=='説明の裏付けを確認中のため、本文の掲載を一時的に見合わせています。',r['id']+': withdrawn prose not sanitized')
+        require(not r['notes'] and all(not x.get('note') for x in r['relations']),r['id']+': hidden notes remain')
+        for folder in ['categories']:
+            require(not any(r['id'] in p.read_text(encoding='utf-8') for p in (ROOT/folder).glob('*.md')),r['id']+': hidden record remains in category index')
+        require(r['id'] not in (ROOT/'authors.md').read_text(encoding='utf-8'),r['id']+': hidden record remains in author index')
 for r in rs:
     narrative=json.dumps({k:r[k] for k in ['title','summary','review_scope','notes','relations']},ensure_ascii=False)
     require('research/' not in narrative,r['id']+': private evidence path offered to public readers')
@@ -57,7 +87,7 @@ policy=json.loads((ROOT/'data/water-version-notices.json').read_text(encoding='u
 for r in rs:
     require(r.get('source_review')==audited.get(r['id'],{}).get('source_review'),r['id']+': source review drift')
     require(r['evidence_label']==r.get('source_review',{}).get('label'),r['id']+': evidence label drift')
-    if r['id'] in policy['records']:
+    if is_visible(r) and r['id'] in policy['records']:
         require(r['date_jst'][:10]<'2026-08-05',r['id']+': broad water notice outside requested period')
         require(r.get('version_notice')=={**policy['default_notice'],**policy['records'][r['id']]},r['id']+': water notice policy drift')
     else:require('version_notice' not in r,r['id']+': stale water notice')
