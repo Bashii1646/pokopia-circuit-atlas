@@ -1042,6 +1042,14 @@
 
 - 2026-03-05 [海を切り開き、水しぶきの場所差を観察](timeline/2026-03.md#post-youtube-fDtv_ECCYws)
 
+## 夢追翔のJUKE BOX (@UCTIE7LM5X15NVugV7Krp9Hw)
+
+- 2026-08-08 [木の実回収からマグマ遅延・時計まで段階的に見せる回路解説](timeline/2026-08.md#post-youtube-SnY1p0yzdTs)
+
+## ありふれたししゃも / Shishamo (@UCxt6hWpcIpG4TBs-mX5Pntw)
+
+- 2026-07-19 [きのみ回収施設を温室に仕立て、取りこぼしを壁で修正](timeline/2026-07.md#post-youtube-PhQGBloS8dA)
+
 ## 浮輪 (@ukiwa_suma)
 
 - 2026-12-08 [既存のクロックと蓄積回路の干渉を検討](timeline/2026-12.md#post-2130067616337444894)
