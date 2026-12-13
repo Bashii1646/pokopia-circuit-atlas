@@ -2348,6 +2348,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2054528941147505123",
+      "source_url": "https://x.com/44machiAnchor/status/2054528941147505123",
+      "date_jst": "2026-05-13T20:47:25+09:00",
+      "title": "時計での再起動が動作中の回路を止める問題",
+      "status": "partly_checked",
+      "what_checked": "公式本文・直接返信親2054488657822941394を確認。親は同じ会話の2054485654227357713へ返信。自分の添付媒体なし。",
+      "remaining": "モクローで再起動すると正常動作中にも止めてしまう懸念、水と別液体の占有を使う案は提案段階。完成・成立の後続報告は未確認。既存カードの趣旨が一致するため新規/更新件数に含めない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2054914233087996031",
       "source_url": "https://x.com/daizya3100/status/2054914233087996031",
       "date_jst": "2026-05-14T22:18:26+09:00",
@@ -2355,6 +2365,16 @@
       "status": "partly_checked",
       "what_checked": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
       "remaining": "未取得の返信・派生投稿と、本文だけでは確定しない構成条件を追う。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2056346962354659350",
+      "source_url": "https://x.com/iku_5555/status/2056346962354659350",
+      "date_jst": "2026-05-18T21:11:35+09:00",
+      "title": "発電機と送電機の範囲を切り分ける検討",
+      "status": "partly_checked",
+      "what_checked": "配置写真と作者の質問を確認。",
+      "remaining": "実際の送電範囲や配置変更の比較、本人や第三者からの回答を確認できていない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2375,6 +2395,16 @@
       "status": "partly_checked",
       "what_checked": "公式本文・著者・日時と返された親を再照合。センサーへライトを付ける案を理解したという返信。実動作の成功報告ではない。",
       "remaining": "具体的な後続原典や媒体が見つかった場合に続行。現時点では独立採録しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2058100441649651897",
+      "source_url": "https://x.com/kami_kun24/status/2058100441649651897",
+      "date_jst": "2026-05-23T17:19:17+09:00",
+      "title": "センサーで花火を一斉発射",
+      "status": "partly_checked",
+      "what_checked": "X添付動画の外観・点火・花火の広がりを12点で確認。",
+      "remaining": "本文が言及する解説YouTubeショートの個別URLと手順全体は未確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2788,6 +2818,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2086339061804110086",
+      "source_url": "https://x.com/atemunn/status/2086339061804110086",
+      "date_jst": "2026-08-09T15:29:29+09:00",
+      "title": "角の柱・ななめガラスを使った開放的な家判定の報告",
+      "status": "partly_checked",
+      "what_checked": "X公式syndicationと公開ミラーを新規取得し、本文・作者・日時・返信/引用を照合。公式写真1枚を視認。柱、ガラス状の部品、扉を含む開いた囲いと、画面左上の「ちかくの生息地 あきや」を確認。",
+      "remaining": "使用版と現在の再現性は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2087792101056790881",
       "source_url": "https://x.com/MeloGame_/status/2087792101056790881",
       "date_jst": "2026-08-13T15:43:20+09:00",
@@ -2998,6 +3038,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2108383442316750959",
+      "source_url": "https://x.com/epicryellow/status/2108383442316750959",
+      "date_jst": "2026-10-09T11:25:59+09:00",
+      "title": "屋根を抜けたという報告",
+      "status": "partly_checked",
+      "what_checked": "公式本文、24.04秒動画0/4/8/12/16/20秒を視認。8秒は電磁浮遊で部材を持った天井付近、12秒は屋根上、16秒は外側、20秒は室内。作者はバグかと尋ねている。",
+      "remaining": "通過瞬間、再現配置、直接返信の内容、原因は未確定。植木の浮かせ設置と同じ原因だと結び付けない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://note.com/ccopedia/n/ndadc82daf39f",
       "source_url": "https://note.com/ccopedia/n/ndadc82daf39f",
       "date_jst": "2026-10-09T11:55:05.000+09:00",
@@ -3068,6 +3118,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2110368612859191386",
+      "source_url": "https://x.com/omizu_aruyo/status/2110368612859191386",
+      "date_jst": "2026-10-14T22:54:20+09:00",
+      "title": "しかくいうえ木を「たがやす」で回収し、上の草を空中に残す",
+      "status": "partly_checked",
+      "what_checked": "X公式syndicationと公開ミラーを新規取得し、本文・作者・日時・返信/引用を照合。27.03秒の公式動画を0〜24秒の3秒間隔9点と19〜26秒の1秒間隔8点（重複を除き15時点）で視認。12〜18秒に「たがやす」が選択され、21秒で植木1個、23秒で2個の回収表示。23〜26秒は下の植木がなくなっても草が同じ高さに残る。全編連続視聴ではなく、音声は未聴取。",
+      "remaining": "使用版と現在の再現性は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2110528319360024876",
       "source_url": "https://x.com/okayuuu0729/status/2110528319360024876",
       "date_jst": "2026-10-15T09:28:57+09:00",
@@ -3075,6 +3135,46 @@
       "status": "partly_checked",
       "what_checked": "水の出入りと前面への広がり、残る収穫物、原因候補の返信を確認。",
       "remaining": "センサーの全配置と向き、因果を切り分ける操作、修正後の動作は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2110596330506904026",
+      "source_url": "https://x.com/pokoa345/status/2110596330506904026",
+      "date_jst": "2026-10-15T13:59:12+09:00",
+      "title": "浮かせ設置をラグと縁へ広げた動画付き返信",
+      "status": "partly_checked",
+      "what_checked": "X公式syndicationと公開ミラーを新規取得し、本文・作者・日時・返信/引用を照合。公式の返信先は2110368612859191386。18秒の公式動画を0〜16秒の2秒間隔、計9時点で視認。6/8秒の下側視点と14秒の横側視点で、ラグと縁の下に地面まで空間がある。手順の実演ではなく設置後の確認。音声未聴取。おかゆの返信2110680013863584164も公式本文・親IDを確認。",
+      "remaining": "使用版と現在の再現性は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2110618315379122576",
+      "source_url": "https://x.com/atemunn/status/2110618315379122576",
+      "date_jst": "2026-10-15T15:26:34+09:00",
+      "title": "植木を使う浮かせ設置の対象例と、壁貼りアイテムの制限",
+      "status": "partly_checked",
+      "what_checked": "X公式syndicationと公開ミラーを新規取得し、本文・作者・日時・返信/引用を照合。公式quoted_tweet.id_strは2110368612859191386。公式写真2枚を視認。1枚目は浮いた座布団状の物、花の茂みを重ねた配置など。2枚目は植木の側面に壁付けの物を置こうとし「これは 平らなカベにつけよう」と表示される画面。",
+      "remaining": "使用版と現在の再現性は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2110680013863584164",
+      "source_url": "https://x.com/omizu_aruyo/status/2110680013863584164",
+      "date_jst": "2026-10-15T19:31:44+09:00",
+      "title": "Yのラグ・縁への適用報告に対するおかゆの返答",
+      "status": "partly_checked",
+      "what_checked": "公式本文・親ID・日時を新規取得。新条件を追加する内容ではなく、お礼の返信。",
+      "remaining": "なし。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2110948303777218937",
+      "source_url": "https://x.com/tacopan_vt/status/2110948303777218937",
+      "date_jst": "2026-10-16T13:17:49+09:00",
+      "title": "通常ブロック上の設置との違いを述べた返信",
+      "status": "partly_checked",
+      "what_checked": "X公式syndicationと公開ミラーを新規取得し、本文・作者・日時・返信/引用を照合。公式の返信先が2110368612859191386で一致。本文のみで、比較試験の添付媒体はない。",
+      "remaining": "使用版と現在の再現性は未確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -3145,6 +3245,16 @@
       "status": "partly_checked",
       "what_checked": "公式・ミラー本文は確認。親ID・引用IDがないため直前投稿への自己返信とは扱わない。",
       "remaining": "元の検証や会話が確認できれば関連補足として扱う。単独の断言だけで新仕様の証明にしない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2112549225674465295",
+      "source_url": "https://x.com/putsukuro_game/status/2112549225674465295",
+      "date_jst": "2026-10-20T23:19:19+09:00",
+      "title": "通り抜け絵画の作り方を記した自己返信",
+      "status": "still_unavailable",
+      "what_checked": "本文にリプ欄への案内あり。Teapaw作者/個別ページ、TwStalker個別ページは取得できず。作者＋通り抜け絵画＋作り方、ID、しかくい＋返信を検索したが直接返信URLに到達できなかった。",
+      "remaining": "具体的な自己返信リンクが見つかったら、工程と取り付け条件を補う。同じ失敗URLの反復は止める。",
       "last_checked": "2026-12-14"
     },
     {
@@ -3508,6 +3618,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://pokekun.com/thread.php?no=68571",
+      "source_url": "https://pokekun.com/thread.php?no=68571",
+      "date_jst": null,
+      "title": "家判定の本人Xへ到達した掲示板経路",
+      "status": "partly_checked",
+      "what_checked": "掲示板からatemunnの個別Xへの明示リンクを発見し公式原文へ移動。",
+      "remaining": "掲示板の利用者とX作者の関係や、先行考案を推定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://rusted-coil.hateblo.jp/entry/2026/03/11/140603",
       "source_url": "https://rusted-coil.hateblo.jp/entry/2026/03/11/140603",
       "date_jst": null,
@@ -3835,6 +3955,16 @@
       "status": "partly_checked",
       "what_checked": "第三者動画一覧の検索結果で候補動画が2026年6月1日18:30と表示されるタイトルに到達。これは随時変わる一覧URL自体の公開日ではない。現行一覧と2ページ目では個別動画IDをまだ特定できていない。",
       "remaining": "公式チャンネルまたは6月当時の紹介Xから個別IDを特定。何のバグかは未確認で、家具仕様として採録しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://zen5d8e08.twstalker.com/__jigons",
+      "source_url": "https://zen5d8e08.twstalker.com/__jigons",
+      "date_jst": null,
+      "title": "ピアのラグによるハロウィンテーブルと、回収前に小物を置く注意",
+      "status": "partly_checked",
+      "what_checked": "転載検索結果でpia_22aの本文を確認。植木を回収する前にテーブル上の物を置くと説明し、omizu_aruyoを参考作者に明記。ただし相対時刻のみで原典IDなし。TwStalker/Sotweは403、Teapaw作者ページは429。",
+      "remaining": "原典ID・正確な投稿日時・添付媒体を未確認。原典の仕様としてはまだ採録しない。",
       "last_checked": "2026-12-14"
     }
   ]
