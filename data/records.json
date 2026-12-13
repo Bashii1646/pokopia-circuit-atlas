@@ -4,15 +4,15 @@
     "title": "ぽこあ ギミックと仕様の歴史資料室",
     "checked_at": "2026-12-14",
     "release_date": "2026-03-05",
-    "record_count": 616,
-    "source_count": 1056,
-    "author_count": 120,
+    "record_count": 624,
+    "source_count": 1067,
+    "author_count": 125,
     "coverage_note": "公開投稿・返信・引用先と既存記録からの選集。全投稿・全返信を網羅しておらず、発祥者の確定一覧ではありません。",
     "date_note": "日時はJST。複数投稿の要約は最古の参照日で並び、後の訂正を含む場合があります。",
     "months": {
-      "2026-03": 154,
+      "2026-03": 159,
       "2026-04": 171,
-      "2026-05": 111,
+      "2026-05": 114,
       "2026-06": 19,
       "2026-07": 8,
       "2026-08": 42,
@@ -22,7 +22,7 @@
       "2026-12": 73
     },
     "collection_counts": {
-      "post": 403,
+      "post": 411,
       "notebook": 213
     }
   },
@@ -309,6 +309,68 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2030784628475175033",
+      "title": "アツアツスープパンのお供え効果を調理画面と一緒に紹介",
+      "date_jst": "2026-03-09T08:16:00+09:00",
+      "date_end": "2026-03-09",
+      "author": "kurotubanogame",
+      "author_name": "くろつば",
+      "categories": [
+        "other-mechanisms",
+        "basics"
+      ],
+      "summary": "くろつばが、アツアツスープパンの材料と、こけカビゴンに供えたときのポケモンが現れやすくなる効果を紹介。料理を自分で食べる場合のわざ強化と、お供えの効果を分けて確認できる初期の記録。",
+      "source_url": "https://x.com/kurotubanogame/status/2030784628475175033",
+      "source_urls": [
+        "https://x.com/kurotubanogame/status/2030784628475175033"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公式syndicationと公開ミラーで本文・作者・日時を照合。添付画像2枚を全体視認し、コムギ・スープ・ヒメリのみを選んだ調理画面、こけカビゴンのお供え効果の会話を確認。転載せず原投稿へのリンクを使用する。",
+      "relations": [],
+      "notes": [
+        "生息地への出現確率や効果倍率は画像から測定できない。投稿日は公式UTCをJSTへ変換した3月9日で、紹介記事の埋め込み表示の3月8日とは区別する。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "今回確認できた公開記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2030793307547430922",
+      "title": "マウスのポインターで岩を狙って連続破壊する操作例",
+      "date_jst": "2026-03-09T08:50:29+09:00",
+      "date_end": "2026-03-09",
+      "author": "rusted_coil",
+      "author_name": "さびたコイル",
+      "categories": [
+        "basics",
+        "movement"
+      ],
+      "summary": "さびたコイルが、マウスモードでポインターを動かして岩を次々に壊す様子を紹介。整地の操作を探す人向けに、本人が便利だと感じた発売初期の使用例として残す。",
+      "source_url": "https://x.com/rusted_coil/status/2030793307547430922",
+      "source_urls": [
+        "https://x.com/rusted_coil/status/2030793307547430922"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公式syndicationと公開ミラーで本文・作者・日時を照合。添付動画約9.54秒の0・2・4・6・8秒の5点を視認し、画面上のポインターの移動と岩の破壊が進む様子を確認。音声未確認。本人ブログにもこの投稿が埋め込まれている。",
+      "relations": [
+        {
+          "type": "本人の記事で紹介",
+          "url": "https://rusted-coil.hateblo.jp/entry/2026/03/11/140603",
+          "note": "3月11日初公開、現在のページには3月26日の更新表示がある。この記事の基礎知識欄が当該X投稿を埋め込んでいる。"
+        }
+      ],
+      "notes": [
+        "射程や作業速度を比較測定したものではない。連続全フレームや音声の確認ではなく、全操作設定までは特定していない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "今回確認できた公開記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2030820944995143843",
       "title": "地下鉄入口風の地下倉庫と、表示を添えた収納",
       "date_jst": "2026-03-09T10:40:18+09:00",
@@ -563,6 +625,40 @@
       "source_type": "x"
     },
     {
+      "id": "post-2031325190991253581",
+      "title": "毎日のお供えへ通うためのトロッコ路線",
+      "date_jst": "2026-03-10T20:04:00+09:00",
+      "date_end": "2026-03-10",
+      "author": "rusted_coil",
+      "author_name": "さびたコイル",
+      "categories": [
+        "movement",
+        "other-mechanisms"
+      ],
+      "summary": "さびたコイルが、こけカビゴンへ毎日お供えに通うための線路を設置。添付動画では水の上を横断する線路から、カビゴンのいる場所までトロッコで移動する。日々の用事に合わせた移動設備の例。",
+      "source_url": "https://x.com/rusted_coil/status/2031325190991253581",
+      "source_urls": [
+        "https://x.com/rusted_coil/status/2031325190991253581"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公式syndicationと公開ミラーで本文・作者・日時を照合。約11.58秒の添付動画を0・4・8秒と終端付近の9・10・11秒中心で視認。乗車、水上の線路の走行、カビゴン前の終点を確認。音声未確認。本人の後続ブログにも同投稿が埋め込まれている。",
+      "relations": [
+        {
+          "type": "本人の記事で用途を再説明",
+          "url": "https://rusted-coil.hateblo.jp/entry/2026/03/11/140603",
+          "note": "こけカビゴンのお供え物の項目で、毎日の移動用に線路を引く使い方として当該Xを紹介。"
+        }
+      ],
+      "notes": [
+        "自動発車・戻り動作・回路による制御までは確認していない。本文のお供え目的と、映像の移動例を区別する。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "今回確認できた公開記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2031352939747619131",
       "title": "地下の自宅から地上へ移動する配置",
       "date_jst": "2026-03-10T21:54:16+09:00",
@@ -616,6 +712,40 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2031607195864080596",
+      "title": "地下に家の判定を隠して地上の景観を保つ方法",
+      "date_jst": "2026-03-11T14:44:35+09:00",
+      "date_end": "2026-03-11",
+      "author": "heal08426",
+      "author_name": "エアルの中の人",
+      "categories": [
+        "movement",
+        "other-mechanisms"
+      ],
+      "summary": "エアルの中の人が、地下に扉と家具を置いて家として認識させ、低い家具を敷き詰めた上を埋め戻す方法を紹介。地上に壁を見せずポケモンの住まいを用意する建築テクニックで、本文では電柱の地中化とも併用できるとしている。",
+      "source_url": "https://x.com/heal08426/status/2031607195864080596",
+      "source_urls": [
+        "https://x.com/heal08426/status/2031607195864080596"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公式syndicationと公開ミラーで本文・作者・日時を照合。添付写真4枚を全体視認。掘削した穴、扉と家具を置いた時の「あきや」表示、内部を埋めた状態、地上を埋め戻して住人付きの家表示が出ている状態を確認。静止画の施工例として採録。",
+      "relations": [
+        {
+          "type": "本人の後続返信",
+          "url": "https://x.com/heal08426/status/2037509871659360454",
+          "note": "3月27日。花壇の地下に2軒を作った例と、明るさの好みに応じて家具を選ぶ補足。"
+        }
+      ],
+      "notes": [
+        "ポケモンが地中へ入り込むのを防ぐ目的は本文の説明。写真だけで全種類のポケモンや再ロード後の挙動まで確認したものではない。使用Verを投稿日から断定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "今回確認できた公開記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -3567,6 +3697,40 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037509871659360454",
+      "title": "家判定を花壇の地下に隠し、埋める家具の明かりも調整",
+      "date_jst": "2026-03-27T21:39:43+09:00",
+      "date_end": "2026-03-27",
+      "author": "heal08426",
+      "author_name": "エアルの中の人",
+      "categories": [
+        "movement",
+        "other-mechanisms"
+      ],
+      "summary": "エアルの中の人が、地下に家を作る方法への自己返信でフラワーガーデンの実例を公開。地下に2軒を設けて複数のポケモンを住まわせ、明るい場所を好む場合は埋める家具をキノコの明かりにする案を補足している。",
+      "source_url": "https://x.com/heal08426/status/2037509871659360454",
+      "source_urls": [
+        "https://x.com/heal08426/status/2037509871659360454"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公式syndicationと公開ミラーで本文・作者・日時と返信先2031607195864080596を照合。添付写真1枚を全体視認し、花壇・水路・東屋とポケモンのいる地上景観を確認。地下2軒やキノコの明かりの配置は写真で露出しておらず、作者本文での説明として区別する。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/heal08426/status/2031607195864080596",
+          "note": "地下に扉と家具を埋めて家判定を作る、3月11日の本人手順紹介への直接返信。"
+        }
+      ],
+      "notes": [
+        "花壇に暮らす様子は静止画で、家の内部・住人全員・継続動作を同時に確認したものではない。水路は景観として写るもので物品運搬の記録ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "今回確認できた公開記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -11176,6 +11340,48 @@
       "source_type": "x"
     },
     {
+      "id": "post-note-n497498c7e994",
+      "title": "使用ツールを明記した「ポケモンセンターBGM」のおんぷマット設計図",
+      "date_jst": "2026-05-01T08:54:02.000+09:00",
+      "date_end": "2026-05-01",
+      "author": "note:yuchinsan",
+      "author_name": "ゆうちん♪音楽あれこれ🌼",
+      "categories": [
+        "display-performance",
+        "other-mechanisms"
+      ],
+      "summary": "ゆうちんが、メロディのみと伴奏付きの2種類の演奏を紹介し、設計図の一部を公開。使用した「おんぷマットメーカー」へ明示的にリンクしている。画像には番号付きの線路沿いにセンサーと音名を付けたマットが並び、演奏を配置図として共有する例になっている。",
+      "source_url": "https://note.com/yuchinsan/n/n497498c7e994",
+      "source_urls": [
+        "https://note.com/yuchinsan/n/n497498c7e994",
+        "https://matmaker.sota56.com/",
+        "https://www.youtube.com/watch?v=9KjZebrD354"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "本人noteの本文、作者、公開日時をHTMLのBlogPostingと公式note APIで照合。dateModifiedも公開日時と一致。掲載された設計図画像1枚を視認。埋め込み動画はURL・公式oEmbedのタイトルと投稿者までで、動画本編は確認していない。",
+      "relations": [
+        {
+          "type": "使用ツールを明示",
+          "url": "https://matmaker.sota56.com/",
+          "note": "本文の「使用ツール」欄に名前とURLを記載。後の紹介記事ではなくツール自体への参照。"
+        },
+        {
+          "type": "本人記事の埋め込み演奏動画",
+          "url": "https://www.youtube.com/watch?v=9KjZebrD354",
+          "note": "note本文の動画IDを照合。公式oEmbedは「ゆうちん先生 Minecraft Music」と同名の設計図動画を返す。動画自体は未視聴。"
+        }
+      ],
+      "notes": [
+        "本文と設計図の一部を確認。埋め込み演奏動画の音声・動作や、図全体の再現性は今回確認していない。",
+        "作者のツール紹介記事より公開時刻が早い。利用例の日時を根拠に、ツールの正式公開日や演奏方式の発祥を断定しない。"
+      ],
+      "source_type": "article",
+      "date_precision": "second",
+      "date_basis": "記事HTMLのdatePublishedと公式note APIのpublish_atが一致。dateModifiedは同日時。",
+      "origin_status": "使用ツールを明示した利用・共有例。演奏方式やツールの発祥認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XSP05",
       "title": "滝クロック・川の検知",
       "date_jst": "2026-05-01T10:31:23+09:00",
@@ -11205,6 +11411,51 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "source_type": "x"
+    },
+    {
+      "id": "post-note-nb72993f484ea",
+      "title": "作曲とゲーム内の配置図をつなぐ「おんぷマットメーカー」の作者紹介",
+      "date_jst": "2026-05-01T18:34:06.000+09:00",
+      "date_end": "2026-05-01",
+      "author": "note:goro56pika",
+      "author_name": "奏多56_SOTA56",
+      "categories": [
+        "display-performance",
+        "basics",
+        "other-mechanisms"
+      ],
+      "summary": "奏多56が、おんぷマット演奏の作曲と配置図作成を支援するWebツールを紹介。確認した本文では、直線の演奏配置を生成する作曲ツールと、線路・センサー・マットを自由に置く設計図ツールを説明している。方角による音階の変化やトロッコのテンポも、設計に関わる条件として整理した記事。",
+      "source_url": "https://note.com/goro56pika/n/nb72993f484ea",
+      "source_urls": [
+        "https://note.com/goro56pika/n/nb72993f484ea",
+        "https://matmaker.sota56.com/",
+        "https://matmaker.sota56.com/about",
+        "https://note.com/yuchinsan/n/n497498c7e994"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "本人noteの全文と作者、公開日時をHTMLと公式note APIで照合。dateModifiedはHTMLで確認。現行公式サイトとabout本文、X/YouTubeへの作者リンクを確認。紹介動画9JO9FiLHzGoは公式oEmbedで投稿者・タイトルを確認しただけで、本編は未視聴。",
+      "relations": [
+        {
+          "type": "作者が紹介するツール",
+          "url": "https://matmaker.sota56.com/",
+          "note": "記事がツールへリンク。公式サイトと本人noteの両方がgoro56pikaのXアカウントを明示する。"
+        },
+        {
+          "type": "関連する利用者の明示例",
+          "url": "https://note.com/yuchinsan/n/n497498c7e994",
+          "note": "利用者記事は同じツール名とURLを明記。この記事への引用ではなく、同じツールへの参照として接続する。"
+        }
+      ],
+      "notes": [
+        "初公開は5月1日、確認した本文の更新日時は5月4日22:58:05 JST。初版の保存本文は未確認で、個々の機能説明がすべて初公開時にあったとは扱わない。",
+        "公式ツールの現在の説明ページも確認したが、現在の機能を5月1日の実装として遡及しない。実際の操作・再生・画像出力は今回試していない。",
+        "音域・センサー範囲・約BPM200などは作者の説明であり、この調査で独立計測した値ではない。"
+      ],
+      "source_type": "article",
+      "date_precision": "second",
+      "date_basis": "HTMLのdatePublishedと公式note APIのpublish_at。dateModified=2026-05-04T22:58:05.000+09:00を別に保持。",
+      "origin_status": "作者によるツール紹介の記録。公開当初の全機能や演奏方式の初出は確定していない。",
+      "record_kind": "post"
     },
     {
       "id": "existing-XSP07",
@@ -14435,6 +14686,44 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "source_type": "x"
+    },
+    {
+      "id": "post-article-rusted-coil-20260527-153643",
+      "title": "参考動画を明示し、仕事効率と温泉・食事・休息を整理した記事",
+      "date_jst": "2026-05-27T15:36:43+09:00",
+      "date_end": "2026-05-27",
+      "author": "rusted_coil",
+      "author_name": "さびたコイル（rusted_coil）",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "さびたコイルがMSensei NTDの動画を明示し、ポケモンの仕事に関わる気分・食事・休息を整理。温泉と交流場所を用意し、仕事場の近くに料理を複数入れられるバスケットを置く考え方を紹介している。掲載写真には小さな温泉、大きな温泉施設、バスケットを置いた作業場が見える。",
+      "source_url": "https://rusted-coil.hateblo.jp/entry/2026/05/27/153643",
+      "source_urls": [
+        "https://rusted-coil.hateblo.jp/entry/2026/05/27/153643",
+        "https://www.youtube.com/watch?v=ahlHir4Aeok"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "本人記事全文、署名、HTMLのdatePublished/dateModified、埋め込み先を照合。本文の画像3枚を視認。参考動画の公式oEmbedで作者とタイトルを確認。写真は温泉と設備の例で、作業効率の連続観測や動画本編の検証はしていない。",
+      "relations": [
+        {
+          "type": "明示された参考動画",
+          "url": "https://www.youtube.com/watch?v=ahlHir4Aeok",
+          "note": "記事冒頭に埋め込み。公式oEmbedでMSensei NTDの「Mood, Toys, Food, & Other Secret Tips Beginner and Pro Players NEED to KNOW for Pokemon Pokopia」と照合。発祥認定ではない。"
+        }
+      ],
+      "notes": [
+        "記事は参考動画を自分なりにまとめたと明記している。すべてを筆者自身が新たに発見・検証した記録とはしない。",
+        "仕事をする時間帯が決まるという説明には推測表現があり、夜にチラーミィが仕分けをしなかった例を添えている。全ポケモン共通の確定条件とは扱わない。",
+        "静止画から仕事効率の変化や内部的な気分値を測定できない。温泉の条件と補給の効率は記事の説明として記録する。",
+        "初公開15:36:43、更新15:37:07 JST。現在本文を確認しており、24秒前の初版本文との差分は未確認。参考動画はタイトル・著者の照合までで本編は未視聴。"
+      ],
+      "source_type": "article",
+      "date_precision": "second",
+      "date_basis": "本人記事HTMLのArticle.datePublished。dateModified=2026-05-27T15:37:07+09:00を別に保持。",
+      "origin_status": "明示参考元のあるまとめと作者の観察例。各仕様の最初の発見者を認定するものではない。",
+      "record_kind": "post"
     },
     {
       "id": "post-2059850894968324523",
