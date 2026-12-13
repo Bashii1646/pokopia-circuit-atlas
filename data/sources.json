@@ -8094,7 +8094,8 @@
     "author": "daizya3100",
     "current_body_retrieval": true,
     "record_ids": [
-      "post-2088210711113781334"
+      "post-2088210711113781334",
+      "post-2088241522043191587"
     ]
   },
   {
@@ -8119,9 +8120,39 @@
     "url": "https://x.com/Bashii1646/status/2088233997025562786",
     "date_jst": "2026-08-14T20:59:17+09:00",
     "author": "Bashii1646",
-    "current_body_retrieval": false,
+    "current_body_retrieval": true,
     "record_ids": [
-      "existing-XS11"
+      "existing-XS11",
+      "post-2088241522043191587"
+    ]
+  },
+  {
+    "url": "https://x.com/daizya3100/status/2088241522043191587",
+    "date_jst": "2026-08-14T21:29:11+09:00",
+    "author": "daizya3100",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2088210711113781334",
+      "post-2088241522043191587"
+    ]
+  },
+  {
+    "url": "https://x.com/daizya3100/status/2088242600272961824",
+    "date_jst": "2026-08-14T21:33:28+09:00",
+    "author": "daizya3100",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2088210711113781334",
+      "post-2088241522043191587"
+    ]
+  },
+  {
+    "url": "https://x.com/daizya3100/status/2088244101200384488",
+    "date_jst": "2026-08-14T21:39:26+09:00",
+    "author": "daizya3100",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2088241522043191587"
     ]
   },
   {
@@ -8243,6 +8274,27 @@
     ]
   },
   {
+    "url": "https://x.com/chocrab_1226/status/2089703364137521179",
+    "date_jst": "2026-08-18T22:18:01+09:00",
+    "author": "chocrab_1226",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2089703364137521179",
+      "post-2089910229035008386"
+    ]
+  },
+  {
+    "url": "https://x.com/sakumo170/status/2089910229035008386",
+    "date_jst": "2026-08-19T12:00:01+09:00",
+    "author": "sakumo170",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2089703364137521179",
+      "post-2089910229035008386",
+      "post-2090764017933713413"
+    ]
+  },
+  {
     "url": "https://x.com/Bashii1646/status/2090082416090288307",
     "date_jst": "2026-08-19T23:24:14+09:00",
     "author": "Bashii1646",
@@ -8273,9 +8325,20 @@
     "url": "https://x.com/Bashii1646/status/2090199799572443555",
     "date_jst": "2026-08-20T07:10:40+09:00",
     "author": "Bashii1646",
-    "current_body_retrieval": false,
+    "current_body_retrieval": true,
     "record_ids": [
-      "existing-XS28"
+      "existing-XS28",
+      "post-2090764017933713413"
+    ]
+  },
+  {
+    "url": "https://x.com/sakumo170/status/2090764017933713413",
+    "date_jst": "2026-08-21T20:32:41+09:00",
+    "author": "sakumo170",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2089910229035008386",
+      "post-2090764017933713413"
     ]
   },
   {
@@ -8291,9 +8354,10 @@
     "url": "https://x.com/Bashii1646/status/2091151112338329741",
     "date_jst": "2026-08-22T22:10:51+09:00",
     "author": "Bashii1646",
-    "current_body_retrieval": false,
+    "current_body_retrieval": true,
     "record_ids": [
-      "existing-XM22"
+      "existing-XM22",
+      "post-2093924636111319064"
     ]
   },
   {
@@ -8387,12 +8451,40 @@
     ]
   },
   {
+    "url": "https://x.com/kujiran2015/status/2093946611844227115",
+    "date_jst": "2026-08-30T15:19:10+09:00",
+    "author": "kujiran2015",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2093924636111319064"
+    ]
+  },
+  {
+    "url": "https://x.com/kujiran2015/status/2093964123856117859",
+    "date_jst": "2026-08-30T16:28:45+09:00",
+    "author": "kujiran2015",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2093924636111319064"
+    ]
+  },
+  {
     "url": "https://x.com/Bashii1646/status/2093976077207249184",
     "date_jst": "2026-08-30T17:16:15+09:00",
     "author": "Bashii1646",
-    "current_body_retrieval": false,
+    "current_body_retrieval": true,
     "record_ids": [
-      "existing-XM22"
+      "existing-XM22",
+      "post-2093924636111319064"
+    ]
+  },
+  {
+    "url": "https://x.com/kujiran2015/status/2093986313485869232",
+    "date_jst": "2026-08-30T17:56:56+09:00",
+    "author": "kujiran2015",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2093924636111319064"
     ]
   },
   {
@@ -8486,6 +8578,15 @@
     ]
   },
   {
+    "url": "https://x.com/arahog/status/2102327950909767773",
+    "date_jst": "2026-09-22T18:23:37+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2102327950909767773"
+    ]
+  },
+  {
     "url": "https://x.com/daizya3100/status/2103791084388352096",
     "date_jst": "2026-09-26T19:17:35+09:00",
     "author": "daizya3100",
@@ -8541,6 +8642,15 @@
     ]
   },
   {
+    "url": "https://note.com/ccopedia/n/n4691e64139b0",
+    "date_jst": "2026-09-30T17:29:59.000+09:00",
+    "author": "ccopedia",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-article-ccopedia-n4691e64139b0"
+    ]
+  },
+  {
     "url": "https://x.com/kami_kun24/status/2105311799545671699",
     "date_jst": "2026-10-01T00:00:22+09:00",
     "author": "kami_kun24",
@@ -8550,12 +8660,48 @@
     ]
   },
   {
+    "url": "https://note.com/ccopedia/n/n489ac4eb3252",
+    "date_jst": "2026-10-01T11:21:41.000+09:00",
+    "author": "ccopedia",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-article-ccopedia-n489ac4eb3252"
+    ]
+  },
+  {
+    "url": "https://x.com/arahog/status/2105565890465157374",
+    "date_jst": "2026-10-01T16:50:02+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2105565890465157374"
+    ]
+  },
+  {
     "url": "https://x.com/miso_po/status/2105573963262984229",
     "date_jst": "2026-10-01T17:22:07+09:00",
     "author": "miso_po",
     "current_body_retrieval": true,
     "record_ids": [
       "post-2105573963262984229"
+    ]
+  },
+  {
+    "url": "https://note.com/ccopedia/n/n4b1e798887df",
+    "date_jst": "2026-10-05T09:37:05.000+09:00",
+    "author": "ccopedia",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-article-ccopedia-n4b1e798887df"
+    ]
+  },
+  {
+    "url": "https://x.com/ccopedia/status/2108391262441427380",
+    "date_jst": "2026-10-09T11:57:03+09:00",
+    "author": "ccopedia",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2108391262441427380"
     ]
   },
   {
@@ -8628,6 +8774,15 @@
     "current_body_retrieval": false,
     "record_ids": [
       "existing-XM16"
+    ]
+  },
+  {
+    "url": "https://note.com/ccopedia/n/n48ddc4e1afbd",
+    "date_jst": "2026-10-14T12:20:37.000+09:00",
+    "author": "ccopedia",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-article-ccopedia-n48ddc4e1afbd"
     ]
   },
   {
