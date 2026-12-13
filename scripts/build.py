@@ -1,0 +1,50 @@
+"""Build Markdown indexes and the offline static reader from public editorial data."""
+from pathlib import Path
+import collections
+import json
+import re
+
+ROOT=Path(__file__).resolve().parents[1]
+d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
+records=d['records']
+labels={c['id']:c['label'] for c in d['categories']}
+def write(name,text):
+    p=ROOT/name
+    p.parent.mkdir(parents=True,exist_ok=True)
+    p.write_text(text.rstrip()+'\n',encoding='utf-8')
+def card(r):
+    out=[f'<a id="{r["id"]}"></a>',f'### {r["date_jst"][:10]} · {r["title"]}',
+      f'**{r["author_name"]} (@{r["author"]})** · {r["evidence_label"]}',r['summary'],
+      '分類：'+ ' / '.join(labels[c] for c in r['categories']),
+      '[原投稿・記事]('+r['source_url']+')']
+    extras=[u for u in r['source_urls'] if u!=r['source_url']]
+    if extras: out.append('補足・続き：'+' / '.join(f'[出典{i+2}]({u})' for i,u in enumerate(extras)))
+    if r['relations']: out.append('関連：\n\n'+'\n'.join(f'- [{x["type"]}]({x["url"]})：{x.get("note","")}' for x in r['relations']))
+    if r['notes']: out.append('読み方・条件：\n\n'+'\n'.join('- '+s for s in r['notes']))
+    out.append('<details>\n<summary>確認した範囲</summary>\n\n'+r['review_scope']+'\n\n</details>')
+    return '\n\n'.join(out)
+
+months=collections.defaultdict(list)
+for r in records: months[r['date_jst'][:7]].append(r)
+links=[]
+for month,rs in sorted(months.items()):
+    links.append(f'- [{month}（{len(rs)}項目）]({month}.md)')
+    write(f'timeline/{month}.md',f'# {month} の記録\n\n[年表の入口](README.md) · [ジャンル別](../guide/categories.md)\n\n日時はJST、古い順。複数投稿の要約は最古の参照日を基準にし、後の訂正を含む場合があります。\n\n'+ '\n\n---\n\n'.join(card(r) for r in rs))
+write('timeline/README.md','# 発売からの年表\n\n[資料室トップ](../README.md)\n\n発売日は2026年3月5日です。[公式商品情報](https://www.pocoapokemon.jp/ja/lineup/260227_01/)\n\n最初から読みたい場合は3月へ。記録の空白は「発見がなかった期間」ではありません。[調査範囲](../coverage.md)も併読してください。\n\n'+'\n'.join(links))
+
+catintro=['# ジャンルから探す','[資料室トップ](../README.md) · [最初に読む説明](first-steps.md)','使い道から選び、原投稿と条件・訂正をセットで読むための索引です。']
+for c in d['categories']:
+    rs=[r for r in records if c['id'] in r['categories']]
+    catintro.append(f'## [{c["label"]}](../categories/{c["id"]}.md)\n\n{c["description"]} {len(rs)}項目。')
+    write('categories/'+c['id']+'.md','# '+c['label']+'\n\n[ジャンル一覧](../guide/categories.md)\n\n'+c['description']+'\n\n'+ '\n\n---\n\n'.join(card(r) for r in rs))
+write('guide/categories.md','\n\n'.join(catintro))
+
+by_author=collections.defaultdict(list)
+for r in records: by_author[r['author']].append(r)
+authorlines=['# 作者別の参照先','[資料室トップ](README.md)','ここに名前があることは、全分野の発祥者という認定ではありません。投稿の著者・公開した工夫をたどる索引です。']
+for handle,rs in sorted(by_author.items(),key=lambda x:x[0].lower()):
+    authorlines.append('## '+rs[0]['author_name']+' (@'+handle+')\n\n'+'\n'.join(f'- {r["date_jst"][:10]} [{r["title"]}](timeline/{r["date_jst"][:7]}.md#{r["id"]})' for r in rs))
+write('authors.md','\n\n'.join(authorlines))
+(ROOT/'docs').mkdir(exist_ok=True)
+write('docs/data.js','window.ATLAS_DATA = '+json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
+print(f'Built {len(records)} cards; {len(months)} monthly indexes; {len(labels)} category indexes.')
