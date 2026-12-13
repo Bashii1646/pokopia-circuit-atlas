@@ -180,7 +180,7 @@
     meta.append(element('span', 'record-author', record._authorName));
     if (record._kind === 'notebook') meta.append(element('span', 'record-kind', '過去メモ'));
     else if (record.source_type === 'article') meta.append(element('span', 'record-kind', '解説記事'));
-    else if (record.source_type === 'youtube') meta.append(element('span', 'record-kind', '動画の説明欄'));
+    else if (record.source_type === 'youtube') meta.append(element('span', 'record-kind', '動画資料'));
     else if (collection === 'all') meta.append(element('span', 'record-kind', '投稿・返信'));
     const badge = element('span', 'evidence-badge', record._evidence);
     badge.dataset.kind = evidenceKind(record._evidence);
@@ -306,7 +306,7 @@
     const selected = records.filter(inCollection);
     for (const button of collectionButtons) button.setAttribute('aria-pressed', String(button.dataset.collection === collection));
     byId('collection-description').textContent = collection === 'posts'
-      ? '作者を問わず、公開投稿・返信・本人の解説資料を一つずつ読む年表です。初期表示は古い順。記事や動画の説明欄は種類を明記し、複数投稿をまとめた過去メモは別の一覧で読めます。'
+      ? '作者を問わず、公開投稿・返信・本人の解説資料を一つずつ読む年表です。初期表示は古い順。記事や動画資料は種類を明記し、複数投稿をまとめた過去メモは別の一覧で読めます。'
       : collection === 'notebook'
         ? '以前の検証メモを保存した別冊です。ばっしーの記録が中心で、複数投稿や後日の訂正をまとめた項目を含みます。'
         : '投稿単位の記録と、複数投稿をまとめた過去メモの両方を表示します。どちらも公開出典の要約で、整理単位が異なります。確認範囲は各項目に記載しています。';

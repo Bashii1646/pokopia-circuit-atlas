@@ -8,16 +8,6 @@
   },
   "items": [
     {
-      "id": "https://www.youtube.com/watch?v=fDtv_ECCYws",
-      "source_url": "https://www.youtube.com/watch?v=fDtv_ECCYws",
-      "date_jst": "2026-03-05",
-      "title": "かーくんの発売日の水の動き検証Shorts",
-      "status": "partly_checked",
-      "what_checked": "今回YouTube公式メタデータと概要欄を取得。2026-03-05公開、40秒、海を割って水の動きを調べた説明とkami_kun24のプロフィールリンクを確認。",
-      "remaining": "この回では動画本体は未視認。対応する個別X URLは未特定。動画タイトルだけで水運搬や流速の数値を補完しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "2029247739427733685",
       "source_url": "https://x.com/kami_kun24/status/2029247739427733685",
       "date_jst": "2026-03-05T02:28:57+09:00",
@@ -35,6 +25,16 @@
       "status": "partly_checked",
       "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文・返信先・引用先を照合。約19.7秒の添付動画を0〜18秒の10点で視認。14秒付近で扉の開放とモクロー、16〜18秒で閉じる様子を確認。音声は未確認。 全返信の網羅ではない。",
       "remaining": "全返信・引用先の未取得分。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=fDtv_ECCYws",
+      "source_url": "https://www.youtube.com/watch?v=fDtv_ECCYws",
+      "date_jst": "2026-03-05T23:27:41+09:00",
+      "title": "海を切り開き、水しぶきの場所差を観察",
+      "status": "partly_checked",
+      "what_checked": "第13巡。既存の本文のみキューから公式watch HTMLへ進み、タイトル・作者・公開日時・現在概要欄を照合。0/4/8/12/16/20/24/28/32/36秒の10点を視認し、字幕も確認。音声は確認していない。",
+      "remaining": "全編連続視聴・音声・具体的な元X投稿との対応は未確認。確認範囲を限定して採録。",
       "last_checked": "2026-12-14"
     },
     {
@@ -468,6 +468,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=tlOAMA9hxo0",
+      "source_url": "https://www.youtube.com/watch?v=tlOAMA9hxo0",
+      "date_jst": "2026-03-22T17:00:00+09:00",
+      "title": "ゆっきーGAMEわーるどの地下倉庫・拠点",
+      "status": "partly_checked",
+      "what_checked": "7月22日のピクトさん記事が参考動画として埋め込む。公式公開timestamp=1774166400、892秒。現在概要欄に作者X @yuckyGAMEworld を明記。",
+      "remaining": "動画本体の収納・配置条件を確認。Xの個別告知が新たに見つかれば遡る。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2035746448608993382",
       "source_url": "https://x.com/aminisi/status/2035746448608993382",
       "date_jst": "2026-03-23T00:52:30+09:00",
@@ -818,16 +828,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "https://hyperts.net/pokopoke/manekko-event/",
-      "source_url": "https://hyperts.net/pokopoke/manekko-event/",
-      "date_jst": "2026-04-01",
-      "title": "ウソッキーバルーンの動作とセンサー検知",
-      "status": "partly_checked",
-      "what_checked": "検索結果に筆者自身の試用とセンサーが反応しないという説明がある。Web本文取得が失敗。",
-      "remaining": "元の公開日・現在の本文・実験媒体・自己紹介Xを取得する。検索抜粋だけで仕様確定しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "2039211254125039922",
       "source_url": "https://x.com/ruka_aidev/status/2039211254125039922",
       "date_jst": "2026-04-01T14:20:24.353000+09:00",
@@ -835,6 +835,16 @@
       "status": "partly_checked",
       "what_checked": "同時に00から11へ変化すると破綻するという本文を新しく取得。返信親や引用先は返らなかった。",
       "remaining": "対象の回路を特定できず、別の論理回路へ推測で結び付けない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://hyperts.net/pokopoke/manekko-event/",
+      "source_url": "https://hyperts.net/pokopoke/manekko-event/",
+      "date_jst": "2026-04-01T16:03:30+09:00",
+      "title": "ウソッキーバルーンの検知可否と作者返信",
+      "status": "partly_checked",
+      "what_checked": "今回はurllibで本人記事全文/metadata取得に成功。動いていてもセンサーが反応しないという作者報告と、4月2日23:21の作者返信を確認。画像の検証場面は未視認。",
+      "remaining": "本文の失敗条件と検証画面を確認し、動作する全家具をセンサー検知できるとは限らない例として採録を判断。",
       "last_checked": "2026-12-14"
     },
     {
@@ -968,6 +978,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=0UGopBOarLg",
+      "source_url": "https://www.youtube.com/watch?v=0UGopBOarLg",
+      "date_jst": "2026-04-03T18:00:01+09:00",
+      "title": "竹千代 takechiyoの地下倉庫",
+      "status": "partly_checked",
+      "what_checked": "7月22日のピクトさん記事が参考動画として埋め込む。公式公開timestamp=1775206801、1498秒。現在概要欄で14:30通常収納箱・18:49大収納箱・22:45少数家具の章を確認。",
+      "remaining": "該当章の配置・額縁操作を確認。音声/全編未確認を維持する。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2040043901344686316",
       "source_url": "https://x.com/Mel_shota/status/2040043901344686316",
       "date_jst": "2026-04-03T21:29:02+09:00",
@@ -980,11 +1000,11 @@
     {
       "id": "2040054385682886790",
       "source_url": "https://x.com/hatenanWR/status/2040054385682886790",
-      "date_jst": "2026-04-03T22:10:42.581000+09:00",
+      "date_jst": "2026-04-03T22:10:42+09:00",
       "title": "@hatenanWR の返信・参照先",
       "status": "partly_checked",
-      "what_checked": "既存項目の補足・関係確認。本文と起点の野菜搬送投稿を照合。上流の紹介を新規項目化し、既存のループ停止説明へつないだ。",
-      "remaining": "スプリンクラー干渉の具体配線・全映像は未確認。",
+      "what_checked": "4月3日原投稿の媒体を新しく確認し、既存の乾燥干渉に関する後続返信との関係を維持。",
+      "remaining": "この返信自体には添付なし。さらに続く対処手順の媒体は今回視認していない。原投稿の搬送全経路を確認できたとはしない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1338,6 +1358,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=T7AytoIhcYk",
+      "source_url": "https://www.youtube.com/watch?v=T7AytoIhcYk",
+      "date_jst": "2026-04-08T21:23:26+09:00",
+      "title": "参考にした3名を明示した窓ダッシュと農園応用の解説",
+      "status": "partly_checked",
+      "what_checked": "第13巡。二次紹介ページだけだったキューから公式YouTube watch HTMLへ進み、作者・publishDate・現在概要欄と3名への名指しを照合。選択した3区間26点の映像・字幕を視認。動画全編・音声の確認ではない。",
+      "remaining": "全編連続視聴・音声・具体的な元X投稿との対応は未確認。確認範囲を限定して採録。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://ascii.jp/elem/000/004/390/4390481/",
       "source_url": "https://ascii.jp/elem/000/004/390/4390481/",
       "date_jst": "2026-04-09",
@@ -1390,11 +1420,11 @@
     {
       "id": "2042582425033986052",
       "source_url": "https://x.com/aminisi/status/2042582425033986052",
-      "date_jst": "2026-04-10T21:36:14.131000+09:00",
+      "date_jst": "2026-04-10T21:36:14+09:00",
       "title": "追加確認",
       "status": "partly_checked",
-      "what_checked": "メタモンと扉が検知範囲にあると扉操作でセンサーが動かないという問いを取得。",
-      "remaining": "添付動画と後の説明を確認してから扱う。内部処理の理由は本文で確定していない。",
+      "what_checked": "以前からプレイヤーと扉がセンサー範囲にある時の不成立という本文が確認済み。",
+      "remaining": "今回新たな個別返信は確保できず、動画・後続説明の限定確認が次候補。公開日時は今回公式原文で4月10日21:36:14 JSTと再照合。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1580,11 +1610,11 @@
     {
       "id": "https://all0kay.com/poco-a-pokemon-kinomi-auto-farm/",
       "source_url": "https://all0kay.com/poco-a-pokemon-kinomi-auto-farm/",
-      "date_jst": "2026-04-29",
-      "title": "きのみ回収装置の窓・センサー配置と不成立への対処",
+      "date_jst": "2026-04-29T19:27:51+0900",
+      "title": "らーなろっそによる参考紹介",
       "status": "partly_checked",
-      "what_checked": "検索と公開本文の一部から、センサーの置く向き・窓を先に開く手順・雨とポケモンによる誤検知への対処を記載した記事を確認。",
-      "remaining": "元X/参考元動画と公開日・更新日の扱いを照合。水で回収する方式なら水運搬の版注記対象として改めて確認する。現在は新規採録なし。",
+      "what_checked": "現在のきのみ記事冒頭に参考として紹介されたとのお知らせ。個別動画のリンクは現在HTMLから得られなかった。",
+      "remaining": "動画IDが見つかれば、動画側の出典表記と公開日を確認する。作者側のお知らせだけで許諾や公開当初の表記を認定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2200,11 +2230,11 @@
     {
       "id": "https://all0kay.com/poco-a-pokemon-auto-farm/",
       "source_url": "https://all0kay.com/poco-a-pokemon-auto-farm/",
-      "date_jst": "2026-06-04",
-      "title": "追加確認",
+      "date_jst": "2026-06-04T13:39:37+0900",
+      "title": "野菜農園を段階化し、水とポケモンによる誤作動を避けた記録",
       "status": "partly_checked",
-      "what_checked": "本人HTMLと公式WordPress API（記事ID4803）で6/4 13:39:37 JST初公開、7/6 13:21:24更新が一致。現行本文と水路・農場・野菜の写真3枚を確認。7/6以前のWayback CDX検索は空。",
-      "remaining": "初版本文と更新差分、関連X、使用Ver不明。水で野菜を溝へ押し、下層の水流で前へ集めるのは確認した現行記事の説明。これを6/4当初の記述に遡及できず採録保留。",
+      "what_checked": "本人サイトの現在本文・公開/更新metadataを新規取得。上級構成の写真3枚を視認。上部の水源と窓、野菜の列と水路、収穫物が水路に集まる画面を確認。水接触による誤作動と一段上げる修正、ガラスを高くしすぎると育ててもらえないという条件は作者本文による報告で、比較動画による独立確認ではない。",
+      "remaining": "本文と媒体の確認範囲・後日の編集を初公開当時へ遡及しない留保を維持。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2278,6 +2308,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://electronicprince2.blog.fc2.com/blog-entry-3025.html",
+      "source_url": "https://electronicprince2.blog.fc2.com/blog-entry-3025.html",
+      "date_jst": "2026-06-10T20:56:52+09:00",
+      "title": "おんぷマットとトロッコで曲を演奏した制作例と作者返信",
+      "status": "partly_checked",
+      "what_checked": "本人サイトの現在本文・公開/更新metadataを新規取得。本人記事、6月12日22:18の読者コメントと23:44の作者返信を確認。YouTube公式metadata・現在の概要欄を新規取得し、動画は85.5秒中0〜80秒の10秒間隔9点を視認。ゲッコウガを伴う乗車、レール脇のおんぷマットとセンサー、場所の移動を確認。音声未聴取、全編連続視聴ではない。",
+      "remaining": "本文と媒体の確認範囲・後日の編集を初公開当時へ遡及しない留保を維持。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2065333250093154395",
       "source_url": "https://x.com/daizya3100/status/2065333250093154395",
       "date_jst": "2026-06-12T16:19:53+09:00",
@@ -2321,10 +2361,10 @@
       "id": "https://babblegum.hatenablog.com/entry/2026/07/03/073059",
       "source_url": "https://babblegum.hatenablog.com/entry/2026/07/03/073059",
       "date_jst": "2026-07-03T07:30:59+09:00",
-      "title": "ジラーチイベントの花火色と形・生息地の電気条件",
+      "title": "花火玉の色による形の違いと生息地の給電条件を観察",
       "status": "partly_checked",
-      "what_checked": "本人のプレイ記事本文に複数色の花火の形や生息地への給電の説明がある。Xへの直接リンクは未特定。",
-      "remaining": "記事の写真と全色比較の範囲、本人X、更新日時を次回確認。表の全色を独立検証済みとしない。",
+      "what_checked": "本人サイトの現在本文・公開/更新metadataを新規取得。本人本文の試用記録と公開/更新metadataを取得。ジラーチ形の花火と「星空にかこまれて」の生息地カードの画像2枚を視認。全5色の連続実験、給電前後の比較操作は未確認。",
+      "remaining": "本文と媒体の確認範囲・後日の編集を初公開当時へ遡及しない留保を維持。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2365,6 +2405,16 @@
       "status": "still_unavailable",
       "what_checked": "公式埋め込みから本文取得不可。以前の公開ミラー失敗候補をX公式syndicationで再確認。本文のないtombstone応答。削除・非公開の原因は断定しない。",
       "remaining": "本文・媒体・元の技術条件は未確認。返信の文脈から内容を推測補完しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/picto_rhodia/n/ned0c6727cf4c",
+      "source_url": "https://note.com/picto_rhodia/n/ned0c6727cf4c",
+      "date_jst": "2026-07-22T16:48:17+09:00",
+      "title": "地下倉庫の参考動画を明示したピクトさんの記録",
+      "status": "partly_checked",
+      "what_checked": "本人noteの本文/metadataと埋め込み2動画を確認。どちらもYouTube公式metadataを取得した。本人が地下に作ろうとする計画と、参考動画の中身を分離。",
+      "remaining": "2動画の具体的な配置条件・額縁との操作競合を必要区間だけ視認してから、記事の参照関係とともに記録する。",
       "last_checked": "2026-12-14"
     },
     {
@@ -3058,6 +3108,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.reddit.com/r/Pokopia/comments/1s6umqk/how_to_build_a_fast_semiautomatic_farm_using_a/",
+      "source_url": "https://www.reddit.com/r/Pokopia/comments/1s6umqk/how_to_build_a_fast_semiautomatic_farm_using_a/",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公開本文の作者・説明・3参照URLと利用者への返信をWebで確認。Xの3月29日投稿と参照作者が一致し、既存カードの補足にした。",
+      "remaining": "Reddit JSONと直接HTML取得は403。Web表示では本文を確認できたが、正確なJST投稿・返信日時と編集履歴、動画本編は未確認。新規の独立回路カードには数えない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
       "source_url": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
       "date_jst": null,
@@ -3088,16 +3148,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "https://www.youtube.com/watch?v=T7AytoIhcYk",
-      "source_url": "https://www.youtube.com/watch?v=T7AytoIhcYk",
-      "date_jst": null,
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "4月8日動画の概要にnin10Donuts・いのせ・あみにしへの謝辞。X原投稿の特定には至らず。",
-      "remaining": "窓ダッシュ・畑延長それぞれの原典と明示的な参照を確認。",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "https://www.youtube.com/watch?v=ahlHir4Aeok",
       "source_url": "https://www.youtube.com/watch?v=ahlHir4Aeok",
       "date_jst": null,
@@ -3115,6 +3165,16 @@
       "status": "partly_checked",
       "what_checked": "第10巡で概要欄・本人返信図は確認済み。",
       "remaining": "動画本体2:50〜3:45、7:48〜8:10、11:41〜12:30が条件の追加照合候補。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/O_batoidea",
+      "source_url": "https://x.com/O_batoidea",
+      "date_jst": null,
+      "title": "チョロの演奏の元Xと引用先",
+      "status": "partly_checked",
+      "what_checked": "本人ブログとYouTube概要欄でゲーム用Xの同じアカウントへ案内。曲名・YouTube ID・アカウント検索から個別投稿は得られなかった。",
+      "remaining": "直接Xのリンクか、作者の新しい引用元が得られた時のみ再開。同じ検索の反復はしない。",
       "last_checked": "2026-12-14"
     },
     {

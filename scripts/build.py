@@ -24,7 +24,7 @@ def write(name,text):
 def card(r):
     date=r['date_jst'][:10]
     if r.get('date_end',date)!=date: date+=' 〜 '+r['date_end']
-    kind='過去メモ' if r.get('record_kind')=='notebook' else '公開記事' if r.get('source_type')=='article' else '動画の説明欄' if r.get('source_type')=='youtube' else '公開投稿・返信'
+    kind='過去メモ' if r.get('record_kind')=='notebook' else '公開記事' if r.get('source_type')=='article' else '動画資料' if r.get('source_type')=='youtube' else '公開投稿・返信'
     author=r['author_name']+((' (@'+r['author']+')') if ':' not in r['author'] else '')
     out=[f'<a id="{r["id"]}"></a>',f'### {date} · {r["title"]}',
       f'**{author}** · {kind} · {r["evidence_label"]}',r['summary'],

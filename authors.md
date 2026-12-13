@@ -31,6 +31,11 @@
 
 - 2026-05-03 [建築キットの屋根に置いたモクロー時計の動作例](timeline/2026-05.md#post-2050851884022538479)
 
+## おけ（楽まま） (@all0kay)
+
+- 2026-04-29 [乾湿の切り替えと水流で集めるきのみ農園の制作記録](timeline/2026-04.md#post-article-all0kay-berry)
+- 2026-06-04 [野菜農園を段階化し、水とポケモンによる誤作動を避けた記録](timeline/2026-06.md#post-article-all0kay-vegetable)
+
 ## あみにし (@aminisi)
 
 - 2026-03-19 [Mogsetsuの環境レベル検証を出典付きで日本語紹介](timeline/2026-03.md#post-2034427479033827747)
@@ -100,6 +105,10 @@
 - 2026-12-05 [ツリー用の窓を奇数段・偶数段でずらしたい相談](timeline/2026-12.md#post-2129187111853281456)
 - 2026-12-06 [窓タイミング相談の撮影条件補足](timeline/2026-12.md#post-2129340245544243499)
 - 2026-12-06 [窓の奇数段・偶数段をずらしたいという意図](timeline/2026-12.md#post-2129509806189027545)
+
+## バブルガム (@Babblegum)
+
+- 2026-07-03 [花火玉の色による形の違いと生息地の給電条件を観察](timeline/2026-07.md#post-article-bubblegum-fireworks)
 
 ## BAB (@babtter)
 
@@ -831,6 +840,10 @@
 
 - 2026-05-01 [使用ツールを明記した「ポケモンセンターBGM」のおんぷマット設計図](timeline/2026-05.md#post-note-n497498c7e994)
 
+## チョロ / 萬田エイト (@O_batoidea)
+
+- 2026-06-10 [おんぷマットとトロッコで曲を演奏した制作例と作者返信](timeline/2026-06.md#post-article-choro-song)
+
 ## Oedo Collection(エドコレ) (@OedoCollection)
 
 - 2026-11-29 [1つの床スイッチで4ユニットのりんごを落とす](timeline/2026-11.md#post-2126883479581560857)
@@ -1015,6 +1028,14 @@
 ## 旅&ポケモン✈️あゆむ (@traveler_Ayumu)
 
 - 2026-06-07 [地下へ家判定を隠す方法を湖の神殿とハクリューに応用](timeline/2026-06.md#post-2063570383257903386)
+
+## 西田の小ネタ。 (@UC5-aGjCSmnIaZLvKRxysnKA)
+
+- 2026-04-08 [参考にした3名を明示した窓ダッシュと農園応用の解説](timeline/2026-04.md#post-youtube-T7AytoIhcYk)
+
+## かーくん (@UCda5lBvxdlS1SYgyH74QGzg)
+
+- 2026-03-05 [海を切り開き、水しぶきの場所差を観察](timeline/2026-03.md#post-youtube-fDtv_ECCYws)
 
 ## 浮輪 (@ukiwa_suma)
 
