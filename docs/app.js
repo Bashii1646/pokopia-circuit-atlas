@@ -83,6 +83,7 @@
       _search: normalize(combinedText),
     };
   });
+  const urlRecord = new Map(records.map((record) => [record.source_url, record]));
   const authors = new Map();
   for (const record of records) authors.set(record._author, record._authorName);
   const categoryCounts = new Map();
@@ -122,6 +123,16 @@
   for (const month of [...new Set(records.map((item) => item._month).filter(Boolean))].sort()) {
     option(fields.month, month, monthLabel(month));
   }
+  const periodButtons = [];
+  for (const month of ['', ...new Set(records.map((item) => item._month).filter(Boolean))].sort()) {
+    const button = element('button', '', month ? `${Number(month.slice(5))}月` : 'すべての月');
+    button.type = 'button';
+    button.dataset.month = month;
+    button.setAttribute('aria-label', month ? monthLabel(month) : 'すべての月');
+    button.addEventListener('click', () => { fields.month.value = month; refresh(true); });
+    byId('period-options').append(button);
+    periodButtons.push(button);
+  }
   for (const evidence of [...new Set(records.map((item) => item._evidence))].sort((a, b) => a.localeCompare(b, 'ja'))) {
     option(fields.evidence, evidence, evidence);
   }
@@ -132,6 +143,7 @@
     const value = params.get(key);
     if (value != null && (key === 'q' || [...field.options].some((item) => item.value === value))) field.value = value;
   }
+  if ([...Object.entries(fields)].some(([key, field]) => field.value && key !== 'sort')) byId('find-tools').open = true;
   function updateUrl() {
     try {
       const url = new URL(window.location.href);
@@ -175,24 +187,29 @@
     const heading = element('h3', '', record.title || 'タイトル未設定');
     heading.id = headingId;
     card.append(meta, heading, element('p', 'record-summary', record.summary || '概要を整理しています。'));
-    const relatedAuthors = [];
+    const relatedPosts = [];
     const seenRelated = new Set();
     for (const relation of record._relations) {
+      if (relation.url === record.source_url || !safeUrl(relation.url)) continue;
       const match = text(relation.url).match(/^https:\/\/(?:x|twitter)\.com\/([^/?#]+)(?:\/status\/\d+)?\/?$/);
-      if (!match || match[1].toLowerCase() === record._author.toLowerCase() || match[1] === 'i') continue;
-      const key = `${match[1].toLowerCase()}:${relation.type}`;
+      const key = `${relation.url}:${relation.type}`;
       if (seenRelated.has(key)) continue;
       seenRelated.add(key);
-      relatedAuthors.push({handle: match[1], ...relation});
+      const target = urlRecord.get(relation.url);
+      const handle = match && match[1] !== 'i' ? match[1] : '';
+      const who = handle.toLowerCase() === record._author.toLowerCase() ? '本人' : (target?._authorName || (handle ? `@${handle}` : ''));
+      relatedPosts.push({...relation, who});
     }
-    if (relatedAuthors.length) {
+    if (relatedPosts.length) {
       const credits = element('div', 'related-authors');
-      credits.append(element('span', '', '関連する投稿者'));
-      for (const relation of relatedAuthors.slice(0, 4)) {
-        const item = link(`${relationLabel(relation.type)} · @${relation.handle}`, relation.url);
+      credits.append(element('span', '', '前後の投稿・参考元'));
+      relatedPosts.sort((a, b) => Number(/訂正|修正|撤回|続報|補足/.test(b.type)) - Number(/訂正|修正|撤回|続報|補足/.test(a.type)));
+      for (const relation of relatedPosts.slice(0, 4)) {
+        const item = link(`${relationLabel(relation.type)}${relation.who ? ` · ${relation.who}` : ''}`, relation.url);
+        if (item) item.title = text(relation.note);
         if (item) credits.append(item);
       }
-      if (relatedAuthors.length > 4) credits.append(element('span', '', `ほか${relatedAuthors.length - 4}件は補足へ`));
+      if (relatedPosts.length > 4) credits.append(element('span', '', `ほか${relatedPosts.length - 4}件は「条件・確認した範囲」へ`));
       card.append(credits);
     }
     const bottom = element('div', 'record-bottom');
@@ -200,14 +217,15 @@
     for (const id of record._categories) tags.append(element('span', 'record-tag', categoryMap.get(id)?.label || id));
     bottom.append(tags);
     const primaryUrl = safeUrl(record.source_url) || list(record.source_urls).map(safeUrl).find(Boolean);
-    const primary = link('原典を見る ↗', primaryUrl, 'source-link');
+    const primaryLabel = record.source_type === 'x' ? '元の投稿をXで読む' : record.source_type === 'youtube' ? '元の動画ページを開く' : '元の解説記事を読む';
+    const primary = link(primaryLabel, primaryUrl, 'source-link');
     if (primary) bottom.append(primary);
     card.append(bottom);
 
     const secondaryUrls = [...new Set(list(record.source_urls).map(safeUrl).filter((url) => url && url !== primaryUrl))];
     if (record._scope || record._notes.length || record._relations.length || secondaryUrls.length) {
       const details = element('details', 'record-details');
-      details.append(element('summary', '', '補足・出典の関係を見る'));
+      details.append(element('summary', '', '条件・確認した範囲'));
       const content = element('div', 'record-detail-content');
       if (record._scope) {
         content.append(element('span', 'detail-label', '確認した範囲'));
@@ -237,7 +255,7 @@
         const sources = element('ul');
         secondaryUrls.forEach((url, index) => {
           const row = element('li');
-          row.append(link(`出典 ${index + 2} ↗`, url));
+          row.append(link(`出典 ${index + 2}`, url));
           sources.append(row);
         });
         content.append(sources);
@@ -316,6 +334,15 @@
     byId('load-more').hidden = shown.length >= results.length;
     byId('empty-state').hidden = results.length > 0;
     byId('category-description').textContent = categoryMap.get(fields.category.value)?.description || '';
+    const context = [collection === 'notebook' ? '過去メモ' : collection === 'all' ? '投稿と過去メモ' : '投稿ごとの年表'];
+    context.push(fields.month.value ? monthLabel(fields.month.value) : 'すべての月');
+    if (fields.category.value) context.push(categoryMap.get(fields.category.value)?.label);
+    if (fields.q.value.trim()) context.push(`「${fields.q.value.trim()}」`);
+    if (fields.author.value) context.push(authors.get(fields.author.value));
+    context.push(fields.sort.value === 'newest' ? '新しい順' : '古い順');
+    byId('reading-context').textContent = context.filter(Boolean).join(' / ');
+    for (const button of periodButtons) button.setAttribute('aria-pressed', String(button.dataset.month === fields.month.value));
+    for (const button of document.querySelectorAll('[data-purpose]')) button.setAttribute('aria-pressed', String(button.dataset.purpose === fields.category.value));
     for (const button of chipButtons) button.setAttribute('aria-pressed', String(button.dataset.category === fields.category.value));
     updateUrl();
   }
@@ -324,7 +351,25 @@
     for (const [key, field] of Object.entries(fields)) field.value = key === 'sort' ? 'oldest' : '';
     refresh(true);
   }
-  byId('filter-form').addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(searchTimer); refresh(true); });
+  function showResults() {
+    byId('history-results').scrollIntoView({behavior: 'auto', block: 'start'});
+    byId('history-results').focus({preventScroll: true});
+  }
+  for (const entry of document.querySelectorAll('[data-history-start]')) entry.addEventListener('click', () => {
+    collection = 'posts';
+    resetFilters();
+    byId('find-tools').open = false;
+  });
+  for (const entry of document.querySelectorAll('[data-open-find]')) entry.addEventListener('click', () => { byId('find-tools').open = true; });
+  for (const entry of document.querySelectorAll('a[href="#reading-rules"]')) entry.addEventListener('click', () => { byId('reading-rules').open = true; });
+  for (const button of document.querySelectorAll('[data-purpose]')) button.addEventListener('click', () => {
+    clearTimeout(searchTimer);
+    for (const [key, field] of Object.entries(fields)) field.value = key === 'sort' ? 'oldest' : '';
+    fields.category.value = button.dataset.purpose;
+    refresh(true);
+    showResults();
+  });
+  byId('filter-form').addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(searchTimer); refresh(true); showResults(); });
   fields.q.addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(() => refresh(true), 150); });
   for (const [key, field] of Object.entries(fields)) if (key !== 'q') field.addEventListener('change', () => refresh(true));
   byId('reset-filters').addEventListener('click', resetFilters);

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ぽこあポケモンのギミックと回路を、仕組み・ジャンル・公開出典からたどる資料室。発売当時からの年表と初心者向けガイド。">
+  <meta name="description" content="Xで共有された、ぽこあポケモンの回路・ギミック・アイテム・その他仕様の歴史をたどる資料室。投稿と返信を古い順に読み、発見・検証・訂正・改良の中から自分に合う仕組みを探せます。">
   <meta name="theme-color" content="#f4f3ed">
-  <title>ぽこあ 回路の資料室</title>
+  <title>ぽこあ ギミックと仕様の歴史資料室</title>
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
   <script src="app.js" defer></script>
@@ -13,29 +13,33 @@
 <body>
   <a class="skip-link" href="#archive">資料一覧へ移動</a>
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="ぽこあ 回路の資料室 トップ">
+    <a class="brand" href="index.html" aria-label="ぽこあ ギミックと仕様の歴史資料室 トップ">
       <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span>ぽこあ<span class="brand-sub">回路の資料室</span></span>
+      <span>ぽこあ<span class="brand-sub"><span class="brand-part">ギミックと仕様の</span><span class="brand-part">歴史資料室</span></span></span>
     </a>
     <nav aria-label="メインナビゲーション">
-      <a href="#read-first">はじめての方へ</a>
-      <a href="#archive">資料を探す</a>
-      <a class="repo-link" href="https://github.com/Bashii1646/pokopia-circuit-atlas" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="#read-first">読み方</a>
+      <a href="#history-results" data-history-start>歴史を読む</a>
+      <a href="#find-tools" data-open-find>探す</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="small-line" aria-hidden="true"></span> POKOPIA CIRCUIT ATLAS</p>
-        <h1 id="page-title">仕組みを知る。<br>作った人まで、たどる。</h1>
-        <p class="hero-description">スイッチひとつの工夫から、遠隔操作や自動化まで。<br class="desktop-break">公開投稿と返信をつなぎ、ぽこあのギミックを学ぶための記録です。</p>
-        <a class="primary-link" href="#archive">発売当時から見ていく <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow">Xの投稿・返信からたどる、ぽこあの歴史</p>
+        <h1 id="page-title">発見から、次の工夫へ。<br>ぽこあの歩みをたどる。</h1>
+        <p class="hero-description"><strong>回路・ギミック・アイテム・その他仕様。</strong><br>Xで共有された投稿と返信を、発売当時から時系列にまとめた歴史資料室です。</p>
+        <p class="hero-purpose">試作、検証、訂正、改良の歩みを読みながら、<br class="desktop-break"><strong>いまの自分に合う仕組みやアイデア</strong>を見つけてください。</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#history-results" data-history-start>発売当時から歴史を読む</a>
+          <a class="secondary-link" href="#find-tools" data-open-find>自分に合うものを探す</a>
+        </div>
       </div>
       <aside class="collection-note" aria-label="この資料室について">
-        <p class="note-kicker">この資料室の読み方</p>
-        <p class="note-title">発見も、改良も、<br>その途中の訂正も。</p>
-        <p>作者と原典を添えて記録します。「最古の確認例」と「発祥」は分けて読みます。</p>
+        <p class="note-kicker">このサイトで読めること</p>
+        <p class="note-title">いつ、誰が、何を試し、<br>どう変わってきたか。</p>
+        <ul class="history-themes"><li>発見・試作の記録</li><li>検証と、後からわかった訂正</li><li>ほかの人の工夫や応用へのつながり</li></ul>
         <div class="collection-stats">
           <div><strong id="record-total">—</strong><span>投稿・返信・記事</span></div>
           <div><strong id="author-total">—</strong><span>年表の投稿者</span></div>
@@ -45,49 +49,64 @@
 
     <section class="guide-section" id="read-first" aria-labelledby="guide-title">
       <div class="section-heading">
-        <div><p class="eyebrow">START HERE</p><h2 id="guide-title">これから回路を作るなら</h2></div>
-        <p>まずは「入力 → 動作 → 検知」の順に。</p>
+        <div><h2 id="guide-title">歴史を読み、自分の「使いたい」へ。</h2></div>
       </div>
       <div class="guide-grid">
-        <a class="guide-card" href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">
-          <span class="guide-number">01</span><div><h3>最初の一歩</h3><p>信号・電源・状態の違いを知る。小さな回路から始めよう。</p></div><span class="guide-arrow" aria-hidden="true">↗</span>
+        <a class="guide-card" href="#history-results" data-history-start>
+          <div><h3>古い順にたどる</h3><p>どんな発見があり、どう試され、改良されてきたのかを読む。</p></div>
         </a>
-        <a class="guide-card" href="#category-heading">
-          <span class="guide-number">02</span><div><h3>作りたいものから探す</h3><p>タイマー、カウンター、演出。目的に近いジャンルを選ぼう。</p></div><span class="guide-arrow" aria-hidden="true">↓</span>
+        <a class="guide-card" href="#find-tools" data-open-find>
+          <div><h3>気になるものを見つける</h3><p>やりたいことやアイテム名で絞り、自分に合いそうな工夫を探す。</p></div>
         </a>
         <a class="guide-card" href="#reading-rules">
-          <span class="guide-number">03</span><div><h3>条件と出典を読む</h3><p>向き・初期状態・入力間隔。うまく動く条件まで確かめよう。</p></div><span class="guide-arrow" aria-hidden="true">↓</span>
+          <div><h3>元の投稿で確かめる</h3><p>配置や動く条件、後日の訂正を読み、使いたい場面に合うか考える。</p></div>
         </a>
       </div>
       <details class="reading-rules" id="reading-rules">
-        <summary>記録の見方と、再現するときのポイント</summary>
+        <summary>はじめての方へ：記録の読み方</summary>
         <div class="rules-content">
-          <p><strong>古い順に読む：</strong>最初の試作と、後に判明した訂正・改良を別々に残しています。日付が古いだけで、最初の考案者と確定するわけではありません。</p>
+          <p><strong>歴史として読む：</strong>当時の発見や試作、後日の訂正・改良を残しています。古い記録には、現在のゲームでは条件が変わったものもあります。</p>
+          <p><strong>前後の投稿も読む：</strong>「前後の投稿・参考元」から、本人の補足や別の作者による工夫へ進めます。確認できたつながりを掲載しています。</p>
           <p><strong>確認度を見る：</strong>今回原文を確認した項目と、以前の調査を引き継いだ項目を分けています。本文の確認、画像の確認、動画の抽出場面の確認は同じ範囲ではありません。</p>
-          <p><strong>作る前に原典へ：</strong>方角、初期状態、入力間隔、ゲームの更新によって挙動が変わることがあります。「補足・出典の関係」も確認してください。</p>
+          <p><strong>自分に合うか確かめる：</strong>必要なアイテムや広さ、操作手順、方角や初期状態を元の投稿で確認します。記事だけでは分からない条件は、各記録の「条件・確認した範囲」に残しています。</p>
+          <p><strong>出典について：</strong>Xの投稿・返信を中心に、本人の解説記事なども併記しています。全投稿を網羅したものではなく、いちばん古く見つかった投稿だけで発祥者を確定しません。</p>
+          <p>回路の言葉に迷ったら、<a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">入力・出力などの基礎ガイド（GitHub）</a>へ。</p>
         </div>
       </details>
     </section>
 
     <section class="archive-section" id="archive" aria-labelledby="archive-title">
       <div class="section-heading archive-heading">
-        <div><p class="eyebrow">THE ARCHIVE</p><h2 id="archive-title">ギミックと回路の記録</h2></div>
+        <div><h2 id="archive-title">発見と改良の年表</h2></div>
         <p id="archive-date">古い投稿から、順番に。</p>
       </div>
       <p class="coverage-note" id="coverage-note">公開投稿・返信をもとにした、確認できた範囲の記録です。全投稿の網羅や発祥の断定を意味しません。</p>
 
-      <section class="collection-picker" aria-labelledby="collection-heading">
-        <h3 id="collection-heading">読む資料を選ぶ</h3>
+      <details class="collection-picker" aria-labelledby="collection-heading">
+        <summary id="collection-heading">表示する資料：投稿ごとの年表 / 過去メモ</summary>
         <div id="collection-options" class="collection-options" role="group" aria-label="資料の種類">
           <button type="button" data-collection="posts" aria-pressed="true">投稿・記事の年表 <span></span></button>
           <button type="button" data-collection="notebook" aria-pressed="false">過去の検証メモ <span></span></button>
           <button type="button" data-collection="all" aria-pressed="false">すべて <span></span></button>
         </div>
         <p id="collection-description">投稿単位の年表を古い順に表示します。</p>
-      </section>
+      </details>
+
+      <details class="find-tools" id="find-tools">
+        <summary>自分に合うものを探す</summary>
+        <div class="find-content">
+        <p class="find-intro">やりたいことを選ぶと、関連する記録を古い順に読めます。アイテム名や気になる言葉でも探せます。</p>
+        <div class="purpose-grid" role="group" aria-label="やりたいことから探す">
+          <button type="button" data-purpose="automation"><strong>農作業や回収を楽にしたい</strong><span>水やり・収穫・素材集め</span></button>
+          <button type="button" data-purpose="water-remote"><strong>離れた場所から動かしたい</strong><span>水・蓄積・遠隔操作</span></button>
+          <button type="button" data-purpose="clock-timing"><strong>間隔やタイミングを変えたい</strong><span>クロック・タイマー・遅延</span></button>
+          <button type="button" data-purpose="count-selection"><strong>回数や順番で動かしたい</strong><span>カウンター・順序・選択</span></button>
+          <button type="button" data-purpose="display-performance"><strong>建築に動きや演出を付けたい</strong><span>カーテン・表示・色の切替</span></button>
+          <button type="button" data-purpose="other-mechanisms"><strong>アイテムや仕様を知りたい</strong><span>家具の反応・設置条件</span></button>
+        </div>
 
       <div class="category-section">
-        <h3 id="category-heading">ジャンルから探す</h3>
+        <h3 id="category-heading">ジャンルを選ぶ</h3>
         <div id="category-chips" class="category-chips" aria-label="ジャンル"></div>
       </div>
 
@@ -99,8 +118,8 @@
 
       <form class="filter-panel" id="filter-form" role="search" aria-label="資料を絞り込む">
         <div class="search-field">
-          <label for="search-input">キーワード</label>
-          <div class="search-input-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="例：蓄積、クロック、カーテン" autocomplete="off"></div>
+          <label for="search-input">アイテム名・キーワード</label>
+          <div class="search-input-wrap"><input id="search-input" type="search" placeholder="例：カーテン、畑、リセット" autocomplete="off"><button type="submit" class="search-submit">検索</button></div>
         </div>
         <div class="select-grid">
           <div class="filter-field"><label for="category-filter">ジャンル</label><select id="category-filter"><option value="">すべて</option></select></div>
@@ -110,19 +129,24 @@
         </div>
         <div class="filter-bottom"><button class="reset-button" id="reset-filters" type="button">絞り込みを解除</button><div class="sort-field"><label for="sort-order">並び順</label><select id="sort-order"><option value="oldest">古い順</option><option value="newest">新しい順</option></select></div></div>
       </form>
+        </div>
+      </details>
 
-      <div class="results-heading"><p id="results-count" role="status" aria-live="polite">資料を読み込んでいます…</p><p id="category-description"></p></div>
+      <div class="period-picker"><h3 id="period-heading">読む時期を選ぶ</h3><div id="period-options" class="period-options" role="group" aria-labelledby="period-heading"></div></div>
+
+      <div id="history-results" tabindex="-1"><p id="reading-context" class="reading-context"></p><div class="results-heading"><p id="results-count" role="status" aria-live="polite">資料を読み込んでいます…</p><p id="category-description"></p></div></div>
+      <p class="fit-hint">気になる記録があれば、元の投稿で必要なアイテム・配置・動作条件を確認してみましょう。</p>
       <div id="timeline" class="timeline" aria-label="投稿の年表"></div>
       <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>該当する記録がありません</h3><p>キーワードを短くするか、絞り込みを解除してみてください。</p><button id="empty-reset" type="button" class="secondary-button">絞り込みを解除する</button></div>
-      <div class="load-more-wrap"><button id="load-more" class="load-more" type="button" hidden>もっと表示する <span aria-hidden="true">↓</span></button><p id="shown-count"></p></div>
+      <div class="load-more-wrap"><button id="load-more" class="load-more" type="button" hidden>続きを表示する</button><p id="shown-count"></p></div>
       <noscript><p class="noscript-note">検索と年表の表示にはJavaScriptが必要です。<a href="https://github.com/Bashii1646/pokopia-circuit-atlas">GitHubの資料一覧</a>からも読むことができます。</p></noscript>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div><strong>ぽこあ 回路の資料室</strong><p>仕組みを学び、出典をたどり、次の工夫につなげる。</p></div>
-    <p>非公式の研究・制作記録です。<br>第三者の画像・動画は転載せず、原典へ案内します。</p>
-    <a href="#page-title">ページの先頭へ ↑</a>
+    <div><strong>ぽこあ ギミックと仕様の歴史資料室</strong><p>Xに残る工夫の歩みから、自分に合うものを見つける。</p></div>
+    <p>非公式の歴史資料です。<br>第三者の画像・動画は転載せず、元の投稿へ案内します。<br><a href="https://github.com/Bashii1646/pokopia-circuit-atlas" target="_blank" rel="noopener noreferrer">資料・出典一覧（GitHub）</a></p>
+    <a href="#page-title">ページの先頭へ</a>
   </footer>
 </body>
 </html>
