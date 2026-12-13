@@ -8,123 +8,23 @@
   },
   "items": [
     {
-      "id": "https://ascii.jp/elem/000/004/390/4390481/",
-      "source_url": "https://ascii.jp/elem/000/004/390/4390481/",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "4月9日公開の音符エリアを紹介する記事を再探索。制作者本人の対応X原文は未特定。",
-      "remaining": "公式告知・制作者の投稿・演奏動画の関係を照合。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://hyperts.net/pokopoke/manekko-event/",
-      "source_url": "https://hyperts.net/pokopoke/manekko-event/",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "前巡で失敗した4月1日ブログを今回HTTP200で取得。ウソッキーバルーンの動作はセンサーに反応しなかった旨を確認。XはhyperT7sプロフィールリンクのみ。",
-      "remaining": "当時のX告知や実験動画を確認。現段階ではXカードを作らない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://nitter.cf/iammoira",
-      "source_url": "https://nitter.cf/iammoira",
-      "date_jst": "2026-03-05",
-      "title": "新たに開いた公開プロフィールからの未採録経路",
-      "status": "partly_checked",
-      "what_checked": "3月の紹介・RTから散水、トロッコ、果樹園、海岸採掘の元投稿を発見し、原文へ戻った。",
-      "remaining": "3月11日のnegi1021、Ameshikou_R2、taijich0324の制作例を必要に応じて確認。単なる完成写真に仕様や工夫の説明がなければ無理に採録しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://note.com/splatoonweapon/n/n0c7d1da22923",
-      "source_url": "https://note.com/splatoonweapon/n/n0c7d1da22923",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "著者の別の建築理論記事から3月28日の集合住宅原投稿を新規照合。自動仕分け記事のX原投稿は別件として保留。",
-      "remaining": "後日のジラーチ追記を4月10日に遡及せず、当時の自動仕分けX投稿を探す。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
-      "source_url": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "公開本文と返信にはSutopia/Spesusへの謝辞、winter8636・IzunaKhukoのXリンク。JSON直接取得は403。",
-      "remaining": "Discord内の内容や正確な個別返信日時を未確認のまま、発祥や新規X投稿へ変換しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://www.twstalker.com/wakaba_gosan",
-      "source_url": "https://www.twstalker.com/wakaba_gosan",
-      "date_jst": "2026-03-05",
-      "title": "ちらかす自動化・倉庫の住処判定の未特定投稿",
-      "status": "still_unavailable",
-      "what_checked": "公開検索結果のプロフィール抜粋にbuchi1320のちらかすポケモン一覧・自動化予定と、s_89_910の倉庫のすみか判定への言及が残る。TwStalker直接取得は403、別公開プロフィールも取得できず、投稿ID・日付を確定できなかった。",
-      "remaining": "同じ取得失敗を繰り返さず、buchi1320とs_89_910の別プロフィール・紹介記事・引用元から具体的なURLを探す。相対的な7か月前表記を3月と断定しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=T7AytoIhcYk",
-      "source_url": "https://www.youtube.com/watch?v=T7AytoIhcYk",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "4月8日動画の概要にnin10Donuts・いのせ・あみにしへの謝辞。X原投稿の特定には至らず。",
-      "remaining": "窓ダッシュ・畑延長それぞれの原典と明示的な参照を確認。",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "https://www.youtube.com/watch?v=fDtv_ECCYws",
       "source_url": "https://www.youtube.com/watch?v=fDtv_ECCYws",
       "date_jst": "2026-03-05",
-      "title": "かーくんの水の動きの初日検証",
+      "title": "かーくんの発売日の水の動き検証Shorts",
       "status": "partly_checked",
-      "what_checked": "Web検索でYouTubeタイトル・作者・公開日・概要文を取得。直接openは取得不可。Xの作者は他の公開動画の概要でkami_kun24と確認。",
-      "remaining": "この動画に対応するX原投稿の特定、動画内の挙動確認。動画タイトルから水流の具体仕様を断定しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://x.com/Sukeroku_05",
-      "source_url": "https://x.com/Sukeroku_05",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "Yahooの検索キャッシュに4月8日19:01のタワー型農園と4月10日16:54の引用補足（エリア移動時の時計停止）。実際の投稿IDは取得できていない。",
-      "remaining": "両方の原投稿ID・日時・引用親を確定してから、当初案と後の制限を一組で採録。検索キャッシュだけでは追加しない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://x.com/arahog",
-      "source_url": "https://x.com/arahog",
-      "date_jst": "2026-03-05",
-      "title": "新乃ほぐすのアイテム・施設仕様の原投稿探索",
-      "status": "still_unavailable",
-      "what_checked": "先行メモにある公開ミラーを再訪したが取得できず、作者指定検索でも対象原投稿を確定できなかった。",
-      "remaining": "元の投稿IDと公開日を別の引用・紹介経路から特定する。現段階では記事カードを作らない。",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "https://x.com/splatoon_weapon",
-      "source_url": "https://x.com/splatoon_weapon",
-      "date_jst": "2026-03-05",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "TwStalker検索断片に全ポケモン用11階建て・バーチャルモード公開・建築理論へのリンク。直接取得403で投稿ID未確定。3月28日の10階建てとは分ける。",
-      "remaining": "原Xの日時とIDを得てから改良経緯として追加する。",
+      "what_checked": "今回YouTube公式メタデータと概要欄を取得。2026-03-05公開、40秒、海を割って水の動きを調べた説明とkami_kun24のプロフィールリンクを確認。",
+      "remaining": "この回では動画本体は未視認。対応する個別X URLは未特定。動画タイトルだけで水運搬や流速の数値を補完しない。",
       "last_checked": "2026-12-14"
     },
     {
       "id": "2029247739427733685",
       "source_url": "https://x.com/kami_kun24/status/2029247739427733685",
       "date_jst": "2026-03-05T02:28:57+09:00",
-      "title": "発売日、地下の掘削限界から111段を積む",
-      "status": "partly_checked",
-      "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
-      "remaining": "添付画像・動画と、未取得の返信/引用の確認。",
+      "title": "高さ111段の報告は第2巡で媒体確認済み",
+      "status": "resolved",
+      "what_checked": "公式・ミラーを新規取得したが、公開recordsを照合すると第2巡の追加媒体確認が既に記録されていたため更新を作らない。",
+      "remaining": "新しい測定・補足が見つかった場合のみ再調査。",
       "last_checked": "2026-12-14"
     },
     {
@@ -168,16 +68,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "https://x.com/moa_ch1",
-      "source_url": "https://x.com/moa_ch1",
-      "date_jst": "2026-03-09T19:06:00+09:00",
-      "title": "もあちの電線専用地下通路の元X投稿",
-      "status": "partly_checked",
-      "what_checked": "2026-12-14に紹介者本人のYouTube公式メタデータ・概要欄を取得。冒頭164秒を0〜150秒の10点で視認し、83.33秒に参考作者と許諾を得た旨、100秒に@moa_ch1のX画面と本文・2026年3月9日午後7:06の表示を確認。日時は動画内スクリーンショットの表示で、X APIからは未確認。",
-      "remaining": "元投稿IDとURLの特定。引用映像の表示だけで原投稿確認済みや発祥者認定にしない。今回の正確な本文を使い、別の転載・紹介経路から元リンクを探す。",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "2031023326014111760",
       "source_url": "https://x.com/ininin_dayo/status/2031023326014111760",
       "date_jst": "2026-03-10T00:04:30+09:00",
@@ -208,6 +98,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2031563873606840642",
+      "source_url": "https://x.com/taijich0324/status/2031563873606840642",
+      "date_jst": "2026-03-11T11:52:26+09:00",
+      "title": "本棚をずらして入る、地下通路付きロケット団アジト",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14に公式syndicationと公開ミラーを新規取得し、作者・日時・本文・返信先・引用の有無を照合。約123.7秒の添付動画を全体10点（0〜112.5秒）と入口部分7点（24〜36秒）で視認。本棚を押してずらす、床の入口を開く、はしごを降りる、地下通路を進むという順序を確認。音声は未確認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用の網羅ではない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2031692397990821916",
       "source_url": "https://x.com/kami_kun24/status/2031692397990821916",
       "date_jst": "2026-03-11T20:23:09+09:00",
@@ -215,6 +115,26 @@
       "status": "partly_checked",
       "what_checked": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、作者・日時・本文の共通部分・返信先・引用先を照合。約56秒の添付動画を0〜55.57秒の11点で視認。木への手動のずつき、落ちた実が水路を移動する様子、端での回収とアイテム表示を確認。音声は未確認。 全返信の網羅ではない。",
       "remaining": "全返信・引用への未採録資料。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2031839703121752305",
+      "source_url": "https://x.com/Ameshikou_R2/status/2031839703121752305",
+      "date_jst": "2026-03-12T06:08:29+09:00",
+      "title": "あめしこうR2の初建築の外観映像",
+      "status": "excluded",
+      "what_checked": "公式API・ミラーと約49.4秒の添付動画を0〜43.75秒の8点で確認。木造の塔・風車・植栽・高い場所の足場と階段など、建物の外観を映している。",
+      "remaining": "今回は具体的な入力・動作・設置条件が説明されていない完成景観のため採録を見送り。作者が予告した内部紹介動画に仕掛けや配置条件の説明があれば別資料として再検討。音声未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2031866963300077619",
+      "source_url": "https://x.com/negi1021/status/2031866963300077619",
+      "date_jst": "2026-03-12T07:56:48+09:00",
+      "title": "複数の部屋を内側に作った、大きな住居の建築例",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14に公式syndicationと公開ミラーを新規取得し、作者・日時・本文・返信先・引用の有無を照合。添付画像1枚を視認し、外観の屋根・入口・街灯等を確認。内部の部屋判定は写真から読み取ったものではなく、同スレッドの作者返信2032066641681662164と2032076233815834817で確認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用の網羅ではない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -235,6 +155,26 @@
       "status": "partly_checked",
       "what_checked": "新規採録。2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。全返信の網羅・添付媒体の視認は未実施。",
       "remaining": "添付媒体と全返信の確認、現行版での適用範囲。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2032066641681662164",
+      "source_url": "https://x.com/negi1021/status/2032066641681662164",
+      "date_jst": "2026-03-12T21:10:16+09:00",
+      "title": "建物全体を1部屋にせず、内側に複数の部屋を作る",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14に公式syndicationと公開ミラーを新規取得し、作者・日時・本文・返信先・引用の有無を照合。添付媒体なし。返信先の質問2032059424714736038、元の建築投稿2031866963300077619、別の作者回答2032076233815834817も公式APIと公開ミラーで取得し、会話のつながりを確認。 全返信の網羅ではない。",
+      "remaining": "全返信・引用の網羅ではない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2032091979291771379",
+      "source_url": "https://x.com/negi1021/status/2032091979291771379",
+      "date_jst": "2026-03-12T22:50:56+09:00",
+      "title": "1つの扉の両側を部屋にする場合の、廊下を挟む説明",
+      "status": "partly_checked",
+      "what_checked": "2026-12-14に公式syndicationと公開ミラーを新規取得し、作者・日時・本文・返信先・引用の有無を照合。添付媒体なし。直接返信先2032077517130252511と、その直前の作者回答2032066641681662164を公式APIと公開ミラーで照合。元の完成写真には内部の廊下や判定画面は写っていない。 全返信の網羅ではない。",
+      "remaining": "全返信・引用の網羅ではない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -658,6 +598,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2038229246779556268",
+      "source_url": "https://x.com/wakanadesign/status/2038229246779556268",
+      "date_jst": "2026-03-29T21:18:15.557000+09:00",
+      "title": "世界樹の外観に野菜・きのみの収穫設備を収める",
+      "status": "partly_checked",
+      "what_checked": "公式本文・著者・日時を再確認し、写真2枚と添付動画7場面を視認。新規カードは作らず更新。",
+      "remaining": "YouTube本編、全返信、収穫全体の効率と使用バージョンは未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2038530452236259530",
       "source_url": "https://x.com/ruka_aidev/status/2038530452236259530",
       "date_jst": "2026-03-30T17:15:08.534000+09:00",
@@ -738,6 +688,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://hyperts.net/pokopoke/manekko-event/",
+      "source_url": "https://hyperts.net/pokopoke/manekko-event/",
+      "date_jst": "2026-04-01",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "前巡で失敗した4月1日ブログを今回HTTP200で取得。ウソッキーバルーンの動作はセンサーに反応しなかった旨を確認。XはhyperT7sプロフィールリンクのみ。",
+      "remaining": "当時のX告知や実験動画を確認。現段階ではXカードを作らない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2039211254125039922",
       "source_url": "https://x.com/ruka_aidev/status/2039211254125039922",
       "date_jst": "2026-04-01T14:20:24.353000+09:00",
@@ -771,10 +731,10 @@
       "id": "2039628914553937982",
       "source_url": "https://x.com/wakanadesign/status/2039628914553937982",
       "date_jst": "2026-04-02T18:00:02.359000+09:00",
-      "title": "追加確認",
+      "title": "世界樹に収めたきのみ収穫設備の設計図を公開",
       "status": "partly_checked",
-      "what_checked": "第3巡カード確定後、picリンクを原Xへ解決して公式本文を取得。4月2日18:00:02 JST。作者自身の3月29日21:18:15 JSTの完成報告2038229246779556268を引用。赤矢印をセンサー向きとした設計図3枚とYouTube PPX-esFPq7sの案内。現580件に設計図は未採録。",
-      "remaining": "設計図3枚を視認し、引用元を別途公式取得・重複確認して、水運搬・版注記を含めて次巡で採録判断。今回の新規6件には含めない。",
+      "what_checked": "設計図3枚と引用先を確認。4月6日の別作者による再現報告も原Xへ戻して採録。",
+      "remaining": "この後の設計変更や返信、以前の先行事例に対する個別参照は別途照合。",
       "last_checked": "2026-12-14"
     },
     {
@@ -942,9 +902,9 @@
       "source_url": "https://x.com/echelon6B/status/2040380831261421742",
       "date_jst": "2026-04-04T19:47:53.272000+09:00",
       "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "X公式は空の応答。FxTwitterの本文・著者・UTC日時を確認し、投稿に添付された収納上限表1枚を視認。収納系256、ビッグ収納256独立、冷蔵庫512通電物等の記載あり。",
-      "remaining": "X公式本文を再確認できていないため今回postsには入れない。4月4日の512と後の511の測定条件差も要確認。",
+      "status": "still_unavailable",
+      "what_checked": "4月4日の収納系候補を公式syndicationで再取得したが、本文なし応答。",
+      "remaining": "256/512の条件、作者・日時・媒体を原典で確認する。既存採録済み部分を検索断片で書き換えない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1035,6 +995,16 @@
       "status": "partly_checked",
       "what_checked": "ルカるかのパズル作品を本文と媒体URLまで取得。",
       "remaining": "本文ではパズル名・配線が分からないため、映像確認を優先。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2040814631841911045",
+      "source_url": "https://x.com/charlotte_lime8/status/2040814631841911045",
+      "date_jst": "2026-04-06T00:31:39.390000+09:00",
+      "title": "公開設計図を参考に作り、2階建てのきのみ詰まりを調整",
+      "status": "partly_checked",
+      "what_checked": "本文・日時・引用親と写真2枚を確認。わむへの明示的な参照と、2階建てでの詰まり・集水池の拡張を区別して記録。",
+      "remaining": "本人の返信や後日改修、変更前後の運転映像は未確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1173,8 +1143,8 @@
       "date_jst": "2026-04-07T23:05:05.196000+09:00",
       "title": "追加確認",
       "status": "still_unavailable",
-      "what_checked": "めるのうきくさ浮遊動画の返信先としてIDと著者は照合。X公式は空、FxTwitterは404。",
-      "remaining": "起点本文を再確認できていない。",
+      "what_checked": "4月7日の浮草関連候補を公式syndicationで再取得したが、本文なし応答。",
+      "remaining": "公開本文・日時・媒体の再取得。削除やアクセス制限の理由は推測しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1203,8 +1173,8 @@
       "date_jst": "2026-04-08T20:01:15.444000+09:00",
       "title": "追加確認",
       "status": "still_unavailable",
-      "what_checked": "X公式は空、FxTwitterは404。ホウオウがドアを開けるかもという別返信は新しく取得。",
-      "remaining": "元の映像を確認できていないので、ホウオウによる開扉を確定しない。",
+      "what_checked": "4月8日の扉・ポケモン関連候補を公式syndicationで再取得したが、本文なし応答。",
+      "remaining": "本文・媒体・引用先を確認するまで検索断片からカードを増やさない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1215,6 +1185,16 @@
       "status": "partly_checked",
       "what_checked": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 26.5秒の動画を0〜24秒の3秒間隔9場面、6.7秒の追加動画を0〜6秒の1秒間隔7場面で視認。水と下の物を除いた後にうきくさが地面から離れて残る状態、追加動画で水が引くと1段下がって空中に残る様子を確認。音声・全フレームは未確認。",
       "remaining": "全返信の網羅と、当時以降の全ての修正報告は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://ascii.jp/elem/000/004/390/4390481/",
+      "source_url": "https://ascii.jp/elem/000/004/390/4390481/",
+      "date_jst": "2026-04-09",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "4月9日公開の音符エリアを紹介する記事を再探索。制作者本人の対応X原文は未特定。",
+      "remaining": "公式告知・制作者の投稿・演奏動画の関係を照合。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1322,9 +1302,9 @@
       "source_url": "https://x.com/echelon52a2/status/2046839317885284846",
       "date_jst": "2026-04-22T15:31:36.476000+09:00",
       "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "picのt.coリンクがこの原Xへリダイレクト。公式syndicationは本文のないTweetTombstone応答。検索キャッシュには見守りカメラと水流中アイテムの描画についての説明。",
-      "remaining": "本文のない応答だけで削除理由を決めず、本文・日時・媒体を確認する。水運搬の当時の使用Verを勝手に付けない。",
+      "status": "still_unavailable",
+      "what_checked": "4月22日候補の公式syndicationは前巡同様に本文なし。",
+      "remaining": "原文と添付媒体を再取得し、水運搬と描画範囲の主張を分けて確認。使用Verは推定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1415,6 +1395,16 @@
       "status": "partly_checked",
       "what_checked": "水流一時停止案の直前にあった、常時通水で運搬物を通す提案と失敗返信を確認。",
       "remaining": "全返信一覧と全媒体の精密確認は未完了。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2050407438814441900",
+      "source_url": "https://x.com/aoi_and_holly/status/2050407438814441900",
+      "date_jst": "2026-05-02T11:50:02.798000+09:00",
+      "title": "32分周とリセットを組み合わせる試作で復帰系を分離",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationとoEmbedを照合。写真1枚を確認。32分周とリセット試作の記述は前半に含まれる。",
+      "remaining": "2×12以降の長文後半、24回目の対象入力、実際のリセット動作と後続返信を原X表示で確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2205,6 +2195,116 @@
       "status": "resolved",
       "what_checked": "実験結果ではなく着想・問いの投稿であると整理。",
       "remaining": "干渉の有無、実装、後続検証結果はこの投稿からは確認できない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://kyu49.github.io/Pokopia/circuit/",
+      "source_url": "https://kyu49.github.io/Pokopia/circuit/",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "clock・other_circuits・itemsの公開Markdown内のTwitter埋め込みID19件を照合。全て既存recordsにあり新規採録なし。",
+      "remaining": "現在のノート本文を過去投稿の日時へ遡及させず、今後の新規引用や返信の発見経路として残す。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://nitter.cf/iammoira",
+      "source_url": "https://nitter.cf/iammoira",
+      "date_jst": null,
+      "title": "新たに開いた公開プロフィールからの未採録経路",
+      "status": "partly_checked",
+      "what_checked": "3月の紹介・RTから散水、トロッコ、果樹園、海岸採掘の元投稿を発見し、原文へ戻った。",
+      "remaining": "3月11日のnegi1021、Ameshikou_R2、taijich0324の制作例を必要に応じて確認。単なる完成写真に仕様や工夫の説明がなければ無理に採録しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/splatoonweapon/n/n0c7d1da22923",
+      "source_url": "https://note.com/splatoonweapon/n/n0c7d1da22923",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "著者の別の建築理論記事から3月28日の集合住宅原投稿を新規照合。自動仕分け記事のX原投稿は別件として保留。",
+      "remaining": "後日のジラーチ追記を4月10日に遡及せず、当時の自動仕分けX投稿を探す。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
+      "source_url": "https://www.reddit.com/r/Pokopia/comments/1sessgz/i_made_a_high_speed_item_conveyorelevator/",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公開本文と返信にはSutopia/Spesusへの謝辞、winter8636・IzunaKhukoのXリンク。JSON直接取得は403。",
+      "remaining": "Discord内の内容や正確な個別返信日時を未確認のまま、発祥や新規X投稿へ変換しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.twstalker.com/wakaba_gosan",
+      "source_url": "https://www.twstalker.com/wakaba_gosan",
+      "date_jst": null,
+      "title": "ちらかす自動化・倉庫の住処判定の未特定投稿",
+      "status": "still_unavailable",
+      "what_checked": "公開検索結果のプロフィール抜粋にbuchi1320のちらかすポケモン一覧・自動化予定と、s_89_910の倉庫のすみか判定への言及が残る。TwStalker直接取得は403、別公開プロフィールも取得できず、投稿ID・日付を確定できなかった。",
+      "remaining": "同じ取得失敗を繰り返さず、buchi1320とs_89_910の別プロフィール・紹介記事・引用元から具体的なURLを探す。相対的な7か月前表記を3月と断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=T7AytoIhcYk",
+      "source_url": "https://www.youtube.com/watch?v=T7AytoIhcYk",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "4月8日動画の概要にnin10Donuts・いのせ・あみにしへの謝辞。X原投稿の特定には至らず。",
+      "remaining": "窓ダッシュ・畑延長それぞれの原典と明示的な参照を確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www13.twstalker.com/wakaba_gosan",
+      "source_url": "https://www13.twstalker.com/wakaba_gosan",
+      "date_jst": null,
+      "title": "ちらかす自動化・倉庫の住処判定の未特定投稿",
+      "status": "still_unavailable",
+      "what_checked": "今回は作者名・本文の部分一致と別の公開プロフィールを探索。検索抜粋にbuchi1320のちらかすポケモン一覧と自動化予定、s_89_910の倉庫の住処判定の発言が残るが、直接取得不可で個別IDは特定できず。",
+      "remaining": "同じ検索語の反復ではなく、別作者の引用・返信に残る個別URLが見つかったときに進める。7か月前という相対表示を3月と扱わない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/Sukeroku_05",
+      "source_url": "https://x.com/Sukeroku_05",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "モクロー時計・タワー型・エリア移動の検索を再実施。公開プロフィールを別経路でも取得したが、投稿IDは得られず。",
+      "remaining": "4月8日19:01と4月10日16:54の原投稿IDと引用関係を確定。検索キャッシュだけでは時計のエリア条件を追加しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/arahog",
+      "source_url": "https://x.com/arahog",
+      "date_jst": null,
+      "title": "新乃ほぐすのアイテム・施設仕様の原投稿探索",
+      "status": "still_unavailable",
+      "what_checked": "先行メモにある公開ミラーを再訪したが取得できず、作者指定検索でも対象原投稿を確定できなかった。",
+      "remaining": "元の投稿IDと公開日を別の引用・紹介経路から特定する。現段階では記事カードを作らない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/moa_ch1",
+      "source_url": "https://x.com/moa_ch1",
+      "date_jst": null,
+      "title": "もあちの電線専用地下通路の元X投稿",
+      "status": "partly_checked",
+      "what_checked": "前巡の紹介動画内X画面に加え、今回はYouTube公式コメント49件を取得。@moa-ch1の紹介への礼と、紹介者@daifukumacchaの参考にした旨の返信を確認。投稿者の固定コメントには、無線送電機を埋める簡略法を知って後続動画を出した訂正もある。49件内に元Xの個別URLは見つからなかった。",
+      "remaining": "元X IDが未特定。3月9日19:06は前巡で見た動画内スクリーンショットの表示で秒数不明。今回コメントの9 months agoは相対表記で、yt-dlpのtimestampを実投稿日として採用しない。次は固定コメントの後続動画CyS9tB2_zUUの概要欄・コメント・動画内引用を調べる。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/splatoon_weapon",
+      "source_url": "https://x.com/splatoon_weapon",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "TwStalker検索断片に全ポケモン用11階建て・バーチャルモード公開・建築理論へのリンク。直接取得403で投稿ID未確定。3月28日の10階建てとは分ける。",
+      "remaining": "原Xの日時とIDを得てから改良経緯として追加する。",
       "last_checked": "2026-12-14"
     }
   ]

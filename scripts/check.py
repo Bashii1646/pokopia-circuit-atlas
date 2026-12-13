@@ -46,8 +46,11 @@ if queue_path.exists():
     queue=json.loads(queue_path.read_text(encoding='utf-8'))
     items=queue['items']
     require(len({r['id'] for r in items})==len(items),'Duplicate follow-up IDs')
-    require(items==sorted(items,key=lambda r:(r['date_jst'],r['id'])),'Follow-up queue is not chronological')
+    require(items==sorted(items,key=lambda r:(r['date_jst'] is None,r['date_jst'] or '',r['id'])),'Follow-up queue is not chronological, with unknown dates last')
     for r in items:
+        require(r['date_jst'] is None or bool(re.match(r'2026-\d\d-\d\d',r['date_jst'])),r['id']+': invalid follow-up date')
+        if re.match(r'https://(?:www\.)?(?:x\.com|twitter\.com)/[^/]+/?$',r['source_url']):
+            require(r['date_jst'] is None,r['id']+': profile assigned a post date')
         require(r['status'] in queue['status_labels'],r['id']+': unknown follow-up status')
         require(bool(r['what_checked'] or r['remaining']),r['id']+': follow-up has no scope')
         require(r['status'] not in ['partly_checked','still_unavailable'] or bool(r['remaining']),r['id']+': unresolved follow-up has no remaining question')
