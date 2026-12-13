@@ -821,10 +821,10 @@
       "id": "https://hyperts.net/pokopoke/manekko-event/",
       "source_url": "https://hyperts.net/pokopoke/manekko-event/",
       "date_jst": "2026-04-01",
-      "title": "追加確認",
+      "title": "ウソッキーバルーンの動作とセンサー検知",
       "status": "partly_checked",
-      "what_checked": "前巡で失敗した4月1日ブログを今回HTTP200で取得。ウソッキーバルーンの動作はセンサーに反応しなかった旨を確認。XはhyperT7sプロフィールリンクのみ。",
-      "remaining": "当時のX告知や実験動画を確認。現段階ではXカードを作らない。",
+      "what_checked": "検索結果に筆者自身の試用とセンサーが反応しないという説明がある。Web本文取得が失敗。",
+      "remaining": "元の公開日・現在の本文・実験媒体・自己紹介Xを取得する。検索抜粋だけで仕様確定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1125,6 +1125,16 @@
       "status": "partly_checked",
       "what_checked": "ルカるかのパズル作品を本文と媒体URLまで取得。",
       "remaining": "本文ではパズル名・配線が分からないため、映像確認を優先。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2040774822888898953",
+      "source_url": "https://x.com/sasayaka_31/status/2040774822888898953",
+      "date_jst": "2026-04-05T21:53:28+09:00",
+      "title": "壁ブロック舗装の道判定",
+      "status": "resolved",
+      "what_checked": "ASCII記事の埋め込みから元Xを公式syndicationと公開ミラーで今回取得。616recordsに同一主URLがあることを確認。",
+      "remaining": "既存記事にない新しい訂正や追試が直接見つかる場合のみ再開する。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1488,16 +1498,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "https://hyperts.net/pokopoke/walkspeed/",
-      "source_url": "https://hyperts.net/pokopoke/walkspeed/",
-      "date_jst": "2026-04-27",
-      "title": "追加確認",
-      "status": "partly_checked",
-      "what_checked": "4/27 18:06:19 JSTの記事HTMLを取得。5匹ずつの速度測定コース、自動ドアを切替送電で制御する記述。本人XリンクhyperT7sはあるが個別投稿なし。",
-      "remaining": "画像・計測結果・関連Xの照合が未了。今回は記事候補として残す。",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "2048427016492585099",
       "source_url": "https://x.com/NamidameAoi/status/2048427016492585099",
       "date_jst": "2026-04-27T00:40:33.322000+09:00",
@@ -1525,6 +1525,16 @@
       "status": "partly_checked",
       "what_checked": "翌日の高さをずらす別案と、その不成立返信を新しく照合。前日の末端落下方式と区別。",
       "remaining": "全返信一覧と全媒体の精密確認は未完了。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://hyperts.net/pokopoke/walkspeed/",
+      "source_url": "https://hyperts.net/pokopoke/walkspeed/",
+      "date_jst": "2026-04-27T18:06:19+09:00",
+      "title": "自動ドアとゴール検知を使う、ポケモンの移動速度比較コースの試作",
+      "status": "resolved",
+      "what_checked": "当日保存本文・現行本文・8画像・動画10時点を確認して試作コースとして採録。",
+      "remaining": "作者の個別X告知とその返信、後の完成・測定資料は未特定。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1565,6 +1575,16 @@
       "status": "partly_checked",
       "what_checked": "水流一時停止案の直前にあった、常時通水で運搬物を通す提案と失敗返信を確認。",
       "remaining": "全返信一覧と全媒体の精密確認は未完了。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://all0kay.com/poco-a-pokemon-kinomi-auto-farm/",
+      "source_url": "https://all0kay.com/poco-a-pokemon-kinomi-auto-farm/",
+      "date_jst": "2026-04-29",
+      "title": "きのみ回収装置の窓・センサー配置と不成立への対処",
+      "status": "partly_checked",
+      "what_checked": "検索と公開本文の一部から、センサーの置く向き・窓を先に開く手順・雨とポケモンによる誤検知への対処を記載した記事を確認。",
+      "remaining": "元X/参考元動画と公開日・更新日の扱いを照合。水で回収する方式なら水運搬の版注記対象として改めて確認する。現在は新規採録なし。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2168,13 +2188,23 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.nicovideo.jp/watch/sm46392211",
+      "source_url": "https://www.nicovideo.jp/watch/sm46392211",
+      "date_jst": "2026-06-03T23:09:59+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公式XMLで投稿者燐火、user_id90728008、6/3 23:09:59 JST、3分30秒、ツールURLと楽譜参考動画を確認。既存ツール記事への関連リンクとして補足。",
+      "remaining": "動画本編未視聴。独立した回路実証カードは増やしていない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://all0kay.com/poco-a-pokemon-auto-farm/",
       "source_url": "https://all0kay.com/poco-a-pokemon-auto-farm/",
       "date_jst": "2026-06-04",
       "title": "追加確認",
       "status": "partly_checked",
-      "what_checked": "前巡候補を別検索でも再発見。現行ページは6/4公開・7/6更新。水流による回収も説明。",
-      "remaining": "更新範囲と対応X不明。6/4初版の内容とは断定せず採録保留。水運搬について使用Ver不明。",
+      "what_checked": "本人HTMLと公式WordPress API（記事ID4803）で6/4 13:39:37 JST初公開、7/6 13:21:24更新が一致。現行本文と水路・農場・野菜の写真3枚を確認。7/6以前のWayback CDX検索は空。",
+      "remaining": "初版本文と更新差分、関連X、使用Ver不明。水で野菜を溝へ押し、下層の水流で前へ集めるのは確認した現行記事の説明。これを6/4当初の記述に遡及できず採録保留。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2285,6 +2315,16 @@
       "status": "partly_checked",
       "what_checked": "既存項目の補足・関係確認。既存採録済みの本文を再確認。新規項目として重複追加しなかった。",
       "remaining": "映像依存の現象と具体配置は必要に応じて追加確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://babblegum.hatenablog.com/entry/2026/07/03/073059",
+      "source_url": "https://babblegum.hatenablog.com/entry/2026/07/03/073059",
+      "date_jst": "2026-07-03T07:30:59+09:00",
+      "title": "ジラーチイベントの花火色と形・生息地の電気条件",
+      "status": "partly_checked",
+      "what_checked": "本人のプレイ記事本文に複数色の花火の形や生息地への給電の説明がある。Xへの直接リンクは未特定。",
+      "remaining": "記事の写真と全色比較の範囲、本人X、更新日時を次回確認。表の全色を独立検証済みとしない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2408,6 +2448,56 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://note.com/ccopedia/n/n4691e64139b0",
+      "source_url": "https://note.com/ccopedia/n/n4691e64139b0",
+      "date_jst": "2026-09-30T17:29:59.000+09:00",
+      "title": "「くらい」の判定検証【ぽこあポケモン】",
+      "status": "partly_checked",
+      "what_checked": "公式note APIの初公開日時とHTMLのdateModifiedを取得。原文全体・各検証画像はこの巡では精査していない。",
+      "remaining": "9月30日から古い順に、X告知・自己返信・訂正・後続記事の関係をたどる。現在の本文の結果を初公開時点へ遡及させない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/ccopedia/n/n489ac4eb3252",
+      "source_url": "https://note.com/ccopedia/n/n489ac4eb3252",
+      "date_jst": "2026-10-01T11:21:41.000+09:00",
+      "title": "明かりによる「あかるい」の判定検証【ぽこあポケモン】",
+      "status": "partly_checked",
+      "what_checked": "公式note APIの初公開日時とHTMLのdateModifiedを取得。原文全体・各検証画像はこの巡では精査していない。",
+      "remaining": "9月30日から古い順に、X告知・自己返信・訂正・後続記事の関係をたどる。現在の本文の結果を初公開時点へ遡及させない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/ccopedia/n/n4b1e798887df",
+      "source_url": "https://note.com/ccopedia/n/n4b1e798887df",
+      "date_jst": "2026-10-05T09:37:05.000+09:00",
+      "title": "「あたたかい」「すずしい」の判定検証【ぽこあポケモン】",
+      "status": "partly_checked",
+      "what_checked": "公式note APIの初公開日時とHTMLのdateModifiedを取得。原文全体・各検証画像はこの巡では精査していない。",
+      "remaining": "9月30日から古い順に、X告知・自己返信・訂正・後続記事の関係をたどる。現在の本文の結果を初公開時点へ遡及させない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/ccopedia/n/ndadc82daf39f",
+      "source_url": "https://note.com/ccopedia/n/ndadc82daf39f",
+      "date_jst": "2026-10-09T11:55:05.000+09:00",
+      "title": "完全版「あかるい」「くらい」の仕様解説【ぽこあポケモン】",
+      "status": "partly_checked",
+      "what_checked": "公式note APIの初公開日時とHTMLのdateModifiedを取得。原文全体・各検証画像はこの巡では精査していない。",
+      "remaining": "9月30日から古い順に、X告知・自己返信・訂正・後続記事の関係をたどる。現在の本文の結果を初公開時点へ遡及させない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/ccopedia/n/n48ddc4e1afbd",
+      "source_url": "https://note.com/ccopedia/n/n48ddc4e1afbd",
+      "date_jst": "2026-10-14T12:20:37.000+09:00",
+      "title": "「うるおっている」「乾そうしている」の判定検証【ぽこあポケモン】",
+      "status": "partly_checked",
+      "what_checked": "公式note APIの初公開日時とHTMLのdateModifiedを取得。原文全体・各検証画像はこの巡では精査していない。",
+      "remaining": "9月30日から古い順に、X告知・自己返信・訂正・後続記事の関係をたどる。現在の本文の結果を初公開時点へ遡及させない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2110528319360024876",
       "source_url": "https://x.com/okayuuu0729/status/2110528319360024876",
       "date_jst": "2026-10-15T09:28:57+09:00",
@@ -2418,6 +2508,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2113035514391712155",
+      "source_url": "https://x.com/yoshiosumabura/status/2113035514391712155",
+      "date_jst": "2026-10-22T07:31:39+09:00",
+      "title": "ヨシオのポケモン・家具データ公開",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時・直接リンクを取得。添付画像と外部動画・表は今回未視認。",
+      "remaining": "9月からの検証履歴を追った後に読む。映像や表の数値を未確認のまま現在の仕様として転記しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2118321160849104924",
       "source_url": "https://x.com/ooomochikunnn/status/2118321160849104924",
       "date_jst": "2026-11-05T21:34:55.907000+09:00",
@@ -2425,6 +2525,26 @@
       "status": "partly_checked",
       "what_checked": "11月5日の初心者向けツリークロック解説動画案内とURL https://youtu.be/mXJArMcMi9Y を確認。",
       "remaining": "動画本体と概要欄の参考元を確認し、既存11月6日作品と統合して初心者の導線にする。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2126270540520501574",
+      "source_url": "https://x.com/arahog/status/2126270540520501574",
+      "date_jst": "2026-11-27T20:02:55+09:00",
+      "title": "5家具で苦手なし・電気不要を目指す住み心地案",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時・直接リンクを取得。添付画像と外部動画・表は今回未視認。",
+      "remaining": "9月からの検証履歴を追った後に読む。映像や表の数値を未確認のまま現在の仕様として転記しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2126271706457403850",
+      "source_url": "https://x.com/arahog/status/2126271706457403850",
+      "date_jst": "2026-11-27T20:07:33+09:00",
+      "title": "上記の自己返信スライド",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時・直接リンクを取得。添付画像と外部動画・表は今回未視認。",
+      "remaining": "9月からの検証履歴を追った後に読む。映像や表の数値を未確認のまま現在の仕様として転記しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2642,9 +2762,19 @@
       "source_url": "https://x.com/goro56pika",
       "date_jst": null,
       "title": "追加確認",
-      "status": "still_unavailable",
-      "what_checked": "本人noteと公式ツールが同じXアカウントをリンク。原X/公開ミラーは取得エラーまたは403。名前/ツール名/4月/5月検索でも個別Xを特定できず。",
-      "remaining": "ツールの最初の公開・更新・利用者返信は今後の候補。取得不可を全件確認扱いにしない。",
+      "status": "partly_checked",
+      "what_checked": "公式ツール・noteに加えotoblogic.comの作者メタデータと、Xドメイン/Yahoo索引/名前/ツールURLの別検索を確認。初回X告知のIDは確保できず。前巡の403プロフィールを同じ方法で再試行していない。",
+      "remaining": "初回告知の具体的IDと日時は不明のまま。利用例の日時を正式公開時刻として代用しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/hyperT7s",
+      "source_url": "https://x.com/hyperT7s",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "記事の本人プロフィールリンクと作者名を照合。作者名＋移動/一番速い/記事URL/4月27日検索で個別X告知が見つからず。",
+      "remaining": "プロフィールが確認できたことを全投稿・全返信確認とはしない。別の引用記事や本人の後続記事から辿る。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2705,6 +2835,16 @@
       "status": "still_unavailable",
       "what_checked": "今回は作者名・本文の部分一致と別の公開プロフィールを探索。検索抜粋にbuchi1320のちらかすポケモン一覧と自動化予定、s_89_910の倉庫の住処判定の発言が残るが、直接取得不可で個別IDは特定できず。",
       "remaining": "同じ検索語の反復ではなく、別作者の引用・返信に残る個別URLが見つかったときに進める。7か月前という相対表示を3月と扱わない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://yutura.net/channel/45933/latest/",
+      "source_url": "https://yutura.net/channel/45933/latest/",
+      "date_jst": null,
+      "title": "ピノの羽「ぽこあポケモン バグ発見して大興奮です」",
+      "status": "partly_checked",
+      "what_checked": "第三者動画一覧の検索結果で候補動画が2026年6月1日18:30と表示されるタイトルに到達。これは随時変わる一覧URL自体の公開日ではない。現行一覧と2ページ目では個別動画IDをまだ特定できていない。",
+      "remaining": "公式チャンネルまたは6月当時の紹介Xから個別IDを特定。何のバグかは未確認で、家具仕様として採録しない。",
       "last_checked": "2026-12-14"
     }
   ]
