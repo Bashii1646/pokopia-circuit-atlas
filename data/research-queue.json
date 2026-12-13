@@ -2538,6 +2538,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2107233244467102034",
+      "source_url": "https://x.com/hya_sa/status/2107233244467102034",
+      "date_jst": "2026-10-06T07:15:30+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公式本文・日時・作者・リンク先を照合し、旧noteカードへ関連記事として接続。",
+      "remaining": "同じ内容のカードを増やさず告知関係として保持。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2107808412532867205",
       "source_url": "https://x.com/arahog/status/2107808412532867205",
       "date_jst": "2026-10-07T21:21:01+09:00",
@@ -2741,10 +2751,10 @@
       "id": "2121441516346552357",
       "source_url": "https://x.com/sensray/status/2121441516346552357",
       "date_jst": "2026-11-14T12:14:06+09:00",
-      "title": "光る木を作る操作手順と返信",
+      "title": "光る木の作り方と日跨ぎ条件",
       "status": "still_unavailable",
-      "what_checked": "検索抜粋から公開プロフィールのページ送りで元Xを発見。公式本文と動画は確認したが個別会話ページは取得不可。",
-      "remaining": "新しい返信URL・引用リンクが出た場合のみ追う。本文にない作り方を推定して足さない。",
+      "what_checked": "第11巡の動画は光点まで確認済み。今回新しい直接返信リンクは得ていない。",
+      "remaining": "既知の不達経路は反復せず、作り方を推定で補わない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2811,30 +2821,30 @@
       "id": "2126270540520501574",
       "source_url": "https://x.com/arahog/status/2126270540520501574",
       "date_jst": "2026-11-27T20:02:55+09:00",
-      "title": "5家具の共通構成を説明し既存検証の参考元を明記",
+      "title": "仮住まい動画内の条件・参考元・結果",
       "status": "partly_checked",
-      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。YouTube公式タイトル・公開日時・概要欄・章立てを新規取得。動画本体808秒は未視聴。構成条件は直後の本人返信の日本語スライド5枚で確認し、別カードへ記録。",
-      "remaining": "媒体の未確認範囲と現行版への適用可否は本文の留保を参照。",
+      "what_checked": "公式X本文・作者・日時・自己返信関係とYouTube公式metadataを再取得。動画807.9秒から計50箇所の静止フレームを確認。0〜800秒の80秒間隔で全体を見渡し、共通家具/条件/参考元/実例/結果/置き直しの箇所を追加確認した。全編連続視聴ではなく、音声は未聴取。正確な時点はresearch/overnight_12_march_raw/media_review.jsonに記録。",
+      "remaining": "全数の独立追試・全編連続視聴・音声は未確認。現在の概要欄が公開当初と同じ文面だったかも不明。",
       "last_checked": "2026-12-14"
     },
     {
       "id": "2126271706457403850",
       "source_url": "https://x.com/arahog/status/2126271706457403850",
       "date_jst": "2026-11-27T20:07:33+09:00",
-      "title": "仮住まいの共通家具と環境調整を自己返信で図解",
+      "title": "仮住まいの自己返信図解",
       "status": "partly_checked",
-      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。公式・公開ミラーで親2126270540520501574への自己返信を照合。全20添付のうち先頭の日本語5画像を全て視認。他言語15画像と動画本体は未確認。",
-      "remaining": "媒体の未確認範囲と現行版への適用可否は本文の留保を参照。",
+      "what_checked": "親動画の条件・寸法を部分確認し、図解の条件を補った。公式親IDと日時も再取得。",
+      "remaining": "他言語15枚は未確認。新たな投稿として二重採録しない。",
       "last_checked": "2026-12-14"
     },
     {
       "id": "https://note.com/hya_sa/n/n5ce548a8552e",
       "source_url": "https://note.com/hya_sa/n/n5ce548a8552e",
       "date_jst": "2026-11-29T15:06:43+09:00",
-      "title": "追加確認",
+      "title": "Ver.2.0.1を明記し、水流の減衰・上書き・再変化を詳説した中級編",
       "status": "partly_checked",
-      "what_checked": "公式HTML保存。JSON-LDの初公開11月29日15:06:43 JST、更新12月12日00:52:07 JST。冒頭に検証・執筆時Ver.2.0.1と明記。12月5日時点の上級編執筆中という本文注記がある。Tの手帳の水圧呼称、ばっしーの流速投稿への明示参照あり。",
-      "remaining": "初版と更新差分は未確認。現在本文・図の全節を読み終えていないため、この巡では採録しない。Ver.2.0.1を作者の別日X実演へ推定適用しない。第12巡で運搬・訂正・版条件を優先する。",
+      "what_checked": "第11巡の部分確認から進み、現在本文全節・版表記・改訂日と8画像を確認。",
+      "remaining": "初版差分、残り57画像、埋め込み動画、版表示画面は未確認。旧版比較や運搬変更日の証拠ではない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2951,10 +2961,10 @@
       "id": "https://docs.google.com/spreadsheets/d/1LdjSb_zTWYLKwsRv3PHgw9MAV6u23jNEQswj4QM4RSI/edit",
       "source_url": "https://docs.google.com/spreadsheets/d/1LdjSb_zTWYLKwsRv3PHgw9MAV6u23jNEQswj4QM4RSI/edit",
       "date_jst": null,
-      "title": "共有家具データ表の変更履歴",
+      "title": "家具表の当時版・全セル",
       "status": "partly_checked",
-      "what_checked": "公式Drive HTMLで表タイトル・URLと現在の更新表示を確認。X添付3画像は視認。",
-      "remaining": "現在版を10月22日当時の表へ遡及しない。初回公開時点の保存版か作者の変更告知が必要。",
+      "what_checked": "動画内の参考元明記を追加確認。現在表の全セルを新たに確認したものではない。",
+      "remaining": "10月時点の保存版や作者による差分明記が必要。現在データを過去へ遡及させない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2985,6 +2995,16 @@
       "status": "partly_checked",
       "what_checked": "検索に8月9日の改修記事が出たが、今回、検証の原X・引用元を確保していない。",
       "remaining": "水流変更の原因や改修成功を、この検索記事だけから一次検証として採録しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://note.com/hya_sa",
+      "source_url": "https://note.com/hya_sa",
+      "date_jst": null,
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "中級編の12月5日注記で上級編は執筆中と案内。",
+      "remaining": "今回、公開済み上級編の原典URLは確認していない。完成済みの記事として採録しない。",
       "last_checked": "2026-12-14"
     },
     {

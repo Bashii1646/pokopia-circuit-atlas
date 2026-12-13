@@ -491,6 +491,16 @@
     ]
   },
   {
+    "url": "https://x.com/hya_sa/status/2107233244467102034",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-note-n3d5255c4f947",
+      "post-2107390240516345915"
+    ]
+  },
+  {
     "url": "https://x.com/hya_sa/status/2130761444467810529",
     "date_jst": "",
     "author": "",
@@ -3809,9 +3819,11 @@
     "url": "https://x.com/Bashii1646/status/2045079148465627268",
     "date_jst": "2026-04-17T18:57:19+09:00",
     "author": "Bashii1646",
-    "current_body_retrieval": false,
+    "current_body_retrieval": true,
     "record_ids": [
-      "existing-XE32"
+      "existing-XE32",
+      "post-note-n3d5255c4f947",
+      "post-note-n5ce548a8552e"
     ]
   },
   {
@@ -8875,6 +8887,28 @@
     ]
   },
   {
+    "url": "https://note.com/hya_sa/n/n3d5255c4f947",
+    "date_jst": "2026-10-06T07:02:48.000+09:00",
+    "author": "hya_sa",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-note-n3d5255c4f947",
+      "post-2107390240516345915",
+      "post-note-n5ce548a8552e"
+    ]
+  },
+  {
+    "url": "https://x.com/T1134661/status/2107390240516345915",
+    "date_jst": "2026-10-06T17:39:21+09:00",
+    "author": "T1134661",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-note-n3d5255c4f947",
+      "post-2107390240516345915",
+      "post-note-n5ce548a8552e"
+    ]
+  },
+  {
     "url": "https://x.com/arahog/status/2107808412532867205",
     "date_jst": "2026-10-07T21:21:01+09:00",
     "author": "arahog",
@@ -9318,6 +9352,18 @@
     ]
   },
   {
+    "url": "https://note.com/hya_sa/n/n5ce548a8552e",
+    "date_jst": "2026-11-29T15:06:43.000+09:00",
+    "author": "hya_sa",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-note-n3d5255c4f947",
+      "post-2107390240516345915",
+      "post-note-n5ce548a8552e",
+      "post-note-n5b8261e99433"
+    ]
+  },
+  {
     "url": "https://x.com/opchashokunin/status/2127743601581207969",
     "date_jst": "2026-12-01T21:36:20+09:00",
     "author": "opchashokunin",
@@ -9486,6 +9532,16 @@
     "current_body_retrieval": false,
     "record_ids": [
       "existing-XDN12"
+    ]
+  },
+  {
+    "url": "https://note.com/hya_sa/n/n5b8261e99433",
+    "date_jst": "2026-12-05T10:26:35.000+09:00",
+    "author": "hya_sa",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-note-n5ce548a8552e",
+      "post-note-n5b8261e99433"
     ]
   },
   {
