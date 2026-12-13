@@ -171,10 +171,10 @@
       "id": "https://akilab.tech/pocoa_clock/",
       "source_url": "https://akilab.tech/pocoa_clock/",
       "date_jst": "2026-03-12",
-      "title": "AkiLabの初期クロック解説記事を別検索から照合",
-      "status": "still_unavailable",
-      "what_checked": "別検索経路で記事を発見したが、既存post-article-akilab-pocoa-clockに採録済み。今回のWeb openと直接取得は失敗／タイムアウト。本文を今回読み直したとは扱わない。",
-      "remaining": "新しい原文や未採録リンクは取得していないため追加なし。",
+      "title": "3月12日のセンサー1・ドア1水流クロック",
+      "status": "resolved",
+      "what_checked": "April担当の新候補をrecordsとrebalance_springへ照合。すでに独立記事として採録済み。今回は既読本文を新規読了とは扱わない。",
+      "remaining": "新しい直接返信・訂正が見つかる場合のみ戻る。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2708,6 +2708,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=ZyxNioh72bc",
+      "source_url": "https://www.youtube.com/watch?v=ZyxNioh72bc",
+      "date_jst": "2026-10-23T13:42:15+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公式watch HTMLでうさまろちゃんねる!の#31、publishDate、現在概要欄の「クロック回路に初挑戦」と本人Xリンクを確認。",
+      "remaining": "映像未視聴。Xの10月23日13:46とされる告知の個別IDは未確保。概要欄に具体的参考回路の明示リンクなし。独立回路の完成カードは増やさない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=IZDHlYt6wMM",
       "source_url": "https://www.youtube.com/watch?v=IZDHlYt6wMM",
       "date_jst": "2026-11-02T19:31:16+09:00",
@@ -2728,6 +2738,36 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2121441516346552357",
+      "source_url": "https://x.com/sensray/status/2121441516346552357",
+      "date_jst": "2026-11-14T12:14:06+09:00",
+      "title": "光る木を作る操作手順と返信",
+      "status": "still_unavailable",
+      "what_checked": "検索抜粋から公開プロフィールのページ送りで元Xを発見。公式本文と動画は確認したが個別会話ページは取得不可。",
+      "remaining": "新しい返信URL・引用リンクが出た場合のみ追う。本文にない作り方を推定して足さない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2121551363117293946",
+      "source_url": "https://x.com/sensray/status/2121551363117293946",
+      "date_jst": "2026-11-14T19:30:36+09:00",
+      "title": "光る木の日付変更後の持続に留保を報告",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。約29.88秒の添付動画を0〜28秒の4秒間隔8点で視認。撮影モードで三角の木と光点が見える。日付変更操作や前後の比較は映っておらず、日付との因果関係は作者本文による報告。直接返信・引用先なし。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2122159648245711296",
+      "source_url": "https://x.com/sensray/status/2122159648245711296",
+      "date_jst": "2026-11-16T11:47:42+09:00",
+      "title": "クリスマスツリーの大量設置で木の上限に触れたと報告",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。約18.09秒の添付動画を0/4/8/12/16秒の5点で視認。並んだ多数の木の間を写す場面を確認。設置失敗の表示や上限数の数値は見えず、上限に触れたことは作者本文による報告。音声・全フレーム未確認。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2122260894671417622",
       "source_url": "https://x.com/Origami_Saya/status/2122260894671417622",
       "date_jst": "2026-11-16T18:30:01+09:00",
@@ -2735,6 +2775,36 @@
       "status": "partly_checked",
       "what_checked": "公式syndication本文を再取得。作者が詳細は返信欄と記すが今回返信ID未確保。",
       "remaining": "リンゴイベントの報告とその訂正/条件を扱う際は、返信原典を先に確認する。既存カードの再採録はしない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2123975318616838188",
+      "source_url": "https://x.com/yoshiosumabura/status/2123975318616838188",
+      "date_jst": "2026-11-21T12:02:32+09:00",
+      "title": "カジッチュイベントの新家具とポケモンをデータ表へ追加",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。添付7画像のうち1/2/7枚目を視認。5新家具の分類・属性表、カジッチュの属性一致数別家具表、食べものそっくりの分類表の追加表示を確認。残り4枚と共有シート全セルは未確認。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2124016491259699321",
+      "source_url": "https://x.com/arahog/status/2124016491259699321",
+      "date_jst": "2026-11-21T14:46:08+09:00",
+      "title": "ヨシオの新家具検証を受け施設診断の更新を報告",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。公式・公開ミラーで引用元2123975318616838188を照合。独自の添付媒体はなく、ツール操作や内部データ全件は未確認。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2125869896835973162",
+      "source_url": "https://x.com/daizya3100/status/2125869896835973162",
+      "date_jst": "2026-11-26T17:30:54+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "SiRoの自己返信チェーン内でクラウド島の裏側と他人による実況YouTube MIEbEF4q78Iへの明示リンクを確認。",
+      "remaining": "添付動画3本・実況本編は未視聴。じゃんけん装置は本人がオフライン島にあると区別しており、クラウド島実況に本装置があるとはしない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2758,6 +2828,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://note.com/hya_sa/n/n5ce548a8552e",
+      "source_url": "https://note.com/hya_sa/n/n5ce548a8552e",
+      "date_jst": "2026-11-29T15:06:43+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "公式HTML保存。JSON-LDの初公開11月29日15:06:43 JST、更新12月12日00:52:07 JST。冒頭に検証・執筆時Ver.2.0.1と明記。12月5日時点の上級編執筆中という本文注記がある。Tの手帳の水圧呼称、ばっしーの流速投稿への明示参照あり。",
+      "remaining": "初版と更新差分は未確認。現在本文・図の全節を読み終えていないため、この巡では採録しない。Ver.2.0.1を作者の別日X実演へ推定適用しない。第12巡で運搬・訂正・版条件を優先する。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2127241282301108402",
       "source_url": "https://x.com/daizya3100/status/2127241282301108402",
       "date_jst": "2026-11-30T12:20:18.589000+09:00",
@@ -2775,6 +2855,16 @@
       "status": "partly_checked",
       "what_checked": "窓の構成と望む位相差、参考動画の関係を確認。",
       "remaining": "電源を含む全配線、正しい設置タイミング、修正成功の確認が残る。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=T-azYcJysIk",
+      "source_url": "https://www.youtube.com/watch?v=T-azYcJysIk",
+      "date_jst": "2026-12-06T19:59:37+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "だいふくチャンネルの公式watch HTMLで公開日時、現在概要欄、遠隔スイッチ・ライブハウス応用の章立てを確認。元動画（ばっしー様）としてhttps://youtu.be/o_hyA105o64を明示。",
+      "remaining": "映像・音声未視聴。紹介元の明示は確認できるが、現在の概要欄が初公開時から同じかは不明。実演条件・距離・復帰の成功を視聴確認した記録にはしない。X告知の原典を継続探索。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2815,6 +2905,46 @@
       "status": "resolved",
       "what_checked": "実験結果ではなく着想・問いの投稿であると整理。",
       "remaining": "干渉の有無、実装、後続検証結果はこの投稿からは確認できない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2131373366494036043",
+      "source_url": "https://x.com/hya_sa/status/2131373366494036043",
+      "date_jst": "2026-12-11T21:59:44+09:00",
+      "title": "追加確認",
+      "status": "partly_checked",
+      "what_checked": "水の天井を作ったという本人本文・日時を公式照合。",
+      "remaining": "添付動画未視聴。水運搬の実証とは別であり、建築キット浮きの先行投稿との具体的手順関係は要媒体確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2131666728912576653",
+      "source_url": "https://x.com/arahog/status/2131666728912576653",
+      "date_jst": "2026-12-12T17:25:27+09:00",
+      "title": "レシピの取得状況を管理するチェッカーを追加",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。公式・公開ミラーの告知本文と、リンク先recipe.htmlの公開HTMLを取得。画面操作・チェック状態の保存動作は試していない。添付媒体・返信先・引用先なし。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2131745993377144953",
+      "source_url": "https://x.com/arahog/status/2131745993377144953",
+      "date_jst": "2026-12-12T22:40:25+09:00",
+      "title": "スタジオライトの見た目と環境の明るさを分けて検証",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。公式・公開ミラーの本文を確認。添付媒体はなく、検証配置やポケモンの反応画面は未提示。直接返信・引用先なし。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2131957589550477485",
+      "source_url": "https://x.com/arahog/status/2131957589550477485",
+      "date_jst": "2026-12-13T12:41:13+09:00",
+      "title": "DLC第2弾を既存のちらかす・しわける区画へ追加する案",
+      "status": "partly_checked",
+      "what_checked": "公式syndicationと公開ミラーで本文・作者・日時を新規照合。添付12画像の先頭の日本語3枚を全て視認。画像に2026.12.13最新版と明示。共通家具に追加する家具、環境の整え方、19の組み合わせ区画とNEW表示を確認。他言語9枚とゲーム内での一連の動作は未確認。",
+      "remaining": "本文の留保を維持。未確認の操作・数値を断定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2958,6 +3088,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=esgnp0hkOnw",
+      "source_url": "https://www.youtube.com/watch?v=esgnp0hkOnw",
+      "date_jst": null,
+      "title": "11月27日仮住まい動画の検証結果と条件",
+      "status": "partly_checked",
+      "what_checked": "第10巡で概要欄・本人返信図は確認済み。",
+      "remaining": "動画本体2:50〜3:45、7:48〜8:10、11:41〜12:30が条件の追加照合候補。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://x.com/Sukeroku_05",
       "source_url": "https://x.com/Sukeroku_05",
       "date_jst": null,
@@ -2973,8 +3113,8 @@
       "date_jst": null,
       "title": "追加確認",
       "status": "partly_checked",
-      "what_checked": "Yahoo検索索引に10月22〜23日のお墓におばけを自動演出する作り方紹介を発見。",
-      "remaining": "個別X投稿ID、原文と添付を確保できず未採録。引用日時と本人投稿日時も未照合。",
+      "what_checked": "Yahooの建築・更新検索の索引に10月23日21:16のお墓におばけの自動演出紹介が出る。別の建築紹介経路も確認。",
+      "remaining": "個別IDと当該動画URL未確保。直接開いた検索ページは9月内容となり索引との日時が一致しない。プロフィール不達は反復せず未確認のまま。",
       "last_checked": "2026-12-14"
     },
     {
