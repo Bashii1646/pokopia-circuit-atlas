@@ -4,16 +4,16 @@
     "title": "ぽこあ ギミックと仕様の歴史資料室",
     "checked_at": "2026-12-14",
     "release_date": "2026-03-05",
-    "record_count": 522,
-    "source_count": 928,
-    "author_count": 89,
+    "record_count": 568,
+    "source_count": 995,
+    "author_count": 96,
     "coverage_note": "公開投稿・返信・引用先と既存記録からの選集。全投稿・全返信を網羅しておらず、発祥者の確定一覧ではありません。",
     "date_note": "日時はJST。複数投稿の要約は最古の参照日で並び、後の訂正を含む場合があります。",
     "months": {
-      "2026-03": 111,
-      "2026-04": 139,
-      "2026-05": 96,
-      "2026-06": 15,
+      "2026-03": 132,
+      "2026-04": 153,
+      "2026-05": 106,
+      "2026-06": 16,
       "2026-07": 8,
       "2026-08": 42,
       "2026-09": 15,
@@ -22,7 +22,7 @@
       "2026-12": 73
     },
     "collection_counts": {
-      "post": 309,
+      "post": 355,
       "notebook": 213
     }
   },
@@ -74,6 +74,34 @@
     }
   ],
   "records": [
+    {
+      "id": "post-2029247739427733685",
+      "title": "発売日、地下の掘削限界から111段を積む",
+      "date_jst": "2026-03-05T02:28:57+09:00",
+      "date_end": "2026-03-05",
+      "author": "kami_kun24",
+      "author_name": "かーくん",
+      "categories": [
+        "movement",
+        "other-mechanisms"
+      ],
+      "summary": "かーくんが発売日未明、現時点でそれ以上掘れない地下地点からブロックを積み、111段まで積めたと報告。高さを実際に積んで確かめた初期の建築記録。",
+      "source_url": "https://x.com/kami_kun24/status/2029247739427733685",
+      "source_urls": [
+        "https://x.com/kami_kun24/status/2029247739427733685"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "開始地点を作者自身が「岩盤？」と留保している。111段をゲーム全体の絶対的な高さ上限とは扱わない。添付画像の計数は今回未実施。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
     {
       "id": "post-2029983396525658546",
       "title": "ころがるによる広範囲整地の実演",
@@ -359,12 +387,12 @@
         "https://x.com/Iris02b_pk/status/2031256273665273925"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本人返信の本文・日時・親投稿を直接確認。 全返信・動画全編の確認ではない。",
+      "review_scope": "本人返信の本文・日時・親投稿を直接確認。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "返信先",
           "url": "https://x.com/Iris02b_pk/status/2031160287144063367",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "2026-12-14にX公式埋め込み情報の直接返信先を再確認。"
         },
         {
           "type": "補足返信",
@@ -378,6 +406,7 @@
       ],
       "origin_status": "早期公開例。発祥・世界初は未確定",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
     },
     {
@@ -397,12 +426,17 @@
         "https://x.com/Iris02b_pk/status/2031319886899896828"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本人返信の本文・日時・親投稿を直接確認。 全返信・動画全編の確認ではない。",
+      "review_scope": "本人返信の本文・日時・親投稿を直接確認。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "返信先",
+          "url": "https://x.com/Iris02b_pk/status/2031256273665273925",
+          "note": "公式の直接返信先は収穫手順の補足投稿。初回紹介への直接返信ではない。"
+        },
+        {
+          "type": "同じスレッドの起点",
           "url": "https://x.com/Iris02b_pk/status/2031160287144063367",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "直接返信先2031256273665273925の親にあたる、水路畑の初回紹介。"
         }
       ],
       "notes": [
@@ -411,6 +445,7 @@
       ],
       "origin_status": "早期公開例。発祥・世界初は未確定",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
     },
     {
@@ -548,6 +583,33 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2031902942824186193",
+      "title": "撤去のしやすさから建築ブロックを選ぶ",
+      "date_jst": "2026-03-12T10:19:47+09:00",
+      "date_end": "2026-03-12",
+      "author": "Hikikomori_",
+      "author_name": "ひきこうもり",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "ひきこうもりが、硬いブロックで建てると撤去が大変なため、壊しやすく大量に入手できるブロックを使うという建築時の選択を紹介。火山灰を例に挙げ、完成後の作り直しも含めて素材を選ぶ考え方を示している。",
+      "source_url": "https://x.com/Hikikomori_/status/2031902942824186193",
+      "source_urls": [
+        "https://x.com/Hikikomori_/status/2031902942824186193"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "破壊にかかる時間や回数を比較した測定ではなく、作者の使用感と効率化の提案。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "x-2032015938057539682",
       "title": "水を使った初期クロック回路",
       "date_jst": "2026-03-12T17:48:47+09:00",
@@ -595,12 +657,12 @@
         "https://x.com/kyuphd/status/2032046236656951723"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本人返信の本文・日時・親投稿・YouTubeリンクを直接確認。動画全編は未確認。 全返信・動画全編の確認ではない。",
+      "review_scope": "本人返信の本文・日時・親投稿・YouTubeリンクを直接確認。動画全編は未確認。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "返信先",
           "url": "https://x.com/kyuphd/status/2032015938057539682",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "2026-12-14にX公式埋め込み情報の直接返信先を再確認。"
         }
       ],
       "notes": [
@@ -609,6 +671,7 @@
       ],
       "origin_status": "早期公開例。発祥・世界初は未確定",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
     },
     {
@@ -655,12 +718,12 @@
         "https://x.com/kyuphd/status/2032109887006916932"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本文・日時・元投稿の引用を直接確認。表示された一般返信3件を確認、全7返信は未確認。動画全編は未確認。 全返信・動画全編の確認ではない。",
+      "review_scope": "本文・日時・元投稿の引用を直接確認。表示された一般返信3件を確認、全7返信は未確認。動画全編は未確認。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "引用先",
           "url": "https://x.com/kyuphd/status/2032015938057539682",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "2026-12-14にX公式埋め込み情報の引用先を再確認。"
         }
       ],
       "notes": [
@@ -669,6 +732,7 @@
       ],
       "origin_status": "早期公開例。発祥・世界初は未確定",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
     },
     {
@@ -687,12 +751,12 @@
         "https://x.com/ar481uma/status/2032178460295381492"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本文・日時・参考元を明記した本人返信を直接確認。寸法の独立検証・動画全編の確認はしていない。 全返信・動画全編の確認ではない。",
+      "review_scope": "本文・日時・参考元を明記した本人返信を直接確認。寸法の独立検証・動画全編の確認はしていない。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "明記された参考元",
           "url": "https://x.com/kyuphd/status/2032109887006916932",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "自己返信2032190639153299618がこのKYUの小型水クロックを引用し、参考にしたと明記。元投稿自体は返信・引用ではない。"
         },
         {
           "type": "補足返信",
@@ -706,6 +770,7 @@
       ],
       "origin_status": "早期公開例。発祥・世界初は未確定",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
     },
     {
@@ -724,17 +789,17 @@
         "https://x.com/ar481uma/status/2032190639153299618"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本人返信の本文・日時・親投稿・引用先を直接確認。 全返信・動画全編の確認ではない。",
+      "review_scope": "本人返信の本文・日時・親投稿・引用先を直接確認。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "引用先",
           "url": "https://x.com/kyuphd/status/2032109887006916932",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "2026-12-14にX公式埋め込み情報の引用先を再確認。本人が参考にしたと明記。"
         },
         {
-          "type": "参照・返信先",
+          "type": "返信先",
           "url": "https://x.com/ar481uma/status/2032178460295381492",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "2026-12-14にX公式埋め込み情報の直接返信先を再確認。"
         }
       ],
       "notes": [
@@ -743,6 +808,7 @@
       ],
       "origin_status": "作者が参照先を明記（派生関係を確認）",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
     },
     {
@@ -857,6 +923,136 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2032964644999180444",
+      "title": "描画の確認を色付きと単色の2段階に分ける",
+      "date_jst": "2026-03-15T08:38:36+09:00",
+      "date_end": "2026-03-15",
+      "author": "taichi_a0",
+      "author_name": "たいち",
+      "categories": [
+        "display-performance",
+        "other-mechanisms"
+      ],
+      "summary": "たいちがメタモンの立ち位置を基準に、色が付いて見える範囲と単色でも見える範囲を分けて測定。最初の報告ではそれぞれ50ブロック以上、150ブロック以上を確認したとして、後続返信で境目を調べている。",
+      "source_url": "https://x.com/taichi_a0/status/2032964644999180444",
+      "source_urls": [
+        "https://x.com/taichi_a0/status/2032964644999180444"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "作者が観察のために付けた呼び名であり、ゲーム内の正式な機能名ではない。カメラや地形条件が異なる場合の普遍的な上限とは扱わない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2032967613933076738",
+      "title": "色の薄れ方を55～70ブロックで比較",
+      "date_jst": "2026-03-15T08:50:24+09:00",
+      "date_end": "2026-03-15",
+      "author": "taichi_a0",
+      "author_name": "たいち",
+      "categories": [
+        "display-performance",
+        "other-mechanisms"
+      ],
+      "summary": "たいちが描画距離の連続検証を補足。55ブロックでは色が残り、60・65ブロックと遠くなるにつれて薄くなり、70ブロックでは単色になると説明し、色付きと呼べる範囲を約60ブロックと見積もっている。",
+      "source_url": "https://x.com/taichi_a0/status/2032967613933076738",
+      "source_urls": [
+        "https://x.com/taichi_a0/status/2032967613933076738"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/taichi_a0/status/2032964644999180444",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "約60という区分は見た目に基づく作者の判断。描画処理の内部設定値を断定したものではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2032969380355781050",
+      "title": "芝生ブロックを基準に描画距離を確認する手順",
+      "date_jst": "2026-03-15T08:57:25+09:00",
+      "date_end": "2026-03-15",
+      "author": "taichi_a0",
+      "author_name": "たいち",
+      "categories": [
+        "display-performance",
+        "other-mechanisms"
+      ],
+      "summary": "たいちが検証の基準を説明。色付きの範囲は50ブロック先の芝生の色で、単色でも見える範囲は150ブロック先で横に1ブロック張り出した芝生が見えるかどうかで判断している。",
+      "source_url": "https://x.com/taichi_a0/status/2032969380355781050",
+      "source_urls": [
+        "https://x.com/taichi_a0/status/2032969380355781050"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/taichi_a0/status/2032967613933076738",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "測定方法の補足返信。ほかの家具やポケモンの表示限界を測ったものではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2032970419486208044",
+      "title": "単色でも見える範囲を160～175ブロックで比較",
+      "date_jst": "2026-03-15T09:01:33+09:00",
+      "date_end": "2026-03-15",
+      "author": "taichi_a0",
+      "author_name": "たいち",
+      "categories": [
+        "display-performance",
+        "other-mechanisms"
+      ],
+      "summary": "たいちが描画距離の3報目で、160・165ブロックでは見え、170ブロックでは半透明になり始め、175ブロックでは見えなくなったと報告。色が薄れる距離と、地形そのものが消える距離を分けて記録している。",
+      "source_url": "https://x.com/taichi_a0/status/2032970419486208044",
+      "source_urls": [
+        "https://x.com/taichi_a0/status/2032970419486208044"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/taichi_a0/status/2032969380355781050",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "作者の試験配置での観察。今回添付画像から距離を独立に数え直してはいない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "x-2033075539397967946",
       "title": "マグマの遅さを使う定期給水と素材収集",
       "date_jst": "2026-03-15T15:59:15+09:00",
@@ -932,12 +1128,12 @@
         "https://x.com/nanapercent788/status/2033079264896332094"
       ],
       "evidence_label": "原文新規確認",
-      "review_scope": "本人返信の本文・日時・親投稿と表示された一般返信3件を直接確認。添付動画全編は未確認。 全返信・動画全編の確認ではない。",
+      "review_scope": "本人返信の本文・日時・親投稿と表示された一般返信3件を直接確認。添付動画全編は未確認。 全返信・動画全編の確認ではない。 2026-12-14にX公式埋め込み情報を再取得。本文・著者・JST日時・直接返信先・引用先を再確認し、参照関係と区別。添付画像・動画は今回再確認していない。",
       "relations": [
         {
-          "type": "参照・返信先",
+          "type": "返信先",
           "url": "https://x.com/nanapercent788/status/2033075539397967946",
-          "note": "原投稿内の参照または返信関係。発祥の認定ではない。"
+          "note": "2026-12-14にX公式埋め込み情報の直接返信先を再確認。"
         }
       ],
       "notes": [
@@ -946,7 +1142,41 @@
       ],
       "origin_status": "早期公開例。発祥・世界初は未確定",
       "record_kind": "post",
+      "last_reviewed": "2026-12-14",
       "source_type": "x"
+    },
+    {
+      "id": "post-2033125983621202023",
+      "title": "特殊ガラ60種の一覧と写真経由での登録方法",
+      "date_jst": "2026-03-15T19:19:42+09:00",
+      "date_end": "2026-03-15",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるがビークインから入手できる特殊ガラ60種の一覧を公開。他の人の特殊ガラ付き家具をオブジェクト撮影し、ポケモンセンターの3Dプリンターで印刷したものをドーブルに渡すとガラを追加できると説明している。",
+      "source_url": "https://x.com/Mel_shota/status/2033125983621202023",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2033125983621202023"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "本人の訂正",
+          "url": "https://x.com/Mel_shota/status/2033366726801502537",
+          "note": "一覧の誤字脱字について、翌日に修正版を返信。"
+        }
+      ],
+      "notes": [
+        "一覧の文字は翌日の本人返信で修正版が公開されている。60種類の図版を今回個別に照合してはいない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
     },
     {
       "id": "post-2033145701501485146",
@@ -1018,6 +1248,39 @@
       "date_precision": "day",
       "date_basis": "ブログ本文の表示投稿日2026-03-16。時刻・タイムゾーンの明示なし。日本語サイトの表示日として採録し、JSTの00:00をソート用に設定。",
       "origin_status": "今回確認できた公開記録。初出・発祥を断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2033366726801502537",
+      "title": "特殊ガラ一覧の誤字脱字を本人が修正",
+      "date_jst": "2026-03-16T11:16:20+09:00",
+      "date_end": "2026-03-16",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるが前日の特殊ガラ一覧に誤字脱字があったとして修正版を返信。元投稿を記載する条件で転載を認める旨も明記しており、一覧を利用する際に参照すべき補足となっている。",
+      "source_url": "https://x.com/Mel_shota/status/2033366726801502537",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2033366726801502537"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/Mel_shota/status/2033125983621202023",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "今回図版の修正箇所までは比較していない。本文で修正版であることと返信先を確認した。媒体はこのサイトに転載しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -1248,9 +1511,16 @@
       ],
       "evidence_label": "原文新規確認",
       "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。",
-      "relations": [],
+      "relations": [
+        {
+          "type": "後の紹介",
+          "url": "https://x.com/aminisi/status/2037781818163028233",
+          "note": "3月28日にあみにしがこの投稿を本文で明記して紹介。"
+        }
+      ],
       "notes": [
-        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。"
+        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。",
+        "2026-12-14に公開ミラーを再取得。元報告は再稼働時の失敗についてであり、すでに作動中の岩が回路起動で停止するわけではないと本文で区別している。今回公式syndicationは本文を返さず、添付動画は未視聴。"
       ],
       "source_type": "x",
       "date_precision": "second",
@@ -1280,6 +1550,33 @@
       "relations": [],
       "notes": [
         "32→33という比較は本人本文の説明。今回動画を独立に計数していない。複数種類が同数の場合や高さの扱いはこの投稿だけでは確定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2033847194219069892",
+      "title": "柄や家具を参照できるクラウド島を拡張して公開",
+      "date_jst": "2026-03-17T19:05:32+09:00",
+      "date_end": "2026-03-17",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるが公開中のクラウド島を更新し、既存の特殊柄60種に花・生垣・果物、ギター2種、ヨロイ2種を追加したと案内。写真から柄や家具を集める導線を、来島できる展示として広げた記録。",
+      "source_url": "https://x.com/Mel_shota/status/2033847194219069892",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2033847194219069892"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "2026年3月時点の公開案内。現在も島や展示が同じ状態で利用できるかは今回確認していない。"
       ],
       "source_type": "x",
       "date_precision": "second",
@@ -1575,6 +1872,33 @@
       "notes": [
         "検証者はMogsetsu、翻訳・紹介者はあみにし。両者の役割を分ける。",
         "原Reddit本文には仮説や未確認範囲があり、返信にはクラウド島の必要値や反映タイミングについて異なる報告もある。現行版の確定計算式として扱わない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2034592907009970493",
+      "title": "ドーブルに登録する特殊柄①の比較一覧",
+      "date_jst": "2026-03-19T20:28:44+09:00",
+      "date_end": "2026-03-19",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "めるが要望に応じ、ドーブルへ登録できる「特殊柄①」38種の比較画像を公開。「特殊ガラ②」は別投稿と案内し、ガラのグループを分けて参照できる資料にしている。",
+      "source_url": "https://x.com/Mel_shota/status/2034592907009970493",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2034592907009970493"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "38種を特殊柄すべての総数とは扱わない。別投稿の特殊ガラ②のURLは今回特定できていない。添付比較図の全項目は未照合。"
       ],
       "source_type": "x",
       "date_precision": "second",
@@ -2326,6 +2650,100 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2037001280380690518",
+      "title": "自動販売機を1エリアに505台置いた上限報告",
+      "date_jst": "2026-03-26T11:58:45+09:00",
+      "date_end": "2026-03-26",
+      "author": "echelon6B",
+      "author_name": "じお",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "echelonが自動販売機の1エリア当たりの設置限界を505台と報告し、比較用動画を添付。505台を購入する作業には1時間12分かかったとも記録している。",
+      "source_url": "https://x.com/echelon6B/status/2037001280380690518",
+      "source_urls": [
+        "https://x.com/echelon6B/status/2037001280380690518"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公開ミラーを新規取得し、著者・日時・本文・引用または返信先を確認。X公式syndicationは本文を返さなかった。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "今回X公式syndicationは本文を返さず、公開ミラーで著者・時刻・本文を確認した。添付動画での台数の独立検証は未実施。他のアイテムや現行版へ一般化しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037500762272706798",
+      "title": "レジに住まわせても働き続けないという比較",
+      "date_jst": "2026-03-27T21:03:31+09:00",
+      "date_end": "2026-03-27",
+      "author": "jgc_z7",
+      "author_name": "ポケモン交換用等",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "ポケモン交換用等が取引役をレジに誘導する方法を検討。レジの生息地へ住まわせても別のレジへ行ったり無視したりし、立派な家の内部へレジを置く方法でもうまくいかなかったと報告している。",
+      "source_url": "https://x.com/jgc_z7/status/2037500762272706798",
+      "source_urls": [
+        "https://x.com/jgc_z7/status/2037500762272706798"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "屋内のレジは認識されないという部分は作者の観察に基づく推測。配置条件全般の確定仕様ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037502609578406027",
+      "title": "取引役25体とレジの同時稼働数を比較",
+      "date_jst": "2026-03-27T21:10:51+09:00",
+      "date_end": "2026-03-27",
+      "author": "jgc_z7",
+      "author_name": "ポケモン交換用等",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "ポケモン交換用等が、取引の得意な25体だけを街に住まわせても、同時にレジへ立つのは10体程度と観察。家とレジを近づけて周囲を囲っても、近いレジを必ず使うわけではなかったと補足した。",
+      "source_url": "https://x.com/jgc_z7/status/2037502609578406027",
+      "source_urls": [
+        "https://x.com/jgc_z7/status/2037502609578406027"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/jgc_z7/status/2038941049083834719",
+          "note": "同時稼働数の疑問に対し、後日内訳付きで報告。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/jgc_z7/status/2037500762272706798",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "この時点では同時稼働上限があるかを疑っている段階。3月31日に本人がより具体的な数の内訳を投稿している。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2037505471075303895",
       "title": "さらさらいわの上下範囲と乾燥伝播",
       "date_jst": "2026-03-27T21:22:13+09:00",
@@ -2340,16 +2758,97 @@
       "source_urls": [
         "https://x.com/aminisi/status/2037505471075303895"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "本文・日時・返信親・引用の取得と要約を確認。返信全件・添付メディアは未確認。 2026-12-14追加確認：2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
       "relations": [],
       "notes": [
-        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。"
+        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。",
+        "効果範囲への直接作用と、植物・地面を介した二次的な変化を分けた作者の説明。今回動画内の各座標は独立に測定していない。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "id": "post-2037505862294774183",
+      "title": "レジ近くの住まいを使う暫定案を整理",
+      "date_jst": "2026-03-27T21:23:47+09:00",
+      "date_end": "2026-03-27",
+      "author": "jgc_z7",
+      "author_name": "ポケモン交換用等",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "ポケモン交換用等が、取引役の住まいをレジ近くの自作建築にする暫定案をまとめた。立派な家だと屋外へ出にくくなるという前提を含むが、直後にKYUから未確定ではないかという引用があり、作者自身もその点を留保している。",
+      "source_url": "https://x.com/jgc_z7/status/2037505862294774183",
+      "source_urls": [
+        "https://x.com/jgc_z7/status/2037505862294774183"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "検証・比較",
+          "url": "https://x.com/kyuphd/status/2037520666669592755",
+          "note": "家の影響と表示限界を分けて考えるべきではないかというKYUの引用。"
+        },
+        {
+          "type": "本人の補足返信",
+          "url": "https://x.com/jgc_z7/status/2037523444355797284",
+          "note": "家の影響は確定情報ではないと作者自身が留保。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/jgc_z7/status/2037502609578406027",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "当日の後続会話で疑問が提示された暫定案。家の種類で外出頻度が必ず変わるという確定仕様として紹介しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037509264559030467",
+      "title": "さらさらいわを遮るブロックと遮らないプランター",
+      "date_jst": "2026-03-27T21:37:18+09:00",
+      "date_end": "2026-03-27",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "water-remote",
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "あみにしが、さらさらいわは範囲内で最も高いブロックに作用し、上にブロックがあると下側が枯れないと説明。プランターや木は同じ遮り方をしないため、上下を使った栽培配置へ応用できると補足している。",
+      "source_url": "https://x.com/aminisi/status/2037509264559030467",
+      "source_urls": [
+        "https://x.com/aminisi/status/2037509264559030467"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/aminisi/status/2037505471075303895",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "範囲内の各列についての試験説明として読む。あらゆる種類の家具の遮蔽判定を確認した投稿ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -2374,15 +2873,204 @@
           "type": "引用先",
           "url": "https://x.com/aminisi/status/2037509264559030467",
           "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        },
+        {
+          "type": "同じ作者の先行説明",
+          "url": "https://x.com/aminisi/status/2037505471075303895",
+          "note": "直接の返信先ではなく、引用先2037509264559030467が引用した先行説明。"
         }
       ],
       "notes": [
-        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。"
+        "2026年3月当時の報告。現行版へそのまま適用できるとは限らない。",
+        "2026-12-14に引用先を新規取得。直前の2037509264559030467はブロック・プランター・木による遮り方を、さらにその引用先2037505471075303895は高さ4マスと枯れ状態の伝播を説明している。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "当該調査内の公表記録。世界初・発祥者の断定なし",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037520666669592755",
+      "title": "家にいることと表示限界を分ける必要性を指摘",
+      "date_jst": "2026-03-27T22:22:36+09:00",
+      "date_end": "2026-03-27",
+      "author": "kyuphd",
+      "author_name": "KYU (ポケモン管理アプリ『れぽっけ』、『らくがきスーパーカー』開発者)",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "KYUがレジ誘導の暫定案を引用し、家に住ませると外へ出にくくなるという前提は確定しているのかと質問。自分の散らかす要員では、表示限界で消えた場合と家にいる場合で時間差を感じていないと述べ、別の説明を検討する会話を始めている。",
+      "source_url": "https://x.com/kyuphd/status/2037520666669592755",
+      "source_urls": [
+        "https://x.com/kyuphd/status/2037520666669592755"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/jgc_z7/status/2037505862294774183",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "差がないことの確定実験ではなく、作者の体感と問題提起。これだけで家の影響を否定したとは扱わない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037523444355797284",
+      "title": "住まいによる外出差を未確定として見直す返信",
+      "date_jst": "2026-03-27T22:33:39+09:00",
+      "date_end": "2026-03-27",
+      "author": "jgc_z7",
+      "author_name": "ポケモン交換用等",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "ポケモン交換用等がKYUの指摘を受け、家による外出差は確定情報ではないと留保。住民が増えると非表示の割合が高まり、屋内に表示される割合の見え方が変わって、家から出にくいと誤認している可能性を挙げた。",
+      "source_url": "https://x.com/jgc_z7/status/2037523444355797284",
+      "source_urls": [
+        "https://x.com/jgc_z7/status/2037523444355797284"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/jgc_z7/status/2037532479301836926",
+          "note": "夜間の在宅数を数え直し、時間帯の影響を補足。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/kyuphd/status/2037520666669592755",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "新たに挙げた表示上の説明も仮説。作者が前の暫定案の確実さを下げた過程を記録する。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037532479301836926",
+      "title": "夜間の在宅率を数え直し、時間帯の影響を留保",
+      "date_jst": "2026-03-27T23:09:33+09:00",
+      "date_end": "2026-03-27",
+      "author": "jgc_z7",
+      "author_name": "ポケモン交換用等",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "ポケモン交換用等が会話の続きで自分の街を再確認。ゴツゴツやまの住民62体のうち表示25・非表示37、家付き16体のうち在宅15・外出1だったと報告し、眠る時間に家へ戻る影響がありそうだと補足した。",
+      "source_url": "https://x.com/jgc_z7/status/2037532479301836926",
+      "source_urls": [
+        "https://x.com/jgc_z7/status/2037532479301836926",
+        "https://x.com/kyuphd/status/2037527086639055277"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/kyuphd/status/2037527086639055277",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "約94%はその夜の家付き16体に対する15体の在宅割合。全住民の在宅率でも、常時の確定割合でもない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037713234124566849",
+      "title": "さらさらいわの乾燥周期を確率モデルとして考察",
+      "date_jst": "2026-03-28T11:07:48+09:00",
+      "date_end": "2026-03-28",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "water-remote",
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "あみにしが、さらさらいわは5秒周期で10マスを選んで乾燥させるのではないかと仮説を提示。その仮定から全体が枯れるまでの時間と確率を試算し、試した範囲では地面と植物の両方が効果範囲へ入るかは確率に影響しなさそうと述べている。",
+      "source_url": "https://x.com/aminisi/status/2037713234124566849",
+      "source_urls": [
+        "https://x.com/aminisi/status/2037713234124566849"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/aminisi/status/2037511267095904291",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "5秒・10マスは作者が仮説として提示した値。2分10秒や3分という目安はそのモデルに依存し、確定タイマーや保証時間として扱わない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2037781818163028233",
+      "title": "さらさらいわの再稼働停止を出典付きで紹介",
+      "date_jst": "2026-03-28T15:40:20+09:00",
+      "date_end": "2026-03-28",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "water-remote",
+        "automation",
+        "clock-timing"
+      ],
+      "summary": "あみにしがechelonの3月17日の投稿を明記し、周辺でクロックが動くとさらさらいわを再稼働させにくいという報告を紹介。スプリンクラーで岩を停止させる構成より、水流を制御して乾湿を切り替える案を勧めている。",
+      "source_url": "https://x.com/aminisi/status/2037781818163028233",
+      "source_urls": [
+        "https://x.com/aminisi/status/2037781818163028233"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14に公開ミラーを新規取得し、著者・日時・本文・引用または返信先を確認。X公式syndicationは本文を返さなかった。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "明記された参考元",
+          "url": "https://x.com/echelon6B/status/2033588054657798518",
+          "note": "本文に旧ハンドルechelon52a2の同一投稿IDを明記。元の実験報告と紹介者を分離。"
+        },
+        {
+          "type": "引用先",
+          "url": "https://x.com/aminisi/status/2037713234124566849",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "元報告はechelon、紹介と構成提案はあみにし。今回公式syndication本文は取得できず公開ミラーで確認した。原因は確定しておらず、現行版の再現性は未確認。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -3753,6 +4441,40 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2038941049083834719",
+      "title": "同時に開くレジの上限を内訳付きで報告",
+      "date_jst": "2026-03-31T20:26:42+09:00",
+      "date_end": "2026-03-31",
+      "author": "jgc_z7",
+      "author_name": "ポケモン交換用等",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "ポケモン交換用等が3月27日の疑問を引用し、レジの生息地8か所・ポケモンセンター1・フレンドリィショップ1の合計10か所まで同時に開店するという観察を投稿。店が多い街では買い物後に閉店させて枠を空ける必要があると説明した。",
+      "source_url": "https://x.com/jgc_z7/status/2038941049083834719",
+      "source_urls": [
+        "https://x.com/jgc_z7/status/2038941049083834719"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式syndicationと公開ミラーを新規取得し、著者・日時・本文を照合。添付媒体は未視認、全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/jgc_z7/status/2037502609578406027",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "作者の街で得た報告として掲載。ほかの街・施設構成や現行版を含めた上限保証ではない。添付写真による独立計数は未実施。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "確認できた公開報告の歴史記録。世界初・発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2038948913781383617",
       "title": "時計高速クロックを分周して60回/秒と測定",
       "date_jst": "2026-03-31T20:57:57+09:00",
@@ -4164,6 +4886,62 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2039637359315284422",
+      "title": "視界外になると囲ったポケモンが移動した報告",
+      "date_jst": "2026-04-02T18:33:35+09:00",
+      "date_end": "2026-04-02",
+      "author": "Grit_Ghost",
+      "author_name": "砂霊🔨👻Vtuber",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "砂霊が、ポケモンを部屋に囲っても視界から外れると脱出していたと報告。カメラへの切替時の短い視界外も例に挙げ、他の場所を埋める案やアイテムを敷く案を検討していた。",
+      "source_url": "https://x.com/Grit_Ghost/status/2039637359315284422",
+      "source_urls": [
+        "https://x.com/Grit_Ghost/status/2039637359315284422"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 対象は文字の投稿で、検証動画・配置写真の添付はない。",
+      "relations": [],
+      "notes": [
+        "視界外で移動したことは本人の観察。候補として挙げた2つの対策が成功したという投稿ではない。",
+        "囲いの種類・ポケモン・部屋の全条件は本文にない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2039663836551331895",
+      "title": "自作ハウスの好きな環境に影響する範囲",
+      "date_jst": "2026-04-02T20:18:48+09:00",
+      "date_end": "2026-04-02",
+      "author": "winter8636",
+      "author_name": "真冬",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "真冬が自作ハウスの「好きな環境」に影響する範囲を、家の内部とドアの上下、床面を0として高さ−1〜＋3段と報告。家の外や家枠の上下は影響しなかったとして、環境用のアイテムと好きなものの置き場を分ける案を示した。",
+      "source_url": "https://x.com/winter8636/status/2039663836551331895",
+      "source_urls": [
+        "https://x.com/winter8636/status/2039663836551331895"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付写真1枚を視認。壁で囲った自作ハウス、入口の扉、内外の照明、室内の柱と水場が写る配置例を確認。",
+      "relations": [],
+      "notes": [
+        "高さ・範囲は投稿者の検証報告。添付1枚だけで全ての置き場所の比較結果を独立に確認したものではない。",
+        "「好きな環境」と「好きなもの」の判定を同じ範囲として読み替えない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2039681088583618591",
       "title": "2048回で止まる回路で高速信号の頻度を測る",
       "date_jst": "2026-04-02T21:27:21+09:00",
@@ -4285,15 +5063,16 @@
       "categories": [
         "clock-timing"
       ],
-      "summary": "停止後に自動で再始動する方法としてモクロー時計を挙げ、継続運転時の復帰を課題にしている。 4月1日の引用元投稿では、エリア移動やソフトリセット後の自己復旧を目標としていた。 その後の返信では、水クロックがエリア移動で時々止まるという制約を挙げ、マグマ方式との違いを質問している。",
+      "summary": "停止後に自動で再始動する方法としてモクロー時計を挙げ、継続運転時の復帰を課題にしている。 4月1日の引用元投稿では、エリア移動やソフトリセット後の自己復旧を目標としていた。 その後の返信では、水クロックがエリア移動で時々止まるという制約を挙げ、マグマ方式との違いを質問している。 自己返信では、枯れた木が復活する際の検知を再始動の合図に使えないかも検討したが、センサーの反応自体を質問として残している。",
       "source_url": "https://x.com/kyuphd/status/2039722983263195621",
       "source_urls": [
         "https://x.com/kyuphd/status/2039722983263195621",
         "https://x.com/kyuphd/status/2039321031937298785",
-        "https://x.com/kyuphd/status/2039835336138997949"
+        "https://x.com/kyuphd/status/2039835336138997949",
+        "https://x.com/kyuphd/status/2039723620961014000"
       ],
       "evidence_label": "原文を追加確認",
-      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：引用元投稿2039321031937298785をX公式syndicationで本文確認。2案すべての説明を回収したわけではない。 2026-12-14追加確認：4月3日の制約報告2039835336138997949とその返信親をX公式情報で追加照合。",
+      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：引用元投稿2039321031937298785をX公式syndicationで本文確認。2案すべての説明を回収したわけではない。 2026-12-14追加確認：4月3日の制約報告2039835336138997949とその返信親をX公式情報で追加照合。 2026-12-14追加確認：自己返信2039723620961014000を新しく取得し、案としての条件付き表現を確認。",
       "relations": [
         {
           "type": "引用先",
@@ -4309,6 +5088,11 @@
           "type": "本人の留保・条件追加",
           "url": "https://x.com/kyuphd/status/2039835336138997949",
           "note": "自動再開を必要とする具体的な問題としてエリア移動時の停止を補足。"
+        },
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/kyuphd/status/2039723620961014000",
+          "note": "木の復活を使う別案を検討。成立済みとは述べていない。"
         }
       ],
       "notes": [
@@ -4443,22 +5227,38 @@
         "other-mechanisms",
         "basics"
       ],
-      "summary": "天井扇風機はOFFからONへの切替時にセンサーが反応し、ONからOFFでは反応しないと報告。",
+      "summary": "天井扇風機はOFFからONへの切替時にセンサーが反応し、ONからOFFでは反応しないと報告。 続く会話で五十鈴が2×2×1の範囲を持つ目覚まし時計型のトリガーとして捉え、惑星模型の代用を質問。はてなんも広い判定範囲への応用に期待しつつ、詳しい調査が必要だと返している。",
       "source_url": "https://x.com/hatenanWR/status/2039966002361110935",
       "source_urls": [
-        "https://x.com/hatenanWR/status/2039966002361110935"
+        "https://x.com/hatenanWR/status/2039966002361110935",
+        "https://x.com/gbwind_r/status/2039974953152590085",
+        "https://x.com/gbwind_r/status/2039975989107957795",
+        "https://x.com/hatenanWR/status/2039976513672708367"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。",
-      "relations": [],
+      "evidence_label": "原文を追加確認",
+      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：原投稿から2つの五十鈴の返信、はてなんの返答まで返信親をたどって照合。返信の動画は未確認。",
+      "relations": [
+        {
+          "type": "関連する検討",
+          "url": "https://x.com/gbwind_r/status/2039975989107957795",
+          "note": "惑星模型代用を検討した他作者の返信。"
+        },
+        {
+          "type": "本人の留保・条件追加",
+          "url": "https://x.com/hatenanWR/status/2039976513672708367",
+          "note": "作者は詳しく調べないと分からないと留保。"
+        }
+      ],
       "notes": [
-        "個数やフレーム数は本文にない。"
+        "個数やフレーム数は本文にない。",
+        "2×2×1や惑星模型代用についての会話は質問・検討段階。すべての位置での検出や全回路での置換成功を新しく実証したわけではない。"
       ],
       "source_type": "x",
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "post-2039976818841993322",
@@ -4942,6 +5742,42 @@
       "source_type": "x"
     },
     {
+      "id": "post-2040434333874610289",
+      "title": "うきくさを薄い浮遊床に使う案と家具設置の難しさ",
+      "date_jst": "2026-04-04T23:20:29+09:00",
+      "date_end": "2026-04-04",
+      "author": "bottical",
+      "author_name": "ぼってぃ",
+      "categories": [
+        "movement",
+        "water-remote",
+        "other-mechanisms"
+      ],
+      "summary": "ぼってぃが、ちょくのうきくさ水流エスカレーターを引用。うきくさの上にアイテムを載せる使い方は難しそうだったとし、厚みのない浮いた床や秘密基地の入口への利用を考えた。",
+      "source_url": "https://x.com/bottical/status/2040434333874610289",
+      "source_urls": [
+        "https://x.com/bottical/status/2040434333874610289"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 対象本文と引用元本文を確認。対象自体に媒体はなく、引用元動画は未確認。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/chocrab_1226/status/2040412072828342571",
+          "note": "ちょくの水の有無によるうきくさ昇降の紹介を明示引用。"
+        }
+      ],
+      "notes": [
+        "床や入口への利用は提案。完成した装置としては紹介していない。",
+        "引用先の昇降動画は今回未確認。アイテムが一切設置できないという一般的な結論にはしない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-post-2040668887596065235",
       "title": "クロック稼働の有無でさらさらいわ再起動を切り分ける",
       "date_jst": "2026-04-05T14:52:31+09:00",
@@ -4980,18 +5816,25 @@
       "categories": [
         "water-remote"
       ],
-      "summary": "水流の途中に発生した大きな落とし物を処理すると、中間の水判定が消えたまま残りの流路が維持されたと報告。作者返信では再起動・日付変更後も残ったという。",
+      "summary": "水流の途中に発生した大きな落とし物を処理すると、中間の水判定が消えたまま残りの流路が維持されたと報告。作者返信では再起動・日付変更後も残ったという。 追加返信で、隣接水流が「水をかけろ」の場面を自動処理したと説明。そこで水流更新が行われなかったのではないかという点は本人の仮説として分けている。",
       "source_url": "https://x.com/hatenanWR/status/2040687437199126962",
       "source_urls": [
-        "https://x.com/hatenanWR/status/2040687437199126962"
+        "https://x.com/hatenanWR/status/2040687437199126962",
+        "https://x.com/hatenanWR/status/2040687835590926433",
+        "https://x.com/hatenanWR/status/2040689453967302742"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：再起動後の保持を述べた本人返信と、処理場面・更新の仮説を述べた返信の本文および親投稿を照合。",
       "relations": [
         {
           "type": "本人の続報",
           "url": "https://x.com/hatenanWR/status/2040687835590926433",
           "note": "再起動と日付変更後も形が残るという作者返信"
+        },
+        {
+          "type": "本人の留保・条件追加",
+          "url": "https://x.com/hatenanWR/status/2040689453967302742",
+          "note": "発生場面を補足。水流更新の説明は個人見解と明示。"
         }
       ],
       "notes": [
@@ -5001,6 +5844,35 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
+    },
+    {
+      "id": "post-2040694664190451817",
+      "title": "メタモンのすみごこちを高める家具の種類数を検討",
+      "date_jst": "2026-04-05T16:34:56+09:00",
+      "date_end": "2026-04-05",
+      "author": "amyojine",
+      "author_name": "んぴ",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "んぴがメタモンのすみごこちを試し、おもちゃ・休憩・飾り付けの家具を計13種類、各ジャンルは5種類まで評価され、縦置きは2個まで判定されたと報告。メタモンの評価も環境レベルに関係すると述べ、他の条件がある可能性も残している。",
+      "source_url": "https://x.com/amyojine/status/2040694664190451817",
+      "source_urls": [
+        "https://x.com/amyojine/status/2040694664190451817"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付4枚を全て視認。最高の通知、家の内装2例、メタモンが最高の欄に載る環境画面を確認。",
+      "relations": [],
+      "notes": [
+        "数値は作者の当時の試行結果で、全ての家具構成を保証する必要十分条件ではない。",
+        "添付画像は結果と配置例。13種類・ジャンル別5種類・縦2個の境界を1条件ずつ比較する過程までは写っていない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
       "record_kind": "post"
     },
     {
@@ -5031,6 +5903,35 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "source_type": "x"
+    },
+    {
+      "id": "post-2040734432890667490",
+      "title": "引用付きの仕様まとめを公開し共同編集を案内",
+      "date_jst": "2026-04-05T19:12:58+09:00",
+      "date_end": "2026-04-05",
+      "author": "kyuphd",
+      "author_name": "KYU (ポケモン管理アプリ『れぽっけ』、『らくがきスーパーカー』開発者)",
+      "categories": [
+        "basics",
+        "other-mechanisms"
+      ],
+      "summary": "KYUが、家の条件・クロック回路・さらさらいわの範囲・水流などを引用付きでまとめたサイトの公開を告知。GitHubから編集リクエストできることも案内した。検証が個別投稿から共同の資料へまとまっていく経緯として残す。",
+      "source_url": "https://x.com/kyuphd/status/2040734432890667490",
+      "source_urls": [
+        "https://x.com/kyuphd/status/2040734432890667490",
+        "https://kyu49.github.io/Pokopia/"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 対象は媒体なし。本文にあるサイトURLと現在のサイトへの到達を確認。",
+      "relations": [],
+      "notes": [
+        "現在のサイト内容を全て4月5日時点の内容とみなさない。公開告知の本文に挙げた項目と編集方法を記録する。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
     },
     {
       "id": "post-post-2040739984848953795",
@@ -5120,6 +6021,34 @@
       "source_type": "x"
     },
     {
+      "id": "post-2041087469219942853",
+      "title": "建築キットの家の上限を内部空間の数で考える",
+      "date_jst": "2026-04-06T18:35:48+09:00",
+      "date_end": "2026-04-06",
+      "author": "komomonaka",
+      "author_name": "こももなか",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "こももなかが、1エリアに建てるキットの家は別空間40個ほどが上限ではないかと報告。内部が1空間の家なら約40軒、2空間使う4人用の家なら20軒という数え方を示した。",
+      "source_url": "https://x.com/komomonaka/status/2041087469219942853",
+      "source_urls": [
+        "https://x.com/komomonaka/status/2041087469219942853"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 対象は文字の投稿で、配置一覧や上限表示の添付はない。",
+      "relations": [],
+      "notes": [
+        "本文の「上限っぽい」「40ぐらい」を残し、厳密な全種類共通の測定値にはしない。",
+        "壁と扉で作る自作ハウス一般の上限を述べたものではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XE17",
       "title": "方向非依存の信号XORと同時性",
       "date_jst": "2026-04-06T18:54:42+09:00",
@@ -5180,6 +6109,36 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2041125539965268300",
+      "title": "家具と地形を足場にした登山ゲームを制作",
+      "date_jst": "2026-04-06T21:07:05+09:00",
+      "date_end": "2026-04-06",
+      "author": "penguin_uts1",
+      "author_name": "ぺんぎー@３マッチ・ラビリンス",
+      "categories": [
+        "movement",
+        "other-mechanisms"
+      ],
+      "summary": "ぺんぎーが、Only Upのように高所へ登っていくゲームを制作中と紹介。映像では離した地形ブロック、ベンチ、柵、ベッド、つた付きの足場などを高く連ね、プレイヤーが順に渡っていく。建築と家具を遊べるコースへ転用した例として残す。",
+      "source_url": "https://x.com/penguin_uts1/status/2041125539965268300",
+      "source_urls": [
+        "https://x.com/penguin_uts1/status/2041125539965268300",
+        "https://automaton-media.com/articles/newsjp/20260407-435244/"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 50.3秒の動画を0〜50秒の5秒間隔11場面で視認。地形や家具が空中で連なる配置と、ベンチ・柵・ベッド・つた付き足場付近を渡って上昇する様子を確認。音声・全フレームは未確認。発見経路の記事は4月7日、原投稿は4月6日21:07:05 JSTとして区別。",
+      "relations": [],
+      "notes": [
+        "本文は制作中の紹介。完成版の公開や全区間の到達保証を意味しない。",
+        "家具・足場の配置は映像で確認できるが、センサー回路や自動判定の存在はこの投稿から確認していない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
       "record_kind": "post"
     },
     {
@@ -5321,6 +6280,35 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "source_type": "x"
+    },
+    {
+      "id": "post-2041453410696974815",
+      "title": "飾る写真の種類数制限と古い写真の置き換え",
+      "date_jst": "2026-04-07T18:49:56+09:00",
+      "date_end": "2026-04-07",
+      "author": "syoto_430_mario",
+      "author_name": "しょうと",
+      "categories": [
+        "display-performance",
+        "other-mechanisms"
+      ],
+      "summary": "しょうとが、異なる写真を増やして飾ると古いものから外されることを報告し、10種類付近を上限として挙げた。同じ写真を複数置く場合の扱いは未検証とし、写真で看板を作る際の注意として紹介している。",
+      "source_url": "https://x.com/syoto_430_mario/status/2041453410696974815",
+      "source_urls": [
+        "https://x.com/syoto_430_mario/status/2041453410696974815"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付2枚を視認。「これ以上は入らないようだ」と、新しい写真を飾る代わりに古いものから外す確認画面を確認。",
+      "relations": [],
+      "notes": [
+        "同じ写真を何枚でも置けるという部分は本人が要検証としている。",
+        "正確に何種類目で制限が出るかは本文の「10種類以上」に曖昧さがあるため、画像だけから境界を補正して断定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
     },
     {
       "id": "post-2041462628766322810",
@@ -5489,6 +6477,34 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2041486761457844305",
+      "title": "99個ずつ置く方法で家具の設置制限を比較",
+      "date_jst": "2026-04-07T21:02:27+09:00",
+      "date_end": "2026-04-07",
+      "author": "AI_Illust_000",
+      "author_name": "シトラス(柑橘系)",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "シトラスが家具を99個ずつ用意し、警告が出る個数で設置上限を調べた。バスケットとCDプレーヤーは32個、パーティープレートとビッグしゅうのうボックスは99個置いても警告が出なかったと報告した。",
+      "source_url": "https://x.com/AI_Illust_000/status/2041486761457844305",
+      "source_urls": [
+        "https://x.com/AI_Illust_000/status/2041486761457844305"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 本文の方法と4項目を確認。添付4枚は今回未視認。",
+      "relations": [],
+      "notes": [
+        "99個までしか試していない家具は下限の確認であり、無制限という意味ではない。",
+        "警告の出方を使う作者の測定方法。既設分や共有上限への影響をこの本文だけでは全て確認できない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
       "record_kind": "post"
     },
     {
@@ -5836,6 +6852,50 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2041844432333598903",
+      "title": "水を抜いた後もうきくさを空中に残す試行",
+      "date_jst": "2026-04-08T20:43:42+09:00",
+      "date_end": "2026-04-08",
+      "author": "Mel_shota",
+      "author_name": "める@ゲーム垢",
+      "categories": [
+        "movement",
+        "water-remote",
+        "other-mechanisms"
+      ],
+      "summary": "めるが、水の下にブロック以外のアイテムを置き、水を抜いてから下の物を動かすと、うきくさが空中に残る例を紹介。続く返信では下に何もなくても1段だけ下がったと報告し、空中通路への応用を考えた。",
+      "source_url": "https://x.com/Mel_shota/status/2041844432333598903",
+      "source_urls": [
+        "https://x.com/Mel_shota/status/2041844432333598903",
+        "https://x.com/Mel_shota/status/2041851452558389441",
+        "https://x.com/echelon6B/status/2041846511647220203"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 26.5秒の動画を0〜24秒の3秒間隔9場面、6.7秒の追加動画を0〜6秒の1秒間隔7場面で視認。水と下の物を除いた後にうきくさが地面から離れて残る状態、追加動画で水が引くと1段下がって空中に残る様子を確認。音声・全フレームは未確認。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/echelon6B/status/2041517621544431936",
+          "note": "返信先IDと著者をX公式メタデータで照合。ただし返信先本文は今回取得不可。"
+        },
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/Mel_shota/status/2041851452558389441",
+          "note": "下の物がない配置での追加試行。じおの返信を挟んで続く。"
+        }
+      ],
+      "notes": [
+        "最初の手順と、その後の下に物がない試行を別々の観察として扱う。全ての植物や水深で同じ結果になるとは述べていない。",
+        "空中通路は作者の応用案。今回の映像では完成した長い通路の走行まで確認していない。",
+        "最初の返信先2041517621544431936は、今回X公式が空の応答、FxTwitterが404で本文を再取得できなかった。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2041844954323153304",
       "title": "方角差を毎フレームの処理順として解釈",
       "date_jst": "2026-04-08T20:45:47+09:00",
@@ -5940,6 +7000,34 @@
       "record_kind": "notebook",
       "last_reviewed": "2026-12-14",
       "source_type": "x"
+    },
+    {
+      "id": "post-2041954259248541709",
+      "title": "キットハウスの建築前後で入口上の設置可否が変化",
+      "date_jst": "2026-04-09T04:00:07+09:00",
+      "date_end": "2026-04-09",
+      "author": "kyuphd",
+      "author_name": "KYU (ポケモン管理アプリ『れぽっけ』、『らくがきスーパーカー』開発者)",
+      "categories": [
+        "other-mechanisms"
+      ],
+      "summary": "KYUが、キットの家の正面1マス上は建築前にブロックを置ける一方、家の完成後は置けなくなると報告。建築前に置いた側も、一度壊すと戻せないと補足した。",
+      "source_url": "https://x.com/kyuphd/status/2041954259248541709",
+      "source_urls": [
+        "https://x.com/kyuphd/status/2041954259248541709"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付1枚を視認。家の入口付近の既設ブロックと、赤く表示された配置候補を確認。",
+      "relations": [],
+      "notes": [
+        "投稿に写った家と位置での比較。全キット・全ての前面位置で同じという一般化はしない。",
+        "添付は配置例1枚であり、設置から完成、破壊後の再配置までの連続操作は未確認。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
     },
     {
       "id": "post-2042031773417447911",
@@ -6628,6 +7716,41 @@
       "source_type": "x"
     },
     {
+      "id": "post-2044002542305325490",
+      "title": "もんトビラを壁付けにして空中・積み重ね配置へ",
+      "date_jst": "2026-04-14T19:39:16+09:00",
+      "date_end": "2026-04-14",
+      "author": "aminisi",
+      "author_name": "あみにし",
+      "categories": [
+        "other-mechanisms",
+        "movement"
+      ],
+      "summary": "あみにしが、もんトビラは壁に取り付ける形式なので空中や重ねた位置にも設置できると紹介。自分が3月に公開した床なしの多層ハウスを引用し、その扉への応用を考えた。",
+      "source_url": "https://x.com/aminisi/status/2044002542305325490",
+      "source_urls": [
+        "https://x.com/aminisi/status/2044002542305325490"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 添付媒体は今回未確認。",
+      "relations": [
+        {
+          "type": "引用先",
+          "url": "https://x.com/aminisi/status/2033207956838531140",
+          "note": "3月16日JSTの床なしハウス解説を作者自身が引用。"
+        }
+      ],
+      "notes": [
+        "木のさくのトビラに見た目が似ていても同じ設置条件とは限らないという報告。全ての扉へ拡張しない。",
+        "具体的な設置操作と住み心地の比較は添付動画未確認。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2044040109717369012",
       "title": "タッツーふんすいは水が来る側だけ検出",
       "date_jst": "2026-04-14T22:08:33+09:00",
@@ -7172,6 +8295,42 @@
       "record_kind": "notebook",
       "last_reviewed": "2026-12-14",
       "source_type": "x"
+    },
+    {
+      "id": "post-2045877181562405045",
+      "title": "水路と木の柵で信号を保持する仕組みを検討",
+      "date_jst": "2026-04-19T23:48:25+09:00",
+      "date_end": "2026-04-19",
+      "author": "IzunaKhuko",
+      "author_name": "空狐🐈‍⬛☔️",
+      "categories": [
+        "logic-memory",
+        "water-remote"
+      ],
+      "summary": "空狐が、水路に木の柵を置くと変化の信号が保持されるように見えると報告。水の流れや物の設置を契機に一斉稼働へ使えそうだと考察した。次の返信では、障害物のない水が流れる時の反応と、水流式クロックとの関係を推測している。",
+      "source_url": "https://x.com/IzunaKhuko/status/2045877181562405045",
+      "source_urls": [
+        "https://x.com/IzunaKhuko/status/2045877181562405045",
+        "https://x.com/IzunaKhuko/status/2045880496165687710"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 本文と自己返信、返信親を確認。元投稿3動画・返信1動画は今回未確認。",
+      "relations": [
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/IzunaKhuko/status/2045880496165687710",
+          "note": "反応契機と水流式クロックの可能性を補足した自己返信。"
+        }
+      ],
+      "notes": [
+        "「保存するぽい」「可能性」という本人の留保を含む。ゲーム内部にフラグがあると確定した解析ではない。",
+        "投稿文の木の柵という表現をそのまま扱い、後の別アイテム・別の蓄積構成と無条件に同一視しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
     },
     {
       "id": "post-note-nbe66214baa28",
@@ -7832,11 +8991,18 @@
       "summary": "水流の末端に閉じたカーテンを2個並べると、運搬中のアイテムが引っ掛かりにくく落ちると報告。1個では止まることがあったという。",
       "source_url": "https://x.com/moun5rilla/status/2048633156253954201",
       "source_urls": [
-        "https://x.com/moun5rilla/status/2048633156253954201"
+        "https://x.com/moun5rilla/status/2048633156253954201",
+        "https://x.com/moun5rilla/status/2049110482376872380"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。",
-      "relations": [],
+      "evidence_label": "原文を追加確認",
+      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：翌日の高さをずらす別案と、その不成立返信を新しく照合。前日の末端落下方式と区別。",
+      "relations": [
+        {
+          "type": "同じ作者の関連投稿",
+          "url": "https://x.com/moun5rilla/status/2049110482376872380",
+          "note": "翌日に片側を1マス上げる別案を試したが、作者は不成立と報告。"
+        }
+      ],
       "notes": [
         "投稿は試行錯誤段階で、全アイテム・全水流への保証ではない。"
       ],
@@ -7844,7 +9010,8 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "post-2049035757416038690",
@@ -7943,6 +9110,52 @@
       "source_type": "x"
     },
     {
+      "id": "post-2049110482376872380",
+      "title": "カーテンの高さを変えた常時通水の搬送案は不成立",
+      "date_jst": "2026-04-28T21:56:24+09:00",
+      "date_end": "2026-04-28",
+      "author": "moun5rilla",
+      "author_name": "n5",
+      "categories": [
+        "water-remote",
+        "automation"
+      ],
+      "summary": "n5は、カーテンの片側を1マス上げれば、水を途中で止めたまま運搬物だけを通せるのではないかと提案。約3分後、試した結果はうまくいかなかったと動画付きで返信した。その後は、水流そのものを一時停止する別案へ進んでいる。",
+      "source_url": "https://x.com/moun5rilla/status/2049110482376872380",
+      "source_urls": [
+        "https://x.com/moun5rilla/status/2049110482376872380",
+        "https://x.com/moun5rilla/status/2049109733475590613"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026年12月14日にX公式syndicationから本文・著者・公開日時・返された返信親と引用先を新しく照合。全返信一覧の網羅ではない。 41.3秒の動画を0〜40秒の4秒間隔11場面で視認。高さをずらしたカーテンを水路に配置し、通水後の木のゆかのドロップが境目に残る場面を確認。全フレーム・音声は未確認。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/moun5rilla/status/2049109733475590613",
+          "note": "約3分前の提案への本人返信が不成立の結果を伝える。"
+        },
+        {
+          "type": "同じ作者の関連投稿",
+          "url": "https://x.com/moun5rilla/status/2048633156253954201",
+          "note": "前日の水流末端で2つのカーテンを使う試行は別の配置。"
+        },
+        {
+          "type": "本人の続報",
+          "url": "https://x.com/moun5rilla/status/2049112298346938756",
+          "note": "この後は水流を止めれば落ちると報告し、定期停止案へ進む。"
+        }
+      ],
+      "notes": [
+        "1マス上げるという最初の投稿は提案であり、成功手順として抜き出さない。",
+        "この配置での不成立報告。カーテンを使った全ての搬送方式が不可能という意味ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "当時の公開報告・試行錯誤として記録。発祥や全環境共通の仕様は断定しない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2049112298346938756",
       "title": "水を一時停止して運搬物を落とす案",
       "date_jst": "2026-04-28T22:03:37+09:00",
@@ -7956,15 +9169,22 @@
       "summary": "水流を止めるとアイテムが落ちることを確認し、回収用水流を周期的に停止させる構成なら利用できそうだと述べた。",
       "source_url": "https://x.com/moun5rilla/status/2049112298346938756",
       "source_urls": [
-        "https://x.com/moun5rilla/status/2049112298346938756"
+        "https://x.com/moun5rilla/status/2049112298346938756",
+        "https://x.com/moun5rilla/status/2049109733475590613",
+        "https://x.com/moun5rilla/status/2049110482376872380"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "公開投稿本文を確認。全返信・添付動画全編は未確認。 2026-12-14追加確認：水流一時停止案の直前にあった、常時通水で運搬物を通す提案と失敗返信を確認。",
       "relations": [
         {
           "type": "返信先",
           "url": "https://x.com/Bashii1646/status/2049111671109746921",
           "note": "本文APIの返信先"
+        },
+        {
+          "type": "同じ作者の関連投稿",
+          "url": "https://x.com/moun5rilla/status/2049110482376872380",
+          "note": "常時通水の高さ違い案を失敗と報告した後、水流停止案へ進んだ。"
         }
       ],
       "notes": [
@@ -7974,7 +9194,8 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "existing-XE51",
@@ -8821,6 +10042,35 @@
       "source_type": "x"
     },
     {
+      "id": "post-2051077997856539115",
+      "title": "噴水の色変化を脱出パズルへ使う構想",
+      "date_jst": "2026-05-04T08:14:36+09:00",
+      "date_end": "2026-05-04",
+      "author": "daizya3100",
+      "author_name": "SiRo",
+      "categories": [
+        "water-remote",
+        "logic-memory",
+        "display-performance"
+      ],
+      "summary": "SiRoが、色の変わる噴水を脱出島のパズルに使う案を投稿。正解・不正解を判定する回路を組むことが課題として挙げられている。",
+      "source_url": "https://x.com/daizya3100/status/2051077997856539115",
+      "source_urls": [
+        "https://x.com/daizya3100/status/2051077997856539115"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "応用案であり、この投稿だけで判定回路の完成や動作を確認したものではない。参照している噴水回路の原投稿は未特定。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XS17",
       "title": "循環セレクタの世代",
       "date_jst": "2026-05-04T16:01:42+09:00",
@@ -9000,6 +10250,81 @@
       "record_kind": "post"
     },
     {
+      "id": "post-2051510925627457742",
+      "title": "分水機構から横水流のコンベア制御を相談",
+      "date_jst": "2026-05-05T12:54:54+09:00",
+      "date_end": "2026-05-05",
+      "author": "gbwind_r",
+      "author_name": "五十鈴🌱ヤミキ　筋トレとゲー厶の両立は難しい",
+      "categories": [
+        "water-remote",
+        "automation"
+      ],
+      "summary": "五十鈴がsunsunLionの分水機構に返信し、間欠的な水流を横方向でも作れるか質問。ふたつき窓式コンベアの改良に、水流を動作のきっかけとして使う案を示した。",
+      "source_url": "https://x.com/gbwind_r/status/2051510925627457742",
+      "source_urls": [
+        "https://x.com/gbwind_r/status/2051510925627457742",
+        "https://x.com/sunsunLion/status/2050555962302587035"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/sunsunLion/status/2050555962302587035",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "質問・応用提案の記録。横水流で実現済みという報告ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2051516525979607060",
+      "title": "コンベア用の横水流に求める間隔を補足",
+      "date_jst": "2026-05-05T13:17:09+09:00",
+      "date_end": "2026-05-05",
+      "author": "gbwind_r",
+      "author_name": "五十鈴🌱ヤミキ　筋トレとゲー厶の両立は難しい",
+      "categories": [
+        "water-remote",
+        "automation"
+      ],
+      "summary": "五十鈴が、ふたつき窓式コンベアは横水流を使う構成が組みやすいため、横方向でも間欠的に流せる仕組みが欲しいと補足。理想として二段間隔を挙げている。",
+      "source_url": "https://x.com/gbwind_r/status/2051516525979607060",
+      "source_urls": [
+        "https://x.com/gbwind_r/status/2051516525979607060",
+        "https://x.com/Bashii1646/status/2051513490276540583"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "同じ作者の先行する質問",
+          "url": "https://x.com/gbwind_r/status/2051510925627457742",
+          "note": "間にばっしーの返信を挟む。同投稿への直接返信ではない。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/Bashii1646/status/2051513490276540583",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "要求する構成の説明。二段の具体的な距離・時間条件や完成形は、この返信からは確定しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2051526613263962114",
       "title": "約5秒後に一度出力して水を止める装置",
       "date_jst": "2026-05-05T13:57:14+09:00",
@@ -9030,6 +10355,41 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開例・検討経緯として記録。発祥は断定しない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2051539357195190519",
+      "title": "扉の先の水流で窓を開閉し、元に戻す試作",
+      "date_jst": "2026-05-05T14:47:53+09:00",
+      "date_end": "2026-05-05",
+      "author": "moun5rilla",
+      "author_name": "n5",
+      "categories": [
+        "water-remote",
+        "automation"
+      ],
+      "summary": "n5が、水流を監視すれば元の状態に戻るコンベアのようにできると返信し、試作動画を添付。映像では扉の先の水路に水が入ると3つの窓が開き、水が引いた後に閉じる様子が繰り返し見える。",
+      "source_url": "https://x.com/moun5rilla/status/2051539357195190519",
+      "source_urls": [
+        "https://x.com/moun5rilla/status/2051539357195190519",
+        "https://x.com/Bashii1646/status/2051537679632986539"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。添付約24.45秒を0〜22.5秒の10場面で視認。音声未確認。",
+      "relations": [
+        {
+          "type": "返信先",
+          "url": "https://x.com/Bashii1646/status/2051537679632986539",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "動画で確認したのは水路と窓の開閉。物品を運搬する完成コンベアの実証や、正確なフレーム測定ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
       "record_kind": "post"
     },
     {
@@ -9293,6 +10653,76 @@
       "source_type": "x"
     },
     {
+      "id": "post-2052009719024546106",
+      "title": "家具が入力を受けることと検知できることを分けて観察",
+      "date_jst": "2026-05-06T21:56:56+09:00",
+      "date_end": "2026-05-06",
+      "author": "moun5rilla",
+      "author_name": "n5",
+      "categories": [
+        "basics",
+        "other-mechanisms"
+      ],
+      "summary": "n5が、センサーからの信号でオン・オフが切り替わっても、その変化をセンサーで拾えない家具がありそうだと報告。入力を受ける性質と、次の信号源になる性質を分けて考えるきっかけとなる記録。",
+      "source_url": "https://x.com/moun5rilla/status/2052009719024546106",
+      "source_urls": [
+        "https://x.com/moun5rilla/status/2052009719024546106"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "対象家具の網羅的な一覧や測定ではない。ランプ類については質問段階で、全ランプが出力できないという結論ではない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
+      "id": "post-2052012988727730470",
+      "title": "家具の出力比を比べ、動作と出力の待ち時間を議論",
+      "date_jst": "2026-05-06T22:09:55+09:00",
+      "date_end": "2026-05-06",
+      "author": "moun5rilla",
+      "author_name": "n5",
+      "categories": [
+        "basics",
+        "clock-timing",
+        "other-mechanisms"
+      ],
+      "summary": "n5が積み木・扉・洗濯機について、入力と検知の回数比や待ち時間の違いを整理しようとした返信。続くばっしーの説明では、積み木自体がすぐ動くことと、そこから信号を受け取れる間隔は分けて考える必要があると補足されている。",
+      "source_url": "https://x.com/moun5rilla/status/2052012988727730470",
+      "source_urls": [
+        "https://x.com/moun5rilla/status/2052012988727730470",
+        "https://x.com/Bashii1646/status/2052014801539448888"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
+      "relations": [
+        {
+          "type": "補足説明",
+          "url": "https://x.com/Bashii1646/status/2052014801539448888",
+          "note": "動作側と出力側のクールタイムを区別するばっしーの返信。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/moun5rilla/status/2052009719024546106",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "原文の「積み木のクールがほぼない」を出力まで含めた確定仕様として採用しない。ここでは当時の比較と補足の経緯を記録。",
+        "補足2052014801539448888の直接返信先は公開ミラーで照合。公式埋め込み本文は途中で切れ、親IDも省略されていた。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "post-2052013509278380233",
       "title": "あまいミツの相談へ、近くに住ませるポケモンを提案",
       "date_jst": "2026-05-06T22:11:59+09:00",
@@ -9366,18 +10796,25 @@
         "display-performance",
         "other-mechanisms"
       ],
-      "summary": "オイルランタンが、高速クロックを近くに置くだけでも消えるかもしれないと報告。音を抑えるため構成を変えて動画を再投稿したと述べた。",
+      "summary": "オイルランタンが、高速クロックを近くに置くだけでも消えるかもしれないと報告。音を抑えるため構成を変えて動画を再投稿したと述べた。 後続返信では、家具を置いている途中に信号が届くことが関係するのではないかとn5が推測している。",
       "source_url": "https://x.com/moun5rilla/status/2052025196312514947",
       "source_urls": [
-        "https://x.com/moun5rilla/status/2052025196312514947"
+        "https://x.com/moun5rilla/status/2052025196312514947",
+        "https://x.com/Bashii1646/status/2052025601192825188",
+        "https://x.com/moun5rilla/status/2052026585176572052"
       ],
-      "evidence_label": "原文新規確認",
-      "review_scope": "X公式syndicationの本文・著者・日時・取得できた返信親と引用先を確認。媒体の存在はメタデータのみで、添付画像の細部・動画の動作と音声は今回未確認。返信一覧は網羅していない。",
+      "evidence_label": "原文を追加確認",
+      "review_scope": "X公式syndicationの本文・著者・日時・取得できた返信親と引用先を確認。媒体の存在はメタデータのみで、添付画像の細部・動画の動作と音声は今回未確認。返信一覧は網羅していない。 2026-12-14追加確認：公式埋め込みと公開ミラーで後続2返信の本文と返信先を確認。家具設置中の入力という原因案は仮説として扱う。",
       "relations": [
         {
           "type": "本人の続報",
           "url": "https://x.com/moun5rilla/status/2052160193195380905",
           "note": "一度その状態にするとクロック停止後も維持されたという翌朝の補足。"
+        },
+        {
+          "type": "本人の原因仮説",
+          "url": "https://x.com/moun5rilla/status/2052026585176572052",
+          "note": "ばっしーの返信を挟んだ後続の推測。原因が確定した意味ではない。"
         }
       ],
       "notes": [
@@ -9387,7 +10824,8 @@
       "date_precision": "second",
       "date_basis": "原投稿の公開日時をJSTへ変換。",
       "origin_status": "公開報告・検討過程の記録。発祥・世界初の断定なし。",
-      "record_kind": "post"
+      "record_kind": "post",
+      "last_reviewed": "2026-12-14"
     },
     {
       "id": "post-2052160193195380905",
@@ -10510,6 +11948,34 @@
       "source_type": "x"
     },
     {
+      "id": "post-2054914233087996031",
+      "title": "カウンターの数字を故障風の演出へ使う案",
+      "date_jst": "2026-05-14T22:18:26+09:00",
+      "date_end": "2026-05-14",
+      "author": "daizya3100",
+      "author_name": "SiRo",
+      "categories": [
+        "count-selection",
+        "display-performance"
+      ],
+      "summary": "SiRoが、数字を正しく数えて表示する用途に加えて、複数桁の数字が乱れるように増える見せ方を提案。カウンターを雰囲気作りの演出へ転用する発想の記録。",
+      "source_url": "https://x.com/daizya3100/status/2054914233087996031",
+      "source_urls": [
+        "https://x.com/daizya3100/status/2054914233087996031"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。本文を確認。全返信の網羅ではない。",
+      "relations": [],
+      "notes": [
+        "構想の投稿であり、完成した表示装置や配線の実演は添付されていない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XSP34",
       "title": "選択した回数の信号生成・加算",
       "date_jst": "2026-05-15T08:29:11+09:00",
@@ -11141,6 +12607,61 @@
       "source_type": "x"
     },
     {
+      "id": "post-2058518758155759634",
+      "title": "農場のタイミング不調と隣接する滝設備の検討",
+      "date_jst": "2026-05-24T21:01:32+09:00",
+      "date_end": "2026-05-24",
+      "author": "44machiAnchor",
+      "author_name": "獅子町アンカ⚓️@Vtuber準備中",
+      "categories": [
+        "automation",
+        "water-remote",
+        "clock-timing"
+      ],
+      "summary": "Anchorが農場を上から撮った動画を示し、ハンドルで起動する構成とスプリンクラーの切替タイマーを説明。隣に高い滝型のきのみ施設を設けた後の不調について、干上がり時間の影響を質問している。続報では、木の真上の常時水流をスプリンクラーと同時に止めた際の現象だと位置・操作条件を訂正した。",
+      "source_url": "https://x.com/44machiAnchor/status/2058518758155759634",
+      "source_urls": [
+        "https://x.com/44machiAnchor/status/2058518758155759634",
+        "https://x.com/44machiAnchor/status/2058515272492085379",
+        "https://x.com/Bashii1646/status/2058517235602465146",
+        "https://x.com/44machiAnchor/status/2058524978514141333",
+        "https://x.com/44machiAnchor/status/2058526763253424137"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。添付約6.94秒を0〜6秒の7場面で視認し、農場の配置と青い表示灯の変化を確認。音声未確認。後続の補足画像は未視認。",
+      "relations": [
+        {
+          "type": "同じ作者の先行報告",
+          "url": "https://x.com/44machiAnchor/status/2058515272492085379",
+          "note": "ライトで組んだカウンターが前日までは間に合っていたという説明。"
+        },
+        {
+          "type": "本人の条件補足",
+          "url": "https://x.com/44machiAnchor/status/2058524978514141333",
+          "note": "水流を同時に止める操作の説明。"
+        },
+        {
+          "type": "本人の訂正",
+          "url": "https://x.com/44machiAnchor/status/2058526763253424137",
+          "note": "水流の位置を木の真上と訂正。"
+        },
+        {
+          "type": "返信先",
+          "url": "https://x.com/Bashii1646/status/2058517235602465146",
+          "note": "リンク関係の確認。これだけで発祥を意味しない。"
+        }
+      ],
+      "notes": [
+        "隣接設備が原因だと実証した報告ではない。約7秒の動画から処理順や不調の原因は確定できない。",
+        "21:01の投稿に、21:26の補足と21:33の本人訂正を併記している。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XSP45",
       "title": "開いたふたつきまどと蓄積",
       "date_jst": "2026-05-24T21:19:18+09:00",
@@ -11172,6 +12693,34 @@
       "source_type": "x"
     },
     {
+      "id": "post-2058554571589554457",
+      "title": "ホウオウの接近と大型施設への干渉を報告",
+      "date_jst": "2026-05-24T23:23:50+09:00",
+      "date_end": "2026-05-24",
+      "author": "sunsunLion",
+      "author_name": "sunsun",
+      "categories": [
+        "automation",
+        "other-mechanisms"
+      ],
+      "summary": "sunsunLionが、ホウオウが施設の狭い場所を通ると困るという投稿に動画を添付。映像では多層の水路・栽培設備のすぐそばをホウオウが飛び、設備付近に多数の光や物体が現れる場面を確認できる。",
+      "source_url": "https://x.com/sunsunLion/status/2058554571589554457",
+      "source_urls": [
+        "https://x.com/sunsunLion/status/2058554571589554457"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。添付約29.86秒を0〜26.67秒の9場面で視認。音声未確認。",
+      "relations": [],
+      "notes": [
+        "作者は施設が崩れると表現しているが、間引いた場面だけで破損した部品や発生条件を特定したものではない。すべての大型ポケモンや施設に一般化しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
+    },
+    {
       "id": "existing-XSP46",
       "title": "1個だけON・全OFFも可能",
       "date_jst": "2026-05-27T07:08:14+09:00",
@@ -11199,6 +12748,34 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "source_type": "x"
+    },
+    {
+      "id": "post-2059850894968324523",
+      "title": "複数の水路で給水停止・再開の違いを見せる試験設備",
+      "date_jst": "2026-05-28T13:14:58+09:00",
+      "date_end": "2026-05-28",
+      "author": "daizya3100",
+      "author_name": "SiRo",
+      "categories": [
+        "water-remote",
+        "display-performance"
+      ],
+      "summary": "SiRoが水源と水流の観察を形として残した試験設備を公開。映像では並んだ水路の給水を止めた後、一部に水が残り、再び流すと複数の落水が戻る様子が見える。配置を並べて水の変化を比べる記録。",
+      "source_url": "https://x.com/daizya3100/status/2059850894968324523",
+      "source_urls": [
+        "https://x.com/daizya3100/status/2059850894968324523"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。添付約25.66秒のうち0〜22.5秒の10場面を視認。音声未確認。",
+      "relations": [],
+      "notes": [
+        "各水源・遮蔽物の正確な配置条件や、残る水の内部処理までは特定していない。水が残る原因を新しい確定仕様として説明しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
     },
     {
       "id": "existing-XSP47",
@@ -11815,6 +13392,35 @@
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
       "source_type": "x"
+    },
+    {
+      "id": "post-2065333250093154395",
+      "title": "溶岩の壁が開き、水の通路が現れる入口演出",
+      "date_jst": "2026-06-12T16:19:53+09:00",
+      "date_end": "2026-06-12",
+      "author": "daizya3100",
+      "author_name": "SiRo",
+      "categories": [
+        "water-remote",
+        "movement",
+        "display-performance"
+      ],
+      "summary": "SiRoが公開クラウド島の家を紹介する動画。壊れた外壁のような見た目の奥に溶岩の壁があり、その中央に水の通路が現れて、プレイヤーが奥の扉へ近づく演出を確認できる。",
+      "source_url": "https://x.com/daizya3100/status/2065333250093154395",
+      "source_urls": [
+        "https://x.com/daizya3100/status/2065333250093154395"
+      ],
+      "evidence_label": "原文新規確認",
+      "review_scope": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。添付約30.05秒を0〜26.67秒の9場面で視認。音声未確認。",
+      "relations": [],
+      "notes": [
+        "仕掛けの配線全体や正確な起動条件は映像だけでは特定していない。冒頭の荒らされたという文章は後半で覆す演出で、被害報告として採録しない。"
+      ],
+      "source_type": "x",
+      "date_precision": "second",
+      "date_basis": "原投稿の公開日時をJSTへ変換。",
+      "origin_status": "公開報告・提案の歴史記録。発祥の認定ではない。",
+      "record_kind": "post"
     },
     {
       "id": "post-youtube-b07tVphb0ZY",
