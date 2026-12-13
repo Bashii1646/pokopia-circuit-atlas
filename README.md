@@ -14,6 +14,8 @@
 
 **[訂正・掲載取り下げの連絡先](CONTACT.md)** · [出典・取得方法の扱い](RIGHTS.md) · [705件の追加点検](updates/2026-12-14-editorial-audit.md) · [未照合198件の再点検](updates/2026-12-14-unmatched-review.md) · [Edgeでの原投稿再確認](updates/2026-12-14-edge-review.md)
 
+[補足投稿・返信の再確認](updates/2026-12-14-edge-sources-followup.md)：対象563出典中140件の本文を確認、423件は未着手。途中で表示できなかったXの10件も、一件ずつの再試行で確認できました。
+
 ## 読みたいところから
 
 - **[発売当時から順に読む](timeline/README.md)** — 月ごとの年表、古い順

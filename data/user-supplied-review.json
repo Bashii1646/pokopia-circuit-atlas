@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-14",
+  "method": "利用者提供画像の表示本文を確認し、監査に必要な短い要旨だけを記録。画像ファイル・全文・端末情報は掲載しない。",
+  "scope_note": "主投稿は対象URLへの画像回答と本文・日時の一致で関連付けた補助証拠。画像内の投稿IDを確認したものではない。返信IDも画像単独では未照合であり、その後の原画面での照合はlater_browser_confirmationに別記。画像確認自体はEdge本文確認件数を変えない。",
+  "record_count": 1,
+  "browser_body_read_count_effect": 0,
+  "verified_source_url_count": 0,
+  "observations": [
+    {
+      "evidence_id": "provided-image-review-20261214-01",
+      "checked_at": "2026-12-14",
+      "method": "user_supplied_screenshot",
+      "record_ids": [
+        "existing-XE16"
+      ],
+      "outcome": "screenshot_body_context_matched",
+      "associated_source_url": "https://x.com/Bashii1646/status/2040757543027569063",
+      "source_association": "target_context_body_and_datetime_match",
+      "post_id_visible": false,
+      "full_post_url_visible": false,
+      "observed_author": "@Bashii1646",
+      "observed_date": "20:44 · 2026年4月5日",
+      "short_body_paraphrase": "パンチングマシーンは正面操作では動作演出の終了を待つが、下・横・背面からはより速く操作できるという報告。長押しは1回判定らしいと留保。",
+      "verified_scope": "提供画像の本文・著者・表示日時を確認。対象URLとの関連は既存の会話文脈と内容の一致によるもので、画像内の投稿ID照合ではない。",
+      "remaining": [
+        "原投稿URL・IDの画面照合",
+        "添付動画全編",
+        "ゲームの内部動作の確定"
+      ],
+      "media_full_reviewed": false,
+      "counts_as_browser_body_read": false,
+      "counts_as_verified_source_url": false,
+      "later_browser_confirmation": {
+        "source_url": "https://x.com/Bashii1646/status/2040757543027569063",
+        "source_registered": true,
+        "checked_at": "2026-12-14T07:54:00+09:00",
+        "browser_observation_id": "5803072ddaf8891f625d",
+        "method": "displayed_reply_in_thread",
+        "via_thread_url": "https://x.com/Bashii1646/status/2040758577435115849",
+        "scope": "後のEdge原投稿画面で本文と投稿IDを照合。元の提供画像に投稿IDが表示されていたという意味ではない。"
+      }
+    },
+    {
+      "evidence_id": "provided-image-review-20261214-02",
+      "checked_at": "2026-12-14",
+      "method": "user_supplied_screenshot",
+      "record_ids": [
+        "existing-XE16"
+      ],
+      "outcome": "screenshot_reply_body_support_id_pending",
+      "associated_source_url": null,
+      "source_association": "candidate_reply_by_body_only",
+      "post_id_visible": false,
+      "full_post_url_visible": false,
+      "observed_author": "@Bashii1646",
+      "observed_date": "4月5日",
+      "short_body_paraphrase": "占有範囲を幅1・奥行1・高さ2マスと説明し、二段積みで二つの同時信号を作りやすいと報告。",
+      "verified_scope": "提供画像の返信本文を補助確認。候補URLの返信IDは画像内に表示されず、同一投稿の照合は保留。",
+      "remaining": [
+        "返信URL・IDの照合",
+        "添付動画全編"
+      ],
+      "media_full_reviewed": false,
+      "counts_as_browser_body_read": false,
+      "counts_as_verified_source_url": false,
+      "later_browser_confirmation": {
+        "source_url": "https://x.com/Bashii1646/status/2040758577435115849",
+        "source_registered": true,
+        "checked_at": "2026-12-14T07:54:00+09:00",
+        "browser_observation_id": "d9298b3ad84bb41d7104",
+        "method": "direct_source_page",
+        "via_thread_url": null,
+        "scope": "後のEdge原投稿画面で本文と投稿IDを照合。元の提供画像に投稿IDが表示されていたという意味ではない。"
+      }
+    },
+    {
+      "evidence_id": "provided-image-review-20261214-03",
+      "checked_at": "2026-12-14",
+      "method": "user_supplied_screenshot",
+      "record_ids": [
+        "existing-XE16"
+      ],
+      "outcome": "screenshot_reply_body_support_id_pending",
+      "associated_source_url": null,
+      "source_association": "candidate_reply_by_body_only",
+      "post_id_visible": false,
+      "full_post_url_visible": false,
+      "observed_author": "@Bashii1646",
+      "observed_date": "4月5日",
+      "short_body_paraphrase": "三つの同時信号では停止し、四つでは動作側へ戻るように見えたという報告。内部で何回反転したかは分からないと明記。",
+      "verified_scope": "提供画像の返信本文を補助確認。内部動作に関する記述は投稿者自身が未確定としており、確定事項へ変更しない。返信IDは未照合。",
+      "remaining": [
+        "返信URL・IDの照合",
+        "添付動画全編",
+        "内部処理回数の確定"
+      ],
+      "media_full_reviewed": false,
+      "counts_as_browser_body_read": false,
+      "counts_as_verified_source_url": false,
+      "later_browser_confirmation": {
+        "source_url": "https://x.com/Bashii1646/status/2040759329855512718",
+        "source_registered": true,
+        "checked_at": "2026-12-14T07:54:00+09:00",
+        "browser_observation_id": "3ece3a26ba7ad55069dd",
+        "method": "displayed_reply_in_thread",
+        "via_thread_url": "https://x.com/Bashii1646/status/2040758577435115849",
+        "scope": "後のEdge原投稿画面で本文と投稿IDを照合。元の提供画像に投稿IDが表示されていたという意味ではない。"
+      }
+    },
+    {
+      "evidence_id": "provided-image-review-20261214-04",
+      "checked_at": "2026-12-14",
+      "method": "user_supplied_screenshot",
+      "record_ids": [
+        "existing-XE16"
+      ],
+      "outcome": "screenshot_reply_body_support_id_pending",
+      "associated_source_url": null,
+      "source_association": "candidate_reply_by_body_only",
+      "post_id_visible": false,
+      "full_post_url_visible": false,
+      "observed_author": "@Bashii1646",
+      "observed_date": "4月5日",
+      "short_body_paraphrase": "センサーの前方2マスの範囲を利用し、パンチングマシーンの後方へ二つのセンサーを設置して同時信号を受ける方法を説明。",
+      "verified_scope": "提供画像の返信本文を補助確認。アドレス欄はx.comのみであり、個別の返信URL・IDは確認できない。",
+      "remaining": [
+        "返信URL・IDの照合",
+        "添付動画全編"
+      ],
+      "media_full_reviewed": false,
+      "counts_as_browser_body_read": false,
+      "counts_as_verified_source_url": false,
+      "later_browser_confirmation": {
+        "source_url": "https://x.com/Bashii1646/status/2040760118929993742",
+        "source_registered": true,
+        "checked_at": "2026-12-14T07:54:00+09:00",
+        "browser_observation_id": "860fffe9a6fca4942cfb",
+        "method": "displayed_reply_in_thread",
+        "via_thread_url": "https://x.com/Bashii1646/status/2040758577435115849",
+        "scope": "後のEdge原投稿画面で本文と投稿IDを照合。元の提供画像に投稿IDが表示されていたという意味ではない。"
+      }
+    },
+    {
+      "evidence_id": "provided-image-review-20261214-05",
+      "checked_at": "2026-12-14",
+      "method": "user_supplied_screenshot",
+      "record_ids": [
+        "existing-XE16"
+      ],
+      "outcome": "screenshot_reply_body_support_id_pending",
+      "associated_source_url": null,
+      "source_association": "unidentified_context_reply",
+      "post_id_visible": false,
+      "full_post_url_visible": false,
+      "observed_author": "@Bashii1646",
+      "observed_date": "4月5日",
+      "short_body_paraphrase": "高さ2マスの部品は二つの同時信号を安定して受けやすいのではないかと推測し、その大きさのON/OFF家具を探す返信。",
+      "verified_scope": "提供画像の追加返信本文を確認。安定性は仮説の表現であり、投稿IDは不明。既存出典のURL確認数には加えない。",
+      "remaining": [
+        "返信URL・IDの特定",
+        "安定性の実証"
+      ],
+      "media_full_reviewed": false,
+      "counts_as_browser_body_read": false,
+      "counts_as_verified_source_url": false,
+      "later_browser_confirmation": {
+        "source_url": null,
+        "source_registered": false,
+        "checked_at": "2026-12-14T07:54:00+09:00",
+        "method": "displayed_reply_in_thread",
+        "via_thread_url": "https://x.com/Bashii1646/status/2040758577435115849",
+        "scope": "後のEdgeスレッド画面で追加返信の本文と投稿IDを確認した補足観察。出典一覧への新規登録や本文確認件数には加えていない。元画像のURL非表示の記録は維持。"
+      }
+    }
+  ]
+}

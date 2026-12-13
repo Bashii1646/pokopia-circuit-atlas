@@ -50,9 +50,13 @@ def card(r):
         out.append('> **'+notice['label']+'**\n>\n> '+notice['text']+'\n>\n> '+version+' · [バージョンの注意点](../guide/water-versions.md)')
     if r.get('source_review'):
         out.append('確認経路：'+r['source_review']['text']+' [出典・取得方法の扱い](../RIGHTS.md)')
-        out.append('今回の本文照合：'+r['source_review']['original_comparison'])
+        out.append('掲載文との照合範囲：'+r['source_review']['original_comparison'])
+    if r.get('source_browser_review'):
+        out.append('参照先の原投稿確認：'+r['source_browser_review']['text'])
+    if r.get('source_screenshot_review'):
+        out.append('提供画像による補助確認：'+r['source_screenshot_review']['text'])
     if r.get('publication_review'):
-        out.append('未照合項目の再点検：'+r['publication_review']['scope'])
+        out.append('以前未照合だった項目の点検記録：'+r['publication_review']['scope'])
     extras=[u for u in r['source_urls'] if u!=r['source_url']]
     if extras: out.append('補足・続き：'+' / '.join(f'[出典{i+2}]({u})' for i,u in enumerate(extras)))
     if r['relations']: out.append('関連：\n\n'+'\n'.join(f'- [{x["type"]}]({x["url"]})：{x.get("note","")}' for x in r['relations']))

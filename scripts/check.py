@@ -117,6 +117,201 @@ require(len(sources)==audit['source_count'] and {s['url'] for s in sources}==set
 for s in sources:
     require('current_body_retrieval' not in s,'Legacy misleading retrieval flag remains')
     require(s.get('saved_body_evidence')==source_audits.get(s['url'],{}).get('saved_body_evidence'),'Source route evidence drift: '+s['url'])
+    for key in ['acquisition_terms_clearance','third_party_republication_permission']:
+        require(s.get(key)==source_audits.get(s['url'],{}).get(key),'Source permission evidence drift: '+s['url']+' / '+key)
+
+def source_key(url):
+    match=re.search(r'(?:x|twitter)\.com/(?:[^/?#]+/)?status/(\d+)',url or '')
+    return 'x:'+match[1] if match else 'url:'+(url or '')
+
+def check_source_browser_review(ledger,source_rows,source_audit_rows,record_rows,record_audit_rows,audit_counts,check):
+    """Check the additive URL-level ledger without upgrading saved provenance."""
+    statuses={'body_read','body_partial','unavailable_after_5_attempts','retry_pending','not_attempted'}
+    labels=ledger.get('status_labels',{})
+    check(set(labels)==statuses,'Source browser status labels mismatch')
+    items=ledger.get('sources',[])
+    by_id={item.get('source_id'):item for item in items}
+    source_map={source_key(s['url']):s for s in source_rows}
+    source_audit_map={source_key(s['url']):s for s in source_audit_rows}
+    check(len(source_map)==len(source_rows),'Duplicate canonical source URLs')
+    check(len(by_id)==len(items)==ledger.get('source_count')==len(source_rows),'Source browser ledger coverage/count mismatch')
+    check(set(by_id)==set(source_map)==set(source_audit_map),'Source browser ledger source set mismatch')
+    status_by_id={}
+    previously_confirmed=set()
+    followup_recorded=set()
+    for key,item in by_id.items():
+        prefix='Source browser '+str(key)+': '
+        check(key==source_key(item.get('url')),prefix+'canonical source ID mismatch')
+        source=source_map.get(key,{})
+        source_audit=source_audit_map.get(key,{})
+        check(item.get('url')==source.get('url'),prefix+'source URL drift')
+        check(item.get('record_ids')==source.get('record_ids',[]),prefix+'source associations drift')
+        info=item.get('browser_ui',{})
+        check(info==source.get('browser_ui')==source_audit.get('browser_ui'),prefix+'source/audit/ledger observation drift')
+        status=info.get('status')
+        status_by_id[key]=status
+        check(status in statuses,prefix+'unknown status')
+        check(info.get('label')==labels.get(status),prefix+'status label drift')
+        observations=info.get('observations',[])
+        ids=[o.get('observation_id') for o in observations]
+        check(all(ids) and len(ids)==len(set(ids)),prefix+'missing or duplicate observation IDs')
+        for observation in observations:
+            outcome=observation.get('outcome')
+            origin=observation.get('origin','')
+            check(outcome in statuses-{'not_attempted'},prefix+'unknown observation outcome')
+            check(observation.get('browser')=='Microsoft Edge',prefix+'non-Edge evidence in browser ledger')
+            check(observation.get('method') in {'direct_source_page','displayed_reply_in_thread'},prefix+'image or unsupported observation method')
+            check(origin.startswith(('previous_primary_review:','previous_source_observation:','followup:')),prefix+'unknown observation origin')
+            check(not re.search(r'screenshot|user[_-]provided|provided[_-]image|image[_-]review',origin,re.I),prefix+'screenshot evidence must use its separate ledger')
+            check(source_key(observation.get('source_url'))==key,prefix+'observation belongs to another source')
+            check(bool(observation.get('scope')),prefix+'missing observation scope')
+            check(observation.get('media_full_reviewed_this_pass') is False,prefix+'body review claims full media review')
+            check(observation.get('frame_measurement_performed') is False,prefix+'body review claims frame measurement')
+            via=observation.get('via_thread_url')
+            if observation.get('method')=='displayed_reply_in_thread':
+                check(bool(via) and source_key(via)!=key,prefix+'thread observation lacks a distinct containing page')
+            else:
+                check(via is None,prefix+'direct observation has a thread URL')
+            count=observation.get('attempt_count')
+            check(count is None or (type(count) is int and count>=0),prefix+'invalid attempt count')
+            if outcome=='unavailable_after_5_attempts':
+                check(type(count) is int and count>=5,prefix+'unavailable result has fewer than five attempts')
+            if origin.startswith('followup:'):
+                followup_recorded.add(key)
+            if outcome=='body_read' and origin.startswith(('previous_primary_review:','previous_source_observation:')):
+                previously_confirmed.add(key)
+        ordered=sorted(observations,key=lambda o:(o.get('checked_at_utc') or '',o.get('observation_id') or ''))
+        check(observations==ordered,prefix+'observation history is not ordered')
+        readable=[o for o in ordered if o.get('outcome')=='body_read' and o.get('browser')=='Microsoft Edge']
+        latest=ordered[-1] if ordered else None
+        expected_status='body_read' if readable else latest.get('outcome') if latest else 'not_attempted'
+        check(status==expected_status,prefix+'status is not backed by Edge observations')
+        check(info.get('body_confirmed') is bool(readable),prefix+'body confirmation drift')
+        check(info.get('last_body_read_at')==(readable[-1].get('checked_at') if readable else None),prefix+'last body-read date drift')
+        check(info.get('latest_attempt_outcome')==(latest.get('outcome') if latest else None),prefix+'latest attempt outcome drift')
+        check(info.get('latest_attempt_at')==(latest.get('checked_at') if latest else None),prefix+'latest attempt date drift')
+        check(info.get('latest_attempt_at_utc')==((latest.get('checked_at_utc') or '') if latest else None),prefix+'latest attempt UTC drift')
+    totals=Counter(status_by_id.values())
+    check(totals==ledger.get('source_status_counts'),'Source browser status totals mismatch')
+    check(totals==audit_counts,'Source audit browser status totals mismatch')
+    check(ledger.get('previously_confirmed_unique_sources')==len(previously_confirmed),'Previous source browser confirmation count mismatch')
+    check(ledger.get('followup_recorded_unique_sources')==len(followup_recorded),'Follow-up source browser observation count mismatch')
+    targets=ledger.get('followup_targets',{})
+    target_ids=targets.get('source_ids',[])
+    check(len(target_ids)==len(set(target_ids))==targets.get('target_count'),'Follow-up source browser target coverage mismatch')
+    check(set(target_ids)<=set(by_id),'Follow-up browser targets include an unknown source')
+    check(set(targets.get('status_counts',{}))==statuses,'Follow-up source browser status keys mismatch')
+    check(Counter(status_by_id.get(key) for key in target_ids)==Counter(targets.get('status_counts',{})),'Follow-up source browser target totals mismatch')
+    fields={'source_count':None,'body_read_count':'body_read','partial_count':'body_partial',
+            'unavailable_count':'unavailable_after_5_attempts','pending_retry_count':'retry_pending',
+            'not_reviewed_count':'not_attempted'}
+    record_audit_map={r['id']:r for r in record_audit_rows}
+    for record in record_rows:
+        prefix=record['id']+': '
+        keys={source_key(url) for url in record.get('source_urls',[])}
+        check(keys<=set(by_id),prefix+'record has an untracked source')
+        counts=Counter(status_by_id.get(key) for key in keys)
+        info=record.get('source_browser_review',{})
+        check(info==record_audit_map.get(record['id'],{}).get('source_browser_review'),prefix+'record/audit browser summary drift')
+        for field,status in fields.items():
+            expected=len(keys) if status is None else counts[status]
+            check(type(info.get(field)) is int and info.get(field)==expected,prefix+field+' mismatch')
+        latest=max((by_id.get(key,{}).get('browser_ui',{}).get('latest_attempt_at_utc') or '' for key in keys),default='')
+        check(info.get('checked_at')==(latest or None),prefix+'browser summary date drift')
+        check(f'参照先{len(keys)}件のうち、本文確認{counts["body_read"]}件' in info.get('text',''),prefix+'displayed browser counts drift')
+
+source_ui_review_path=ROOT/'data/source-ui-review.json'
+if source_ui_review_path.exists():
+    source_ui_review=json.loads(source_ui_review_path.read_text(encoding='utf-8'))
+    check_source_browser_review(source_ui_review,sources,audit['sources'],rs,audit['records'],audit.get('browser_ui_source_counts'),require)
+
+def check_user_supplied_review(ledger,browser_ledger,record_rows,record_audit_rows,check):
+    """Keep screenshot context evidence separate from verified source URLs."""
+    observations=ledger.get('observations',[])
+    evidence_ids=[o.get('evidence_id') for o in observations]
+    check(all(evidence_ids) and len(evidence_ids)==len(set(evidence_ids)),'Screenshot review has missing or duplicate evidence IDs')
+    for field in ['browser_body_read_count_effect','verified_source_url_count']:
+        check(type(ledger.get(field)) is int and ledger[field]==0,'Screenshot ledger must not increment '+field)
+    serialized=json.dumps(ledger,ensure_ascii=False)
+    check(not re.search(r'(?i)((?<![a-z])[a-z]:[\\/]|file://|data:image/|codex-remote-attachments|private_image_numbers|\.(?:png|jpe?g|webp)(?:[\s"?]|$))',serialized),'Private path or raw image in screenshot ledger')
+    records={r['id']:r for r in record_rows}
+    record_audits={r['id']:r for r in record_audit_rows}
+    browser_sources={s.get('source_id'):s for s in browser_ledger.get('sources',[])}
+    by_record={}
+    valid_outcomes={'screenshot_body_context_matched','screenshot_reply_body_support_id_pending'}
+    for item in observations:
+        prefix=str(item.get('evidence_id'))+': '
+        check(item.get('method')=='user_supplied_screenshot',prefix+'not a screenshot observation')
+        check(item.get('outcome') in valid_outcomes,prefix+'unknown screenshot outcome')
+        # The provided batch had neither a visible post ID nor a complete URL.
+        # A later browser match must not rewrite what the image itself showed.
+        for field in ['post_id_visible','full_post_url_visible','media_full_reviewed',
+                      'counts_as_browser_body_read','counts_as_verified_source_url']:
+            check(item.get(field) is False,prefix+field+' must remain false')
+        check(bool(item.get('short_body_paraphrase') and item.get('verified_scope')),prefix+'missing bounded summary or scope')
+        record_ids=item.get('record_ids',[])
+        check(bool(record_ids) and len(record_ids)==len(set(record_ids)),prefix+'missing or duplicate record associations')
+        check(set(record_ids)<=set(records),prefix+'unknown associated record')
+        associated=item.get('associated_source_url')
+        main=item.get('source_association')=='target_context_body_and_datetime_match'
+        check(main==(item.get('outcome')=='screenshot_body_context_matched'),prefix+'context association/outcome drift')
+        if main:
+            check(bool(associated) and source_key(associated) in browser_sources,prefix+'main context URL is not registered')
+            for rid in record_ids:
+                check(source_key(associated) in {source_key(u) for u in records.get(rid,{}).get('source_urls',[])},prefix+'context URL not associated with record')
+        else:
+            check(associated is None,prefix+'image-only reply has been promoted to a verified URL')
+        later=item.get('later_browser_confirmation')
+        if later is not None:
+            check(type(later.get('source_registered')) is bool,prefix+'later source registration flag missing')
+            check(bool(later.get('scope')),prefix+'later confirmation lacks scope')
+            if later.get('source_registered') is True:
+                key=source_key(later.get('source_url'))
+                check(key in browser_sources,prefix+'later confirmation refers to an unknown source')
+                source=browser_sources.get(key,{})
+                matches=[o for o in source.get('browser_ui',{}).get('observations',[])
+                         if o.get('observation_id')==later.get('browser_observation_id')]
+                check(bool(later.get('browser_observation_id')) and len(matches)==1,prefix+'later Edge observation ID is missing or ambiguous')
+                if len(matches)==1:
+                    observation=matches[0]
+                    check(observation.get('outcome')=='body_read' and observation.get('browser')=='Microsoft Edge',prefix+'later match is not an Edge body-read observation')
+                    check(source_key(observation.get('source_url'))==key,prefix+'later observation source mismatch')
+                    for field in ['checked_at','method','via_thread_url']:
+                        check(later.get(field)==observation.get(field),prefix+'later confirmation '+field+' drift')
+            else:
+                check(later.get('source_url') is None,prefix+'unregistered supplement exposes a source URL')
+                check(not later.get('browser_observation_id'),prefix+'unregistered supplement claims a registered browser observation')
+                check(associated is None,prefix+'unregistered supplement counted through an image URL')
+                check(later.get('method')=='displayed_reply_in_thread',prefix+'unregistered supplement must stay thread context')
+                check(bool(later.get('via_thread_url')) and source_key(later.get('via_thread_url')) in browser_sources,prefix+'unregistered supplement lacks a registered containing thread')
+        for rid in record_ids:
+            by_record.setdefault(rid,[]).append(item)
+    check(ledger.get('record_count')==len(by_record),'Screenshot affected-record count mismatch')
+    check({r['id'] for r in record_rows if 'source_screenshot_review' in r}==set(by_record),'Screenshot record coverage mismatch')
+    check({r['id'] for r in record_audit_rows if 'source_screenshot_review' in r}==set(by_record),'Screenshot audit record coverage mismatch')
+    for rid,evidence in by_record.items():
+        prefix=rid+': '
+        info=records.get(rid,{}).get('source_screenshot_review',{})
+        check(info==record_audits.get(rid,{}).get('source_screenshot_review'),prefix+'record/audit screenshot summary drift')
+        check(info.get('method')=='user_supplied_screenshot',prefix+'screenshot summary method drift')
+        check(info.get('checked_at')==ledger.get('checked_at'),prefix+'screenshot summary date drift')
+        check(info.get('post_id_visible') is False,prefix+'screenshot summary rewrites invisible post IDs')
+        for field in ['verified_source_url_count','browser_body_read_count_effect']:
+            check(type(info.get(field)) is int and info[field]==0,prefix+'screenshot summary must not increment '+field)
+        expected_ids=[o['evidence_id'] for o in evidence]
+        check(info.get('evidence_ids')==expected_ids,prefix+'screenshot evidence associations drift')
+        main=any(o.get('source_association')=='target_context_body_and_datetime_match' for o in evidence)
+        replies=[o for o in evidence if o.get('outcome')=='screenshot_reply_body_support_id_pending']
+        check(info.get('main_post_context_matched') is main,prefix+'main image context flag drift')
+        check(info.get('reply_id_pending_in_images') is bool(replies),prefix+'image-only reply ID limit lost')
+        check(info.get('reply_id_pending') is any('later_browser_confirmation' not in o for o in replies),prefix+'later reply confirmation coverage drift')
+        check(bool(info.get('text')),prefix+'screenshot summary text missing')
+
+user_supplied_review_path=ROOT/'data/user-supplied-review.json'
+if user_supplied_review_path.exists():
+    user_supplied_review=json.loads(user_supplied_review_path.read_text(encoding='utf-8'))
+    require(source_ui_review_path.exists(),'Screenshot confirmations require the separate browser ledger')
+    check_user_supplied_review(user_supplied_review,source_ui_review if source_ui_review_path.exists() else {},rs,audit['records'],require)
 index=(ROOT/'docs/index.html').read_text(encoding='utf-8')
 require('id="contact"' in index and index.count('href="#contact"')>=2,'Contact must be accessible from header and footer')
 require('issues/new?template=correction.yml' in index and 'https://x.com/Bashii1646' in index,'Contact channels missing')
