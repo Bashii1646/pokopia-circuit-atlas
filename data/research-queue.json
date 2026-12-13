@@ -298,6 +298,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=KpuV3VEd-uk",
+      "source_url": "https://www.youtube.com/watch?v=KpuV3VEd-uk",
+      "date_jst": "2026-03-14T08:38:05+09:00",
+      "title": "地下の水路とスプリンクラーを隠して作る10×10の畑",
+      "status": "partly_checked",
+      "what_checked": "YouTube公式metadata・現在概要欄とコメント66件を新規取得。100.53秒の映像を0〜100秒の10秒間隔に35/45/55秒を加えた計14時点で視認。2マス深く掘る字幕、水路、スプリンクラー、土でふさいで耕す工程を確認。取得動画は映像のみのトラックで、音声は未取得・未聴取。全編連続視聴ではない。",
+      "remaining": "概要欄の公開当初との差分、全返信、音声・全再現条件は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2032740863533789503",
       "source_url": "https://x.com/taichi_a0/status/2032740863533789503",
       "date_jst": "2026-03-14T17:49:23+09:00",
@@ -1748,6 +1758,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2050153917108158585",
+      "source_url": "https://x.com/sunsunLion/status/2050153917108158585",
+      "date_jst": "2026-05-01T19:02:38+09:00",
+      "title": "野菜が一か所へ集まる積層式の段々畑",
+      "status": "partly_checked",
+      "what_checked": "第17巡。公式本文・著者・公開日時・媒体種別を再照合し、添付写真1枚を全体視認。投稿に動画は添付されていない。",
+      "remaining": "内部処理・全条件の独立実証までは行っていない。発祥者は断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2050407438814441900",
       "source_url": "https://x.com/aoi_and_holly/status/2050407438814441900",
       "date_jst": "2026-05-02T11:50:02+09:00",
@@ -1765,6 +1785,26 @@
       "status": "partly_checked",
       "what_checked": "第14巡。X公式syndicationの本文・著者・日時と取得した親/引用先を再照合。約30.02秒の動画を0〜28秒の4秒間隔8点で視認。各層の給排水の状態差は確認したが、全配線・全対象物・音声は未確認。",
       "remaining": "全返信・全フレーム・全条件の確認ではない。本文の仮説と観察を区別して補足した。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2050591145462522338",
+      "source_url": "https://x.com/IzunaKhuko/status/2050591145462522338",
+      "date_jst": "2026-05-03T00:00:01+09:00",
+      "title": "さらさらいわとスプリンクラーの範囲比較",
+      "status": "partly_checked",
+      "what_checked": "第17巡。公式本文・著者・公開日時を再照合。約29.93秒の動画を0〜28秒の4秒間隔8点で視認。スプリンクラーの回収表示と再設置、地面といわの配置を確認。音声は未確認。",
+      "remaining": "内部処理・全条件の独立実証までは行っていない。発祥者は断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2050617783910855161",
+      "source_url": "https://x.com/IzunaKhuko/status/2050617783910855161",
+      "date_jst": "2026-05-03T01:45:52+09:00",
+      "title": "蓄積を使った空中からのスプリンクラー給水",
+      "status": "partly_checked",
+      "what_checked": "第17巡。公式本文・著者・公開日時を再照合。添付1は約29.85秒を0〜28秒の4秒間隔8点、添付2は約13.50秒を0〜12秒の2秒間隔7点で視認。音声は未確認。",
+      "remaining": "内部処理・全条件の独立実証までは行っていない。発祥者は断定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -1828,6 +1868,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2051430869257404636",
+      "source_url": "https://x.com/moun5rilla/status/2051430869257404636",
+      "date_jst": "2026-05-05T07:36:47+09:00",
+      "title": "ふんすいの片側検出をタイマーへ応用する案",
+      "status": "partly_checked",
+      "what_checked": "公式本文・著者・日時・添付媒体なしを確認。既存カードの本文内容と一致。",
+      "remaining": "内部処理・全条件の独立実証までは行っていない。発祥者は断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2051510925627457742",
       "source_url": "https://x.com/gbwind_r/status/2051510925627457742",
       "date_jst": "2026-05-05T12:54:54+09:00",
@@ -1848,6 +1898,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2051526613263962114",
+      "source_url": "https://x.com/moun5rilla/status/2051526613263962114",
+      "date_jst": "2026-05-05T13:57:14+09:00",
+      "title": "約5秒後に一度出力して水を止める装置",
+      "status": "partly_checked",
+      "what_checked": "第17巡。公式本文・著者・公開日時・返信親を再照合。約23.77秒の動画を0〜22秒の2秒間隔12点で視認。0〜6秒は設備外観、10〜14秒は水の進行、16秒は噴水稼働と柵扉の開状態、18〜22秒は水の減少と停止を確認。音声は未確認。",
+      "remaining": "内部処理・全条件の独立実証までは行っていない。発祥者は断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2051539357195190519",
       "source_url": "https://x.com/moun5rilla/status/2051539357195190519",
       "date_jst": "2026-05-05T14:47:53+09:00",
@@ -1855,6 +1915,16 @@
       "status": "partly_checked",
       "what_checked": "2026-12-14にX公式埋め込み情報と公開ミラーを新規取得し、本文・著者・JST日時を照合。添付約24.45秒を0〜22.5秒の10場面で視認。音声未確認。",
       "remaining": "未取得の返信・派生投稿と、本文だけでは確定しない構成条件を追う。動画の連続動作・音声の確認は残る。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "2051553408231113149",
+      "source_url": "https://x.com/moun5rilla/status/2051553408231113149",
+      "date_jst": "2026-05-05T15:43:43+09:00",
+      "title": "湯口・スプリンクラー・ふんすいの検知比較",
+      "status": "partly_checked",
+      "what_checked": "公式本文・著者・日時・添付媒体なしを確認。既存カードの本文内容と一致。",
+      "remaining": "内部処理・全条件の独立実証までは行っていない。発祥者は断定しない。",
       "last_checked": "2026-12-14"
     },
     {
@@ -2468,6 +2538,16 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "2071929103612359129",
+      "source_url": "https://x.com/urusitree/status/2071929103612359129",
+      "date_jst": "2026-06-30T21:09:27+09:00",
+      "title": "木製の電柱・電信柱を家具の組み合わせで表現する外観例",
+      "status": "partly_checked",
+      "what_checked": "X公式syndicationと公開ミラーを新規取得して本文・作者・日時を照合。添付3枚を視認し各2例、計6つの外観を確認。公式metadataに返信先・引用投稿はなし。全返信一覧の取得はできていない。",
+      "remaining": "概要欄の公開当初との差分、全返信、音声・全再現条件は未確認。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "2072307057626362279",
       "source_url": "https://x.com/daizya3100/status/2072307057626362279",
       "date_jst": "2026-07-01T22:11:18+09:00",
@@ -2535,6 +2615,16 @@
       "status": "still_unavailable",
       "what_checked": "公式埋め込みから本文取得不可。以前の公開ミラー失敗候補をX公式syndicationで再確認。本文のないtombstone応答。削除・非公開の原因は断定しない。",
       "remaining": "本文・媒体・元の技術条件は未確認。返信の文脈から内容を推測補完しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=g1Da-aFVtbA",
+      "source_url": "https://www.youtube.com/watch?v=g1Da-aFVtbA",
+      "date_jst": "2026-07-14T19:00:39+09:00",
+      "title": "10×10畑を6区画へ広げた制作例と、畑・木製電柱それぞれの参考元",
+      "status": "partly_checked",
+      "what_checked": "YouTube公式metadata・現在概要欄と24コメントを新規取得。808.1秒中、30〜150秒の畑工程、150〜350秒の周辺装飾、185〜225秒の電柱工程、765〜805秒の完成紹介を合計26時点で部分視認。55〜85秒を追加確認し、角のスプリンクラー・上の土の湿り・埋め戻しを字幕と照合。取得動画は映像のみで音声未取得・未聴取。",
+      "remaining": "概要欄の公開当初との差分、全返信、音声・全再現条件は未確認。",
       "last_checked": "2026-12-14"
     },
     {
@@ -3338,6 +3428,26 @@
       "last_checked": "2026-12-14"
     },
     {
+      "id": "https://www.youtube.com/watch?v=KpuV3VEd-uk&lc=Ugw5OGZgD-CDhqRgE-x4AaABAg",
+      "source_url": "https://www.youtube.com/watch?v=KpuV3VEd-uk&lc=Ugw5OGZgD-CDhqRgE-x4AaABAg",
+      "date_jst": null,
+      "title": "地下設備の誤回収と再設置に関する読者助言",
+      "status": "partly_checked",
+      "what_checked": "下向きにYを押すとスプリンクラーを拾う可能性と、ZLで設置位置を下げる助言。作者検証・こちらの操作追試ではない。",
+      "remaining": "正確な日時・版・配置条件が不明。普遍的な仕様として断定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=KpuV3VEd-uk&lc=UgxZASfVtVDUTy3JY4V4AaABAg",
+      "source_url": "https://www.youtube.com/watch?v=KpuV3VEd-uk&lc=UgxZASfVtVDUTy3JY4V4AaABAg",
+      "date_jst": null,
+      "title": "更新後に地下のスプリンクラー1つが消えたという読者報告",
+      "status": "partly_checked",
+      "what_checked": "公式コメント本文を取得。4日ほど使えた後、ソフト更新後に一つ消えたという質問。作者回答は今回66件に見当たらない。",
+      "remaining": "日時は相対値で正確な日付・更新版が不明。再現・誤回収・公式修正との因果を推定しない。",
+      "last_checked": "2026-12-14"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=ahlHir4Aeok",
       "source_url": "https://www.youtube.com/watch?v=ahlHir4Aeok",
       "date_jst": null,
@@ -3358,13 +3468,13 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "https://www.youtube.com/watch?v=g1Da-aFVtbA",
-      "source_url": "https://www.youtube.com/watch?v=g1Da-aFVtbA",
+      "id": "https://x.com/Mel_shota",
+      "source_url": "https://x.com/Mel_shota",
       "date_jst": null,
-      "title": "追加確認",
+      "title": "3/14の畑動画の本人X告知",
       "status": "partly_checked",
-      "what_checked": "本人7/14動画の現在概要欄で参照先を発見し、別巡に引き継いだ。",
-      "remaining": "本パッケージに重複採録しない。漆への参照は外観の木製電柱で、畑機能と結びつけない。",
+      "what_checked": "動画ID、アカウント、10×10・畑の語から検索。新しい原典URLは得られなかった。",
+      "remaining": "新しい直接引用・個別リンクが得られた時だけ再開。",
       "last_checked": "2026-12-14"
     },
     {
@@ -3515,6 +3625,16 @@
       "status": "partly_checked",
       "what_checked": "解説動画/コラボ配信に名前とXの明示リンクを確認。公開プロフィールも確認した。",
       "remaining": "建築/ライティング協力と回路の発祥は別。11月14日の光る小さい三角木や経日変化の原典は家具仕様担当へ探索経路を共有。",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "https://x.com/shishamo_danyo",
+      "source_url": "https://x.com/shishamo_danyo",
+      "date_jst": null,
+      "title": "7/14畑動画の本人X告知",
+      "status": "partly_checked",
+      "what_checked": "現在概要欄から作者アカウントを照合。動画ID・600・畑の検索では個別URLを特定できず。",
+      "remaining": "本人の直接リンク・返信経路が得られた時のみ再開。",
       "last_checked": "2026-12-14"
     },
     {
