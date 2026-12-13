@@ -52,8 +52,28 @@ audit=json.loads((ROOT/'data/source-audit.json').read_text(encoding='utf-8'))
 audited={r['id']:r for r in audit['records']}
 require(len(audit['records'])==len(rs) and set(audited)=={r['id'] for r in rs},'Source audit must cover every record exactly once')
 require(audit['record_count']==len(rs),'Source audit record count mismatch')
+require(Counter(r['source_review']['route'] for r in audit['records'])==audit['route_counts'],'Source route totals mismatch')
 require(all(x.get('editorial_review',{}).get('text_fields_read') for x in audit['records']),'Some records have not received editorial text review')
 require(sum(x['editorial_review']['original_comparison']=='未照合' for x in audit['records'])==audit['editorial_review']['no_original_text_matched_count'],'Unmatched source count mismatch')
+ui_review_path=ROOT/'data/original-ui-review.json'
+if ui_review_path.exists():
+    ui_review=json.loads(ui_review_path.read_text(encoding='utf-8'))
+    ui_items=ui_review['records']
+    require(len(ui_items)==len({r['id'] for r in ui_items})==ui_review['target_count'],'Browser review coverage mismatch')
+    require(Counter(r['outcome'] for r in ui_items)==ui_review['outcome_counts'],'Browser review totals mismatch')
+    body_read_count=sum(r['outcome']=='body_read' for r in ui_items)
+    require(audit['editorial_review']['browser_ui_body_read_count']==body_read_count,'Browser body review count mismatch')
+    require(audit['editorial_review']['browser_ui_comparison_count']==body_read_count,'Legacy browser review count mismatch')
+    for item in ui_items:
+        require(item['id'] in audited,'Browser review refers to unknown record')
+        require(item['outcome'] in ui_review['outcome_labels'],'Unknown browser review result')
+        require(bool(item['scope']),'Browser review lacks scope')
+        record_audit=audited.get(item['id'],{})
+        if item['outcome']=='body_read':
+            require(record_audit.get('source_review',{}).get('route')=='browser_ui_review',item['id']+': browser evidence not reflected')
+            require(bool(record_audit.get('browser_ui_observation',{}).get('scope')),item['id']+': browser observation missing')
+        else:
+            require(bool(record_audit.get('browser_ui_attempt',{})),item['id']+': unsuccessful attempt missing')
 overrides=json.loads((ROOT/'data/editorial-overrides.json').read_text(encoding='utf-8'))['records']
 require(len(overrides)==audit['editorial_review']['editorially_changed_records'],'Editorial correction record count mismatch')
 require(sum(len(v) for v in overrides.values())==audit['editorial_review']['changed_fields'],'Editorial correction field count mismatch')

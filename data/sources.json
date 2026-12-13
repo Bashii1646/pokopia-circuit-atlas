@@ -12488,7 +12488,21 @@
       "mirror_has_longer_body": false
     },
     "acquisition_terms_clearance": "not_established",
-    "third_party_republication_permission": "not_established"
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "source_url": "https://x.com/Bashii1646/status/2131497231727690028",
+      "observed_display_datetime_jst": "2026-12-12 06:11",
+      "observed_parts": [
+        "投稿本文",
+        "表示日時"
+      ],
+      "media_content_reviewed": false,
+      "frame_measurement_performed": false,
+      "scope": "2026年12月14日、Microsoft Edgeの個別投稿画面で本文と表示日時を確認。添付媒体の全編確認や動作フレーム数の計測は行っていない。"
+    }
   },
   {
     "url": "https://x.com/Bashii1646/status/2131672660417663477",
@@ -12552,7 +12566,22 @@
       "mirror_has_longer_body": false
     },
     "acquisition_terms_clearance": "not_established",
-    "third_party_republication_permission": "not_established"
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "source_url": "https://x.com/Bashii1646/status/2131742996291104905",
+      "observed_display_datetime_jst": "2026-12-12 22:28",
+      "observed_parts": [
+        "投稿本文",
+        "表示日時",
+        "後続の失敗報告との関係"
+      ],
+      "media_content_reviewed": false,
+      "frame_measurement_performed": false,
+      "scope": "2026年12月14日、Microsoft Edgeの個別投稿画面で本文と表示日時を確認。添付媒体の全編確認や動作フレーム数の計測は行っていない。 後続の失敗報告との関係も画面で確認。"
+    }
   },
   {
     "url": "https://x.com/Bashii1646/status/2131746973627912702",
@@ -12600,7 +12629,22 @@
       "mirror_has_longer_body": false
     },
     "acquisition_terms_clearance": "not_established",
-    "third_party_republication_permission": "not_established"
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "source_url": "https://x.com/Bashii1646/status/2131752615449133303",
+      "observed_display_datetime_jst": "2026-12-12 23:06",
+      "observed_parts": [
+        "投稿本文",
+        "表示日時",
+        "表示された親投稿との返信関係"
+      ],
+      "media_content_reviewed": false,
+      "frame_measurement_performed": false,
+      "scope": "2026年12月14日、Microsoft Edgeの個別投稿画面で本文と表示日時を確認。添付媒体の全編確認や動作フレーム数の計測は行っていない。 表示された親投稿との返信関係も確認。"
+    }
   },
   {
     "url": "https://x.com/Bashii1646/status/2131900543425823217",
@@ -12616,7 +12660,21 @@
       "mirror_has_longer_body": false
     },
     "acquisition_terms_clearance": "not_established",
-    "third_party_republication_permission": "not_established"
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "source_url": "https://x.com/Bashii1646/status/2131900543425823217",
+      "observed_display_datetime_jst": "2026-12-13 08:54",
+      "observed_parts": [
+        "投稿本文",
+        "表示日時"
+      ],
+      "media_content_reviewed": false,
+      "frame_measurement_performed": false,
+      "scope": "2026年12月14日、Microsoft Edgeの個別投稿画面で本文と表示日時を確認。添付媒体の全編確認や動作フレーム数の計測は行っていない。"
+    }
   },
   {
     "url": "https://x.com/Bashii1646/status/2131931750100340872",
@@ -12949,6 +13007,33 @@
     },
     "acquisition_terms_clearance": "not_established",
     "third_party_republication_permission": "not_established"
+  },
+  {
+    "url": "https://x.com/IzunaKhuko/status/2041726950767772093",
+    "date_jst": "2026-04-08T12:56+09:00",
+    "author": "IzunaKhuko",
+    "record_ids": [
+      "post-2041713120423653518"
+    ],
+    "saved_body_evidence": {
+      "kind": "no_matching_saved_x_body",
+      "routes": [],
+      "body_completeness": "not_established",
+      "mirror_has_longer_body": false
+    },
+    "acquisition_terms_clearance": "not_established",
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "observed_parts": [
+        "訂正の本文",
+        "表示日時"
+      ],
+      "observed_display_datetime_jst": "2026-04-08 12:56",
+      "media_content_reviewed": false
+    }
   },
   {
     "url": "https://x.com/IzunaKhuko/status/2041818844776558828",
@@ -13608,7 +13693,21 @@
       "mirror_has_longer_body": false
     },
     "acquisition_terms_clearance": "not_established",
-    "third_party_republication_permission": "not_established"
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "source_url": "https://x.com/Lue_Luxion/status/2038850255803068695",
+      "observed_display_datetime_jst": "2026-03-31 14:25",
+      "observed_parts": [
+        "投稿本文",
+        "表示日時"
+      ],
+      "media_content_reviewed": false,
+      "frame_measurement_performed": false,
+      "scope": "2026年12月14日、Microsoft Edgeの個別投稿画面で本文と表示日時を確認。添付媒体の全編確認や動作フレーム数の計測は行っていない。"
+    }
   },
   {
     "url": "https://x.com/Lue_Luxion/status/2038948913781383617",
@@ -21136,7 +21235,21 @@
       "mirror_has_longer_body": false
     },
     "acquisition_terms_clearance": "not_established",
-    "third_party_republication_permission": "not_established"
+    "third_party_republication_permission": "not_established",
+    "browser_ui_observation": {
+      "checked_at": "2026-12-14",
+      "browser": "Microsoft Edge",
+      "method": "個別の投稿画面をエージェントが確認",
+      "source_url": "https://x.com/ukiwa_suma/status/2130067616337444894",
+      "observed_display_datetime_jst": "2026-12-08 07:31",
+      "observed_parts": [
+        "投稿本文",
+        "表示日時"
+      ],
+      "media_content_reviewed": false,
+      "frame_measurement_performed": false,
+      "scope": "2026年12月14日、Microsoft Edgeの個別投稿画面で本文と表示日時を確認。添付媒体の全編確認や動作フレーム数の計測は行っていない。"
+    }
   },
   {
     "url": "https://x.com/ukiwa_suma/status/2130067755407933527",
