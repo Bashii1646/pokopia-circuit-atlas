@@ -2574,9 +2574,8 @@ X公式syndicationの本文・著者・日時・取得できた返信親と引�
 
 関連：
 
-- [返信先](https://x.com/IzunaKhuko/status/2041190991202562189)：本文APIの返信先
+- [返信先](https://x.com/IzunaKhuko/status/2041190991202562189)：本文APIの返信先 / 反応表を訂正した自己返信。
 - [先行報告](https://x.com/IzunaKhuko/status/2041183808339530006)：元の家具反応表。
-- [返信先](https://x.com/IzunaKhuko/status/2041190991202562189)：反応表を訂正した自己返信。
 
 読み方・条件：
 
