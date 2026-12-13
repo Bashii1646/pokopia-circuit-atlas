@@ -400,6 +400,15 @@
     ]
   },
   {
+    "url": "https://x.com/Bashii1646/status/2051531067665072260",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2051546041619730723"
+    ]
+  },
+  {
     "url": "https://x.com/Bashii1646/status/2051537679632986539",
     "date_jst": "",
     "author": "",
@@ -560,6 +569,15 @@
     "current_body_retrieval": true,
     "record_ids": [
       "post-2039966002361110935"
+    ]
+  },
+  {
+    "url": "https://x.com/gbwind_r/status/2051551806342541709",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2051640614895382902"
     ]
   },
   {
@@ -5537,9 +5555,10 @@
     "url": "https://x.com/Bashii1646/status/2051550537481687143",
     "date_jst": "2026-05-05T15:32:18+09:00",
     "author": "Bashii1646",
-    "current_body_retrieval": false,
+    "current_body_retrieval": true,
     "record_ids": [
-      "existing-XSP16"
+      "existing-XSP16",
+      "post-2051640614895382902"
     ]
   },
   {
@@ -8838,6 +8857,15 @@
     ]
   },
   {
+    "url": "https://x.com/tacopan_vt/status/2092583838493151268",
+    "date_jst": "2026-08-26T21:04:00+09:00",
+    "author": "tacopan_vt",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2092583838493151268"
+    ]
+  },
+  {
     "url": "https://x.com/pipipirv777/status/2092883632956608583",
     "date_jst": "2026-08-27T16:55:16+09:00",
     "author": "pipipirv777",
@@ -9405,6 +9433,15 @@
     "current_body_retrieval": true,
     "record_ids": [
       "post-2113035514391712155"
+    ]
+  },
+  {
+    "url": "https://x.com/kurakoro_games/status/2117115526736736627",
+    "date_jst": "2026-11-02T13:44:10+09:00",
+    "author": "kurakoro_games",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2117115526736736627"
     ]
   },
   {
