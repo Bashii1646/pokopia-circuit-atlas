@@ -137,6 +137,14 @@
       "text": "2026年4月に水路付き収穫設備を再現し、きのみの詰まりを池の拡張で調整したという作者報告です。水運搬の版差があるため、現在の版でも同じ対策が有効とは確認していません。使用Verは未確認です。",
       "used_version": null,
       "current_compatibility": "未確認"
+    },
+    "post-article-qoo-smooth-rock-20260405": {
+      "label": "運搬方式は未確認／水運搬として作る場合の注意",
+      "text": "写真には水路がありますが、果実をどう運んでいるかは未確認です。この施設を水運搬として作る場合は、バージョンによる挙動の違いに注意してください。使用Verと現在の再現性も未確認です。",
+      "conditional_only": true,
+      "version_status_label": "この記事の運搬方式・使用Verは未確認",
+      "used_version": null,
+      "current_compatibility": "未確認"
     }
   }
 }
