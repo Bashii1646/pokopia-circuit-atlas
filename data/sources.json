@@ -183,6 +183,15 @@
     ]
   },
   {
+    "url": "https://www.youtube.com/watch?v=IZDHlYt6wMM",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2118632301018128682"
+    ]
+  },
+  {
     "url": "https://www.youtube.com/watch?v=PPX-esFPq7s",
     "date_jst": "",
     "author": "",
@@ -217,6 +226,15 @@
     "current_body_retrieval": true,
     "record_ids": [
       "post-article-rusted-coil-20260527-153643"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=mXJArMcMi9Y",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2118632301018128682"
     ]
   },
   {
@@ -374,6 +392,15 @@
     ]
   },
   {
+    "url": "https://x.com/ccopedia/status/2110209507385303197",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-article-ccopedia-n48ddc4e1afbd"
+    ]
+  },
+  {
     "url": "https://x.com/daizya3100/status/2073406914302779822",
     "date_jst": "",
     "author": "",
@@ -428,21 +455,31 @@
     ]
   },
   {
-    "url": "https://x.com/kami_kun24/status/2104145602804433221",
+    "url": "https://x.com/kpcwrx/status/2121633975026532479",
     "date_jst": "",
     "author": "",
     "current_body_retrieval": true,
     "record_ids": [
-      "post-2104589642293207401"
+      "post-2121633972791005265"
     ]
   },
   {
-    "url": "https://x.com/kaoringo12/status/2097528096723439659",
+    "url": "https://x.com/kpcwrx/status/2121633976687481138",
     "date_jst": "",
     "author": "",
     "current_body_retrieval": true,
     "record_ids": [
-      "post-2097976041633681759"
+      "post-2121633972791005265"
+    ]
+  },
+  {
+    "url": "https://x.com/kpcwrx/status/2121636757666222242",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2121633972791005265",
+      "post-2121847806013186307"
     ]
   },
   {
@@ -503,12 +540,30 @@
     ]
   },
   {
+    "url": "https://x.com/sensray",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2118632301018128682"
+    ]
+  },
+  {
     "url": "https://youtu.be/PPX-esFPq7s",
     "date_jst": "",
     "author": "",
     "current_body_retrieval": true,
     "record_ids": [
       "post-2039628914553937982"
+    ]
+  },
+  {
+    "url": "https://youtu.be/bk-uGILF0Y8",
+    "date_jst": "",
+    "author": "",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2104145602804433221"
     ]
   },
   {
@@ -8524,11 +8579,22 @@
     ]
   },
   {
+    "url": "https://x.com/kaoringo12/status/2097528096723439659",
+    "date_jst": "2026-09-09T12:30:43+09:00",
+    "author": "kaoringo12",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2097528096723439659",
+      "post-2097976041633681759"
+    ]
+  },
+  {
     "url": "https://x.com/kaoringo12/status/2097976041633681759",
     "date_jst": "2026-09-10T18:10:41+09:00",
     "author": "kaoringo12",
     "current_body_retrieval": true,
     "record_ids": [
+      "post-2097528096723439659",
       "post-2097976041633681759"
     ]
   },
@@ -8596,6 +8662,15 @@
     ]
   },
   {
+    "url": "https://x.com/picobomu/status/2103809309150990498",
+    "date_jst": "2026-09-26T20:30:00+09:00",
+    "author": "picobomu",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2103809309150990498"
+    ]
+  },
+  {
     "url": "https://x.com/mfmfzunda/status/2104003523398803669",
     "date_jst": "2026-09-27T09:21:45+09:00",
     "author": "mfmfzunda",
@@ -8614,6 +8689,25 @@
     ]
   },
   {
+    "url": "https://x.com/kyuphd/status/2104104768914530357",
+    "date_jst": "2026-09-27T16:04:03+09:00",
+    "author": "kyuphd",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2103809309150990498"
+    ]
+  },
+  {
+    "url": "https://x.com/kami_kun24/status/2104145602804433221",
+    "date_jst": "2026-09-27T18:46:19+09:00",
+    "author": "kami_kun24",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2104145602804433221",
+      "post-2104589642293207401"
+    ]
+  },
+  {
     "url": "https://x.com/opchashokunin/status/2104260163872129157",
     "date_jst": "2026-09-28T02:21:32+09:00",
     "author": "opchashokunin",
@@ -8628,6 +8722,7 @@
     "author": "kami_kun24",
     "current_body_retrieval": true,
     "record_ids": [
+      "post-2104145602804433221",
       "post-2104589642293207401",
       "post-2105311799545671699"
     ]
@@ -8656,6 +8751,8 @@
     "author": "kami_kun24",
     "current_body_retrieval": true,
     "record_ids": [
+      "post-2104145602804433221",
+      "post-2104589642293207401",
       "post-2105311799545671699"
     ]
   },
@@ -8696,6 +8793,15 @@
     ]
   },
   {
+    "url": "https://x.com/arahog/status/2107808412532867205",
+    "date_jst": "2026-10-07T21:21:01+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2107808412532867205"
+    ]
+  },
+  {
     "url": "https://x.com/ccopedia/status/2108391262441427380",
     "date_jst": "2026-10-09T11:57:03+09:00",
     "author": "ccopedia",
@@ -8729,6 +8835,15 @@
     "current_body_retrieval": false,
     "record_ids": [
       "existing-XM43"
+    ]
+  },
+  {
+    "url": "https://x.com/arahog/status/2109234389116997993",
+    "date_jst": "2026-10-11T19:47:20+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2109234389116997993"
     ]
   },
   {
@@ -8777,6 +8892,15 @@
     ]
   },
   {
+    "url": "https://x.com/yoshiosumabura/status/2109965895745593736",
+    "date_jst": "2026-10-13T20:14:05+09:00",
+    "author": "yoshiosumabura",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2109965895745593736"
+    ]
+  },
+  {
     "url": "https://note.com/ccopedia/n/n48ddc4e1afbd",
     "date_jst": "2026-10-14T12:20:37.000+09:00",
     "author": "ccopedia",
@@ -8813,6 +8937,60 @@
     ]
   },
   {
+    "url": "https://x.com/arahog/status/2111402390880743870",
+    "date_jst": "2026-10-17T19:22:12+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2111402390880743870"
+    ]
+  },
+  {
+    "url": "https://x.com/yoshiosumabura/status/2111406140261380532",
+    "date_jst": "2026-10-17T19:37:06+09:00",
+    "author": "yoshiosumabura",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2111406140261380532"
+    ]
+  },
+  {
+    "url": "https://x.com/ccopedia/status/2111647993556591038",
+    "date_jst": "2026-10-18T11:38:08+09:00",
+    "author": "ccopedia",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2111647993556591038"
+    ]
+  },
+  {
+    "url": "https://x.com/yoshiosumabura/status/2111661336359018838",
+    "date_jst": "2026-10-18T12:31:10+09:00",
+    "author": "yoshiosumabura",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2111661336359018838"
+    ]
+  },
+  {
+    "url": "https://x.com/arahog/status/2111723355120578918",
+    "date_jst": "2026-10-18T16:37:36+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2111723355120578918"
+    ]
+  },
+  {
+    "url": "https://x.com/yoshiosumabura/status/2113035514391712155",
+    "date_jst": "2026-10-22T07:31:39+09:00",
+    "author": "yoshiosumabura",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2113035514391712155"
+    ]
+  },
+  {
     "url": "https://x.com/Karehima_p/status/2117204971880063480",
     "date_jst": "2026-11-02T19:39:35+09:00",
     "author": "Karehima_p",
@@ -8836,7 +9014,18 @@
     "author": "kpcwrx",
     "current_body_retrieval": true,
     "record_ids": [
-      "post-2121633972791005265"
+      "post-2121633972791005265",
+      "post-2121847806013186307"
+    ]
+  },
+  {
+    "url": "https://x.com/kpcwrx/status/2121847806013186307",
+    "date_jst": "2026-11-15T15:08:33+09:00",
+    "author": "kpcwrx",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2121633972791005265",
+      "post-2121847806013186307"
     ]
   },
   {
@@ -8909,6 +9098,24 @@
     "current_body_retrieval": true,
     "record_ids": [
       "post-2126235384606847415"
+    ]
+  },
+  {
+    "url": "https://x.com/arahog/status/2126270540520501574",
+    "date_jst": "2026-11-27T20:02:55+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2126270540520501574"
+    ]
+  },
+  {
+    "url": "https://x.com/arahog/status/2126271706457403850",
+    "date_jst": "2026-11-27T20:07:33+09:00",
+    "author": "arahog",
+    "current_body_retrieval": true,
+    "record_ids": [
+      "post-2126271706457403850"
     ]
   },
   {
