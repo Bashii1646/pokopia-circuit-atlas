@@ -16,12 +16,20 @@
   }
   document.addEventListener('click', (event) => {
     const anchor = event.target.closest('a[href^="#"]');
-    if (anchor && !event.defaultPrevented) {
-      if (byId('record-dialog')?.open && anchor.closest('#record-dialog')) byId('record-dialog').close();
-      revealAnchor(anchor.getAttribute('href'));
+    if (anchor && !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) {
+      event.preventDefault();
+      navigate(() => {
+        if (anchor.closest('#record-dialog')) hideRecord();
+        if (anchor.hasAttribute('data-history-start')) {
+          collection = 'posts'; resetFilters(); byId('find-tools').open = false; switchView('timeline');
+        }
+        if (anchor.hasAttribute('data-open-find')) { switchView('timeline'); byId('find-tools').open = true; }
+        if (anchor.hasAttribute('data-open-paths')) { selectedPath = ''; switchView('paths'); }
+        setAnchor(anchor.getAttribute('href'));
+        revealAnchor(anchor.getAttribute('href'), true);
+      });
     }
   });
-  window.addEventListener('hashchange', () => revealAnchor(window.location.hash, true));
   const data = window.ATLAS_DATA;
   const readerCopy = window.ATLAS_READER_COPY;
   const timeline = byId('timeline');
@@ -34,6 +42,9 @@
   let pathVisibleLimit = 12;
   let focusedRecord = '';
   let selectedStarter = '';
+  let restoringHistory = true;
+  let navigating = false;
+  let pendingHash = null;
   const recordTrail = [];
   const fields = {
     q: byId('search-input'), category: byId('category-filter'),
@@ -103,9 +114,7 @@
     const scope = list(item.review_scope).map(text).join(' / ');
     const notes = list(item.notes).map(text).filter(Boolean);
     const relations = list(item.relations).filter((entry) => entry && typeof entry === 'object');
-    const combinedText = [item.title, item.summary, author, authorName, ...names,
-      ...names.map((id) => categoryMap.get(id)?.label || ''), ...notes, scope,
-      ...relations.map((entry) => entry.note || ''), item.version_notice?.label,
+    const combinedText = [item.title, item.summary, author, authorName, ...notes, item.version_notice?.label,
       item.version_notice?.text].join(' ');
     return {
       ...item, _index: index, _date: date, _time: Date.parse(date),
@@ -205,31 +214,113 @@
     if (value != null && (key === 'q' || [...field.options].some((item) => item.value === value))) field.value = value;
   }
   if ([...Object.entries(fields)].some(([key, field]) => field.value && key !== 'sort')) byId('find-tools').open = true;
+  function historySnapshot() {
+    return {atlasReader: 1, scroll: [window.scrollX, window.scrollY], visibleLimit, pathVisibleLimit,
+      recordTrail: [...recordTrail], recordScroll: byId('record-dialog').scrollTop,
+      recordDetails: [...byId('record-dialog-body').querySelectorAll('details')].map((details) => details.open),
+      starterOpen: byId('start-here').open,
+      comparisonOpen: Boolean(byId('starter-result').querySelector('details')?.open),
+      findOpen: byId('find-tools').open, pathFiltersOpen: byId('path-filter-tools').open};
+  }
+  function readerUrl() {
+    const url = new URL(window.location.href);
+    if (pendingHash !== null) url.hash = pendingHash;
+    url.searchParams.delete('evidence');
+    if (readingView === 'paths') url.searchParams.set('view', 'paths');
+    else url.searchParams.delete('view');
+    if (readingView === 'paths' && selectedPath) url.searchParams.set('path', selectedPath);
+    else url.searchParams.delete('path');
+    if (focusedRecord) url.searchParams.set('record', focusedRecord);
+    else url.searchParams.delete('record');
+    if (selectedStarter) url.searchParams.set('start', selectedStarter);
+    else url.searchParams.delete('start');
+    for (const [key, field] of Object.entries(pathFields)) {
+      if (field.value.trim() && !(key === 'pathsort' && field.value === 'oldest')) url.searchParams.set(key, field.value.trim());
+      else url.searchParams.delete(key);
+    }
+    if (collection === 'posts') url.searchParams.delete('collection');
+    else url.searchParams.set('collection', collection);
+    for (const [key, field] of Object.entries(fields)) {
+      if (field.value && !(key === 'sort' && field.value === 'oldest')) url.searchParams.set(key, field.value);
+      else url.searchParams.delete(key);
+    }
+    return url;
+  }
   function updateUrl() {
+    if (restoringHistory || navigating) return;
     try {
-      const url = new URL(window.location.href);
-      url.searchParams.delete('evidence');
-      if (readingView === 'paths') url.searchParams.set('view', 'paths');
-      else url.searchParams.delete('view');
-      if (readingView === 'paths' && selectedPath) url.searchParams.set('path', selectedPath);
-      else url.searchParams.delete('path');
-      if (focusedRecord) url.searchParams.set('record', focusedRecord);
-      else url.searchParams.delete('record');
-      if (selectedStarter) url.searchParams.set('start', selectedStarter);
-      else url.searchParams.delete('start');
-      for (const [key, field] of Object.entries(pathFields)) {
-        if (field.value.trim() && !(key === 'pathsort' && field.value === 'oldest')) url.searchParams.set(key, field.value.trim());
-        else url.searchParams.delete(key);
-      }
-      if (collection === 'posts') url.searchParams.delete('collection');
-      else url.searchParams.set('collection', collection);
-      for (const [key, field] of Object.entries(fields)) {
-        if (field.value && !(key === 'sort' && field.value === 'oldest')) url.searchParams.set(key, field.value);
-        else url.searchParams.delete(key);
-      }
-      window.history.replaceState(null, '', url);
+      window.history.replaceState(historySnapshot(), '', readerUrl());
     } catch (_) { /* Filtering also works when file URLs disallow history changes. */ }
   }
+  function setAnchor(hash) {
+    if (navigating) pendingHash = hash;
+    else if (!restoringHistory) {
+      const url = new URL(window.location.href); url.hash = hash;
+      try { window.history.replaceState(historySnapshot(), '', url); } catch (_) { /* Keep local navigation usable. */ }
+    }
+  }
+  function navigate(action) {
+    if (restoringHistory || navigating) { action(); return; }
+    // Commit pending typing to the page being left, not to the destination.
+    clearTimeout(searchTimer);
+    updateUrl();
+    const previousUrl = window.location.href;
+    navigating = true; pendingHash = null;
+    try { action(); } finally {
+      navigating = false;
+      try {
+        const url = readerUrl();
+        window.history[url.href === previousUrl ? 'replaceState' : 'pushState'](historySnapshot(), '', url);
+      } catch (_) { /* Local file readers may restrict History API writes. */ }
+      pendingHash = null;
+    }
+  }
+  function hideRecord() {
+    focusedRecord = ''; recordTrail.length = 0;
+    if (byId('record-dialog').open) byId('record-dialog').close();
+  }
+  function restoreLocation() {
+    clearTimeout(searchTimer);
+    const saved = window.history.state?.atlasReader === 1 ? window.history.state : null;
+    const query = new URLSearchParams(window.location.search);
+    restoringHistory = true;
+    hideRecord();
+    selectedPath = pathMap.has(query.get('path')) ? query.get('path') : '';
+    readingView = selectedPath || query.get('view') === 'paths' ? 'paths' : 'timeline';
+    selectedStarter = starterMap.has(query.get('start')) ? query.get('start') : '';
+    collection = ['posts', 'notebook', 'all'].includes(query.get('collection')) ? query.get('collection') : 'posts';
+    for (const [key, field] of Object.entries({...fields, ...pathFields})) {
+      const value = query.get(key);
+      field.value = value !== null && (key === 'q' || key === 'pathq' || [...field.options].some((item) => item.value === value))
+        ? value : (key === 'sort' || key === 'pathsort' ? 'oldest' : '');
+    }
+    visibleLimit = saved?.visibleLimit || pageSize;
+    pathVisibleLimit = saved?.pathVisibleLimit || 12;
+    if (selectedStarter) showStarter(selectedStarter);
+    else {
+      byId('starter-result').replaceChildren(); byId('starter-result').hidden = true;
+      byId('starter-choices').querySelectorAll('button').forEach((button) => button.setAttribute('aria-pressed', 'false'));
+    }
+    byId('start-here').open = saved?.starterOpen ?? Boolean(selectedStarter && !selectedPath);
+    const comparison = byId('starter-result').querySelector('details');
+    if (comparison) comparison.open = Boolean(saved?.comparisonOpen);
+    byId('find-tools').open = saved?.findOpen ?? Object.entries(fields).some(([key, field]) => key !== 'sort' && field.value);
+    byId('path-filter-tools').open = Boolean(saved?.pathFiltersOpen);
+    refresh(false); switchView(readingView);
+    revealAnchor(window.location.hash, !saved?.scroll);
+    if (recordMap.has(query.get('record'))) {
+      showRecord(query.get('record'));
+      recordTrail.push(...list(saved?.recordTrail).filter((id) => recordMap.has(id)));
+      byId('record-dialog-back').hidden = !recordTrail.length;
+      byId('record-dialog-body').querySelectorAll('details').forEach((details, index) => {
+        details.open = Boolean(saved?.recordDetails?.[index]);
+      });
+      byId('record-dialog').scrollTop = saved?.recordScroll || 0;
+    }
+    restoringHistory = false;
+    if (saved?.scroll) window.scrollTo(...saved.scroll);
+  }
+  window.addEventListener('popstate', restoreLocation);
   function relationLabel(type) {
     const labels = { reply: '返信先', reply_parent: '返信先', reply_to: '返信先', quote: '引用先',
       cited: '参照先', reference: '参照先', linked_in_body: '本文のリンク', inspired_by: '参考にした投稿',
@@ -267,11 +358,11 @@
     const journeys = recordPaths.get(record.id) || [];
     if (journeys.length) {
       const links = element('div', 'record-paths');
-      links.append(element('strong', '', 'この仕組みの歩み'));
+      links.append(element('strong', '', '関連する比較・改良'));
       for (const path of journeys) {
         const jump = element('a', '', path.title + ' →');
         jump.href = `?view=paths&path=${encodeURIComponent(path.id)}#path-detail`;
-        jump.addEventListener('click', (event) => { event.preventDefault(); openPath(path.id); });
+        jump.addEventListener('click', (event) => followPath(event, path.id));
         links.append(jump);
       }
       card.append(links);
@@ -313,7 +404,6 @@
     const contact = element('a', 'record-contact', 'この記録の訂正・掲載取り下げ');
     contact.href = '#contact';
     contact.addEventListener('click', () => {
-      if (byId('record-dialog').open) byId('record-dialog').close();
       const target = byId('contact-record');
       if (target) {
         target.textContent = `対象：${record.title}（${record.id}）`;
@@ -420,7 +510,7 @@
   function recordButton(record, label = record.title) {
     const button = element('button', 'record-jump', label);
     button.type = 'button';
-    button.addEventListener('click', () => showRecord(record.id));
+    button.addEventListener('click', () => navigate(() => showRecord(record.id)));
     return button;
   }
   function showStarter(id, scroll = false) {
@@ -443,7 +533,7 @@
     actions.append(recordButton(record, 'この作例を読む'));
     const compare = element('a', 'starter-compare', '関連する記録を時系列で読む →');
     compare.href = `?view=paths&path=${encodeURIComponent(pick.path_id)}&start=${encodeURIComponent(id)}#path-detail`;
-    compare.addEventListener('click', (event) => { event.preventDefault(); openPath(pick.path_id); });
+    compare.addEventListener('click', (event) => followPath(event, pick.path_id));
     actions.append(compare, link('原投稿・資料を開く ↗', record.source_url));
     const reselect = element('a', 'starter-reselect', '目的を選び直す ↑');
     reselect.href = '#starter-choices';
@@ -469,7 +559,7 @@
       optionActions.append(recordButton(alternative, 'この案の説明を読む'));
       const history = element('a', '', '比較・改良の流れへ →');
       history.href = `?view=paths&path=${encodeURIComponent(option.path_id)}&start=${encodeURIComponent(id)}#path-detail`;
-      history.addEventListener('click', (event) => { event.preventDefault(); openPath(option.path_id); });
+      history.addEventListener('click', (event) => followPath(event, option.path_id));
       optionActions.append(history);
       card.append(optionActions);
       options.append(card);
@@ -480,9 +570,7 @@
     result.hidden = false;
     if (scroll) {
       byId('start-here').open = true;
-      const url = new URL(window.location.href);
-      url.hash = 'starter-result';
-      window.history.replaceState(null, '', url);
+      setAnchor('starter-result');
       result.scrollIntoView({behavior: 'instant', block: 'start'});
       heading.focus({preventScroll: true});
     }
@@ -511,22 +599,27 @@
     let oldTarget;
     try { oldTarget = byId(decodeURIComponent(window.location.hash.slice(1))); } catch (_) { /* Ignore malformed inbound anchors. */ }
     if (scroll || (view === 'paths' && oldTarget?.closest('#timeline-view')) || (view === 'timeline' && oldTarget?.closest('#paths-view'))) {
-      const url = new URL(window.location.href);
-      url.hash = view === 'paths' ? (selectedPath ? 'path-detail' : 'paths-view') : 'history-results';
-      window.history.replaceState(null, '', url);
+      setAnchor(view === 'paths' ? (selectedPath ? 'path-detail' : 'paths-view') : 'history-results');
     }
     if (scroll) {
       const target = byId(view === 'paths' ? (selectedPath ? 'path-detail' : 'paths-title') : 'history-results');
       target.scrollIntoView({behavior: 'instant', block: 'start'});
-      if (target.tabIndex === -1) target.focus({preventScroll: true});
+      target.tabIndex = -1;
+      target.focus({preventScroll: true});
     }
   }
   function openPath(id) {
     if (!pathMap.has(id)) return;
-    if (byId('record-dialog').open) byId('record-dialog').close();
-    selectedPath = id;
-    byId('start-here').open = false;
-    switchView('paths', true);
+    navigate(() => {
+      hideRecord();
+      selectedPath = id;
+      byId('start-here').open = false;
+      switchView('paths', true);
+    });
+  }
+  function followPath(event, id) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault(); openPath(id);
   }
   function renderPaths() {
     const directory = byId('path-directory');
@@ -574,7 +667,7 @@
         card.append(roles);
         const jump = element('a', 'path-open', `この流れを見る（${path.steps.length}件） →`);
         jump.href = `?view=paths&path=${encodeURIComponent(path.id)}#path-detail`;
-        jump.addEventListener('click', (event) => { event.preventDefault(); openPath(path.id); });
+        jump.addEventListener('click', (event) => followPath(event, path.id));
         card.append(jump);
         fragment.append(card);
       }
@@ -583,7 +676,7 @@
         empty.append(element('p', '', 'この条件に合う流れはありません。絞り込みを変えるか、投稿の年表も探してみてください。'));
         const search = element('button', 'secondary-button', '投稿の年表で探す');
         search.type = 'button';
-        search.addEventListener('click', () => {
+        search.addEventListener('click', () => navigate(() => {
           for (const [key, field] of Object.entries(fields)) field.value = key === 'sort' ? 'oldest' : '';
           collection = 'posts';
           fields.q.value = byId('path-search').value;
@@ -591,7 +684,7 @@
           byId('find-tools').open = true;
           refresh(true);
           switchView('timeline', true);
-        });
+        }));
         empty.append(search);
         fragment.append(empty);
       }
@@ -600,7 +693,7 @@
     }
     const back = element('button', 'path-back', '← 流れの一覧に戻る');
     back.type = 'button';
-    back.addEventListener('click', () => { selectedPath = ''; switchView('paths', true); });
+    back.addEventListener('click', () => navigate(() => { selectedPath = ''; switchView('paths', true); }));
     const heading = element('h2', '', selected.title);
     const choice = element('aside', 'path-choice');
     choice.append(element('strong', '', '選ぶときのポイント'), element('p', '', selected.choose));
@@ -731,15 +824,7 @@
     byId('history-results').scrollIntoView({behavior: 'auto', block: 'start'});
     byId('history-results').focus({preventScroll: true});
   }
-  for (const entry of document.querySelectorAll('[data-history-start]')) entry.addEventListener('click', () => {
-    collection = 'posts';
-    resetFilters();
-    byId('find-tools').open = false;
-    switchView('timeline');
-  });
-  for (const entry of document.querySelectorAll('[data-open-find]')) entry.addEventListener('click', () => { switchView('timeline'); byId('find-tools').open = true; });
-  for (const entry of document.querySelectorAll('[data-open-paths]')) entry.addEventListener('click', () => { selectedPath = ''; switchView('paths'); });
-  for (const button of document.querySelectorAll('[data-view]')) button.addEventListener('click', () => switchView(button.dataset.view));
+  for (const button of document.querySelectorAll('[data-view]')) button.addEventListener('click', () => navigate(() => switchView(button.dataset.view)));
   for (const [key, field] of Object.entries(pathFields)) field.addEventListener(key === 'pathq' ? 'input' : 'change', () => { pathVisibleLimit = 12; renderPaths(); updateUrl(); });
   byId('path-reset').addEventListener('click', () => {
     for (const [key, field] of Object.entries(pathFields)) field.value = key === 'pathsort' ? 'oldest' : '';
@@ -757,9 +842,12 @@
       firstNew.focus({preventScroll: true});
     }
   });
-  byId('record-dialog-close').addEventListener('click', () => byId('record-dialog').close());
-  byId('record-dialog-back').addEventListener('click', () => { if (recordTrail.length) showRecord(recordTrail.pop(), true); });
-  byId('record-dialog').addEventListener('close', () => { focusedRecord = ''; recordTrail.length = 0; updateUrl(); });
+  byId('record-dialog-close').addEventListener('click', () => navigate(hideRecord));
+  byId('record-dialog-back').addEventListener('click', () => navigate(() => { if (recordTrail.length) showRecord(recordTrail.pop(), true); }));
+  byId('record-dialog').addEventListener('cancel', (event) => { event.preventDefault(); navigate(hideRecord); });
+  byId('record-dialog').addEventListener('close', () => {
+    if (!byId('record-dialog').open && focusedRecord) { hideRecord(); updateUrl(); }
+  });
   for (const button of document.querySelectorAll('[data-purpose]')) button.addEventListener('click', () => {
     clearTimeout(searchTimer);
     for (const [key, field] of Object.entries(fields)) field.value = key === 'sort' ? 'oldest' : '';
@@ -772,7 +860,16 @@
   for (const [key, field] of Object.entries(fields)) if (key !== 'q') field.addEventListener('change', () => refresh(true));
   byId('reset-filters').addEventListener('click', resetFilters);
   byId('empty-reset').addEventListener('click', () => { resetFilters(); fields.q.focus(); });
-  byId('load-more').addEventListener('click', () => { visibleLimit += pageSize; refresh(false); });
+  byId('load-more').addEventListener('click', () => {
+    const previousCount = timeline.querySelectorAll('.record-card').length;
+    visibleLimit += pageSize; refresh(false);
+    const firstNew = timeline.querySelectorAll('.record-card')[previousCount];
+    if (firstNew) {
+      firstNew.tabIndex = -1;
+      firstNew.scrollIntoView({behavior: 'instant', block: 'start'});
+      firstNew.focus({preventScroll: true});
+    }
+  });
   for (const pick of starterPicks) {
     const button = element('button', 'starter-choice');
     button.type = 'button';
@@ -780,7 +877,7 @@
     button.setAttribute('aria-pressed', 'false');
     button.setAttribute('aria-controls', 'starter-result');
     button.append(element('strong', '', pick.label), element('span', '', pick.description));
-    button.addEventListener('click', () => showStarter(pick.id, true));
+    button.addEventListener('click', () => navigate(() => showStarter(pick.id, true)));
     byId('starter-choices').append(button);
   }
   if (selectedStarter) {
@@ -791,4 +888,6 @@
   switchView(readingView);
   if (focusedRecord) showRecord(focusedRecord);
   revealAnchor(window.location.hash, true);
+  restoringHistory = false;
+  updateUrl();
 })();

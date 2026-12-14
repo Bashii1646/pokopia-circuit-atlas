@@ -26,6 +26,7 @@ if notice_path.exists():
         if is_visible(record) and record['id'] in policy['records']:
             record['version_notice']={**policy['default_notice'],**policy['records'][record['id']]}
 visible_records=[r for r in records if is_visible(r)]
+reader_copies=load_reader_copy(records)
 d['meta']['published_record_count']=len(visible_records)
 d['meta']['temporarily_hidden_count']=len(records)-len(visible_records)
 d['meta']['published_collection_counts']=dict(collections.Counter(r['record_kind'] for r in visible_records))
@@ -40,32 +41,27 @@ def card(r):
         return (f'<a id="{r["id"]}"></a>\n\n### 説明文を一時非表示\n\n'
                 'この記録は確認中です。本文は索引・検索・公開データから取り下げています。\n\n'
                 f'[原資料]({r["source_url"]}) · [訂正・掲載取り下げ](../CONTACT.md)（記録ID：{r["id"]}）')
+    r={**r,**reader_copies.get(r['id'],{})}
     date=r['date_jst'][:10]
     if r.get('date_end',date)!=date: date+=' 〜 '+r['date_end']
     kind='過去メモ' if r.get('record_kind')=='notebook' else '公開記事' if r.get('source_type')=='article' else '動画資料' if r.get('source_type')=='youtube' else '公開投稿・返信'
     author=r['author_name']+((' (@'+r['author']+')') if ':' not in r['author'] else '')
     out=[f'<a id="{r["id"]}"></a>',f'### {date} · {r["title"]}',
-      f'**{author}** · {kind} · {r["evidence_label"]}',r['summary'],
+      f'**{author}** · {kind}',r['summary'],
       '分類：'+ ' / '.join(labels[c] for c in r['categories']),
       '[原投稿・記事]('+r['source_url']+')']
     if r.get('version_notice'):
         notice=r['version_notice']
         version=notice.get('version_status_label') or ('使用Ver：'+notice['used_version'] if notice.get('used_version') else '使用Ver未確認')
         out.append('> **'+notice['label']+'**\n>\n> '+notice['text']+'\n>\n> '+version+' · [バージョンの注意点](../guide/water-versions.md)')
-    if r.get('source_review'):
-        out.append('確認経路：'+r['source_review']['text']+' [出典・取得方法の扱い](../RIGHTS.md)')
-        out.append('掲載文との照合範囲：'+r['source_review']['original_comparison'])
-    if r.get('source_browser_review'):
-        out.append('参照先の原投稿確認：'+r['source_browser_review']['text'])
-    if r.get('source_screenshot_review'):
-        out.append('提供画像による補助確認：'+r['source_screenshot_review']['text'])
-    if r.get('publication_review'):
-        out.append('以前未照合だった項目の点検記録：'+r['publication_review']['scope'])
     extras=[u for u in r['source_urls'] if u!=r['source_url']]
     if extras: out.append('補足・続き：'+' / '.join(f'[出典{i+2}]({u})' for i,u in enumerate(extras)))
     if r['relations']: out.append('関連：\n\n'+'\n'.join(f'- [{x["type"]}]({x["url"]})：{x.get("note","")}' for x in r['relations']))
     if r['notes']: out.append('読み方・条件：\n\n'+'\n'.join('- '+s for s in r['notes']))
-    out.append('<details>\n<summary>これまでの確認範囲</summary>\n\n'+r['review_scope']+'\n\n</details>')
+    scope=r.get('review_scope',[])
+    if isinstance(scope,str): scope=[scope]
+    if scope:
+        out.append('<details>\n<summary>資料の範囲</summary>\n\n'+'\n\n'.join(scope)+'\n\n</details>')
     out.append('[この記録の訂正・掲載取り下げ](../CONTACT.md)（記録ID：'+r['id']+'）')
     return '\n\n'.join(out)
 
@@ -89,7 +85,7 @@ by_author=collections.defaultdict(list)
 for r in visible_records: by_author[r['author']].append(r)
 authorlines=['# 作者別の参照先','[資料室トップ](README.md)','ここに名前があることは、全分野の発祥者という認定ではありません。投稿の著者・公開した工夫をたどる索引です。']
 for handle,rs in sorted(by_author.items(),key=lambda x:x[0].lower()):
-    authorlines.append('## '+rs[0]['author_name']+(' (@'+handle+')' if ':' not in handle else '')+'\n\n'+'\n'.join(f'- {r["date_jst"][:10]} [{r["title"]}](timeline/{r["date_jst"][:7]}.md#{r["id"]})' for r in rs))
+    authorlines.append('## '+rs[0]['author_name']+(' (@'+handle+')' if ':' not in handle else '')+'\n\n'+'\n'.join(f'- {r["date_jst"][:10]} [{reader_copies.get(r["id"],{}).get("title",r["title"])}](timeline/{r["date_jst"][:7]}.md#{r["id"]})' for r in rs))
 write('authors.md','\n\n'.join(authorlines))
 (ROOT/'docs').mkdir(exist_ok=True)
 write('docs/data.js','window.ATLAS_DATA = '+json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
