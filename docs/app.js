@@ -256,14 +256,11 @@
     contact.href = '#contact';
     contact.addEventListener('click', () => {
       const target = byId('contact-record');
-      if (target) { target.textContent = `対象：${record.title}（${record.id}）`; target.hidden = false; }
-      const issue = document.querySelector('#contact a[href*="issues/new"]');
-      if (issue) {
-        const url = new URL('https://github.com/Bashii1646/pokopia-circuit-atlas/issues/new');
-        url.searchParams.set('template', 'correction.yml');
-        url.searchParams.set('title', `訂正・取り下げ：${record.title}`);
-        url.searchParams.set('record', `${record.id}\n${record.source_url}`);
-        issue.href = url.href;
+      if (target) {
+        target.textContent = `対象：${record.title}（${record.id}）`;
+        const source = link('原投稿・資料のURL', primaryUrl);
+        if (source) target.append(document.createElement('br'), source);
+        target.hidden = false;
       }
     });
     card.append(contact);

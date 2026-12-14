@@ -365,7 +365,8 @@ if user_supplied_review_path.exists():
     check_user_supplied_review(user_supplied_review,source_ui_review if source_ui_review_path.exists() else {},rs,audit['records'],require)
 index=(ROOT/'docs/index.html').read_text(encoding='utf-8')
 require('id="contact"' in index and index.count('href="#contact"')>=2,'Contact must be accessible from header and footer')
-require('issues/new?template=correction.yml' in index and 'https://x.com/Bashii1646' in index,'Contact channels missing')
+require('https://x.com/Bashii1646' in index,'X contact channel missing')
+require('issues/new' not in index,'Unmonitored GitHub contact route remains')
 queue_path=ROOT/'data/research-queue.json'
 if queue_path.exists():
     queue=json.loads(queue_path.read_text(encoding='utf-8'))
