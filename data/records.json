@@ -12640,14 +12640,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:07:02.903792+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -13058,7 +13058,7 @@
       "categories": [
         "clock-timing"
       ],
-      "summary": "4月7日は窓1F／積み木2Fの可能性を述べ、4月8日は東西の積み木1F・窓／ハンドル0Fという予想へ移行。窓60個東西直列では目立つ遅延なしと報告した。",
+      "summary": "4月7日から8日の検証では、窓1F／積み木2Fという初期仮説から、東西では積み木約1F・窓／ハンドルは遅延がなさそうという推測へ変化。窓60個東西直列でも目立つ遅延なしと報告した。いずれも当時の推定。",
       "source_url": "https://x.com/Bashii1646/status/2041316784733913199",
       "source_urls": [
         "https://x.com/Bashii1646/status/2041316784733913199",
@@ -13091,14 +13091,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先5件のうち、本文確認4件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -13148,14 +13148,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -13611,14 +13611,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -14092,14 +14092,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -14467,14 +14467,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -14690,14 +14690,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -14798,14 +14798,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:09:46.162358+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -14963,14 +14963,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:12:33.643005+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15031,14 +15031,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:12:33.643005+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15137,14 +15137,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:12:33.643005+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15172,7 +15172,8 @@
       "notes": [
         "クラウド島限定、整理不可・取り出しのみの可能性・表示不具合を伴う注意を残す。回路の現行仕様とは分ける。",
         "本人の当時の手順報告",
-        "当人の公開報告。発祥・世界初の認定ではない。"
+        "当人の公開報告。発祥・世界初の認定ではない。",
+        "表示上限は未確認。表示不具合の注意では、らりほま氏の投稿を引用している。今回の本文点検には、その引用先本文の確認まで含めていない。"
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
@@ -15197,14 +15198,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:12:33.643005+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15353,14 +15354,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:12:33.643005+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15686,14 +15687,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:12:33.643005+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15738,14 +15739,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15849,14 +15850,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15906,14 +15907,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -15963,14 +15964,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16361,14 +16362,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16417,14 +16418,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16475,14 +16476,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16531,14 +16532,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16589,14 +16590,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16750,14 +16751,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -16809,14 +16810,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:17:57.412713+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17037,14 +17038,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:17:57.412713+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17291,14 +17292,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:17:57.412713+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17397,14 +17398,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:46:49.777037+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17510,14 +17511,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:46:23+00:00",
+        "checked_at": "2026-12-13T23:59:39.462882+00:00",
         "source_count": 8,
-        "body_read_count": 1,
+        "body_read_count": 7,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 7,
-        "text": "参照先8件のうち、本文確認1件、未着手7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先8件のうち、本文確認7件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17567,14 +17568,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:17:57.412713+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17616,14 +17617,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:17:57.413684+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17676,14 +17677,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:17:57.413684+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17788,14 +17789,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17847,14 +17848,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:43:01.473407+00:00",
+        "checked_at": "2026-12-13T23:20:31.653082+00:00",
         "source_count": 4,
-        "body_read_count": 1,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先4件のうち、本文確認1件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -17908,14 +17909,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:20:31.653082+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -18842,14 +18843,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:43:01.473407+00:00",
+        "checked_at": "2026-12-13T23:23:45.425082+00:00",
         "source_count": 14,
-        "body_read_count": 5,
+        "body_read_count": 13,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 9,
-        "text": "参照先14件のうち、本文確認5件、未着手9件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先14件のうち、本文確認13件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       },
       "version_notice": {
         "label": "8月5日より前：旧滝浮上農園／更新後の不成立報告あり",
@@ -18901,14 +18902,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:20:31.653082+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先2件のうち、本文確認1件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -19740,14 +19741,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:45:58.826876+00:00",
+        "checked_at": "2026-12-13T23:48:18.645991+00:00",
         "source_count": 3,
-        "body_read_count": 1,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先3件のうち、本文確認1件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -20046,14 +20047,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:56:54+00:00",
+        "checked_at": "2026-12-13T23:23:45.425082+00:00",
         "source_count": 3,
-        "body_read_count": 2,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先3件のうち、本文確認2件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -20251,14 +20252,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:20:31.653082+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -20627,7 +20628,8 @@
         "マグマへ置換する場合は流速が遅い。5種類の水源対応はこの時点では未設計。センサー範囲等の出典はだいふく氏・Lue_Luxion氏・まとめサイト。",
         "本人の公開制作・解説",
         "当人の公開報告。発祥・世界初の認定ではない。",
-        "参照・謝意・応用の関係は原文の明記に基づく。紹介者・応用者と参照先の作者を区別し、世界初や単独発祥の認定には使わない。"
+        "参照・謝意・応用の関係は原文の明記に基づく。紹介者・応用者と参照先の作者を区別し、世界初や単独発祥の認定には使わない。",
+        "モクロー時計による1時間ごとの切り替えは、プレイヤーが近くにいる間という投稿の条件を伴う。"
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
@@ -20645,14 +20647,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:20:31.653082+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -20705,14 +20707,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -20831,14 +20833,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:23:45.425082+00:00",
         "source_count": 7,
-        "body_read_count": 0,
+        "body_read_count": 7,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 7,
-        "text": "参照先7件のうち、本文確認0件、未着手7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先7件のうち、本文確認7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -20991,14 +20993,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 10,
-        "body_read_count": 0,
+        "body_read_count": 8,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 10,
-        "text": "参照先10件のうち、本文確認0件、未着手10件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 2,
+        "text": "参照先10件のうち、本文確認8件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -21041,14 +21043,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:23:45.425082+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -21150,14 +21152,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:25:58.850282+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -21610,7 +21612,8 @@
         "複数投稿をまとめた項目。参照期間 2026-05-05〜2026-05-06。後の訂正を含むため、全内容を初日の発見とは扱わない。",
         "投稿は水1マス約16Fの遅れと窓CTを利用。センサーが液体3マスを直接検知するのではなく、複数センサーの出力先が重なる説明。静的な水源アートとは別。",
         "本人の公開制作・因果説明",
-        "当人の公開報告。発祥・世界初の認定ではない。"
+        "当人の公開報告。発祥・世界初の認定ではない。",
+        "給電が届かない場合は、切替器を設置する前に窓などの中継を給電範囲内まで延ばす、という手順の条件がある。"
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
@@ -21627,14 +21630,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:29:49.339724+00:00",
         "source_count": 17,
-        "body_read_count": 0,
+        "body_read_count": 16,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 17,
-        "text": "参照先17件のうち、本文確認0件、未着手17件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先17件のうち、本文確認16件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -21730,14 +21733,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:25:58.850282+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22026,14 +22029,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:25:58.850282+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22243,14 +22246,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:25:58.850282+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先2件のうち、本文確認1件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22491,14 +22494,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:48:18.645991+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22555,14 +22558,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:29:49.339724+00:00",
         "source_count": 9,
-        "body_read_count": 0,
+        "body_read_count": 9,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 9,
-        "text": "参照先9件のうち、本文確認0件、未着手9件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先9件のうち、本文確認9件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22663,14 +22666,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 7,
-        "body_read_count": 0,
+        "body_read_count": 7,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 7,
-        "text": "参照先7件のうち、本文確認0件、未着手7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先7件のうち、本文確認7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22735,7 +22738,7 @@
         "basics",
         "clock-timing"
       ],
-      "summary": "5月7〜9日に窓とつみき/すなばを並べた1F差の重なりを検討。5月9日の追加試験では、単品の○△□判定は直列2個目以降へそのまま使えず、下流の受け取り方向で1パルス/2パルスが変わると結論。",
+      "summary": "5月7〜9日に窓とつみき／すなばの1F差の重なりを検討。単品の判定を直列2個目以降へそのまま適用できないと訂正し、最終の特定配置では、2経路の遅れが同じなら変化なし、違えば2パルスと説明した。一般性は未確定としている。",
       "source_url": "https://x.com/Bashii1646/status/2052379620742406325",
       "source_urls": [
         "https://x.com/Bashii1646/status/2052379620742406325",
@@ -22778,14 +22781,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 7,
-        "body_read_count": 0,
+        "body_read_count": 7,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 7,
-        "text": "参照先7件のうち、本文確認0件、未着手7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先7件のうち、本文確認7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22836,14 +22839,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -22935,14 +22938,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先2件のうち、本文確認1件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -23379,14 +23382,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:32:41.853724+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先2件のうち、本文確認1件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -23494,14 +23497,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:34:24.800917+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -23602,14 +23605,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:34:24.800917+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -23668,14 +23671,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:46:09.747423+00:00",
+        "checked_at": "2026-12-13T23:34:24.800917+00:00",
         "source_count": 9,
-        "body_read_count": 4,
+        "body_read_count": 8,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先9件のうち、本文確認4件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先9件のうち、本文確認8件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24410,14 +24413,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:56:54+00:00",
+        "checked_at": "2026-12-13T23:35:57.464334+00:00",
         "source_count": 6,
-        "body_read_count": 3,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先6件のうち、本文確認3件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24467,14 +24470,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:34:24.800917+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24525,14 +24528,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:35:57.464334+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24626,14 +24629,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:35:57.464334+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24677,14 +24680,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:37:19.450559+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24726,14 +24729,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:37:19.450559+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24783,14 +24786,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:37:19.450559+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24834,14 +24837,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:37:19.450559+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24884,14 +24887,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:37:19.450559+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -24941,14 +24944,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:37:19.450559+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25046,14 +25049,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:38:41.360363+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25098,14 +25101,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:38:41.360363+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先4件のうち、本文確認3件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25118,7 +25121,7 @@
       "categories": [
         "other-mechanisms"
       ],
-      "summary": "窓の開0・閉1で00→00、10/01→10、11→01という二進加算例。4bit惑星の間に独立給電の帰還部品を置くと、その停電で入力・桁上がりを無効化。別の読み出しでは消灯を1とし、消灯箇所だけ出力する。",
+      "summary": "窓の開0・閉1、入力は左→右、出力は手前→奥の順で、00→00、10/01→10、11→01という二進加算例。4bit惑星の間に独立給電の帰還部品を置くと、その停電で入力・桁上がりを無効化。別の読み出しでは消灯を1とし、消灯箇所だけ出力する。",
       "source_url": "https://x.com/Bashii1646/status/2056380642645123429",
       "source_urls": [
         "https://x.com/Bashii1646/status/2056380642645123429",
@@ -25157,14 +25160,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:41:39.487881+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25213,14 +25216,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25273,14 +25276,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:40:12.048074+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25377,14 +25380,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:40:12.048074+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25544,14 +25547,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:40:12.048074+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25783,14 +25786,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:41:39.487881+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25831,14 +25834,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:41:39.487881+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -25962,14 +25965,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:41:39.487881+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先5件のうち、本文確認4件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26061,14 +26064,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:42:48.882908+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26274,14 +26277,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:42:48.882908+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26338,14 +26341,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:48:18.645991+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26451,14 +26454,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:44:11.605835+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26507,14 +26510,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:44:11.605835+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26565,14 +26568,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:44:11.605835+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先3件のうち、本文確認2件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26801,14 +26804,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:45:26.022687+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26857,14 +26860,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:45:26.022687+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26919,14 +26922,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:46:49.777037+00:00",
         "source_count": 7,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 7,
-        "text": "参照先7件のうち、本文確認0件、未着手7件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先7件のうち、本文確認6件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -26972,14 +26975,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:46:49.777037+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -27285,14 +27288,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:46:49.777037+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -27344,14 +27347,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -27400,14 +27403,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:46:49.777037+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -27698,14 +27701,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:59:39.462882+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -27755,14 +27758,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:48:18.645991+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -28308,14 +28311,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:49:52.180983+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -28428,14 +28431,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -28734,14 +28737,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:49:52.180983+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先4件のうち、本文確認3件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -28843,14 +28846,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -28900,14 +28903,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:49:52.180983+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -28963,14 +28966,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:59:39.462882+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -29019,14 +29022,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:51:19.679131+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -29059,7 +29062,8 @@
         "当人の公開報告。発祥・世界初の認定ではない。",
         "複数投稿をまとめた項目。参照期間 2026-08-06〜2026-08-28。後の訂正を含むため、全内容を初日の発見とは扱わない。",
         "CT32Fと自動出力までの38秒7Fを混同しない。初投稿は「ぽい」という留保付き。録画Fと内部Fは分ける。",
-        "本人の測定報告・暫定値"
+        "本人の測定報告・暫定値",
+        "補足出典のうち8月19日の投稿は、ふよふよマーイーカのCTを5秒52F（約5.867秒）とする別家具の暫定測定。オルゴールのCT・自動停止時間の根拠とは区別する。"
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
@@ -29084,14 +29088,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:56:54+00:00",
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 6,
-        "body_read_count": 3,
+        "body_read_count": 6,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先6件のうち、本文確認3件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先6件のうち、本文確認6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -29142,14 +29146,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:46:23+00:00",
+        "checked_at": "2026-12-13T23:51:19.679131+00:00",
         "source_count": 3,
-        "body_read_count": 1,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先3件のうち、本文確認1件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -29946,14 +29950,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:56:54+00:00",
+        "checked_at": "2026-12-13T23:51:19.679131+00:00",
         "source_count": 2,
-        "body_read_count": 1,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先2件のうち、本文確認1件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -30006,14 +30010,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": "2026-12-13T22:56:54+00:00",
+        "checked_at": "2026-12-13T23:53:05.801365+00:00",
         "source_count": 3,
-        "body_read_count": 1,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先3件のうち、本文確認1件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -30162,14 +30166,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:53:05.801365+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -30283,14 +30287,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:53:05.801365+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先4件のうち、本文確認3件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -30482,14 +30486,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:59:39.462882+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -30651,14 +30655,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:59:39.462882+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -30828,14 +30832,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:59:39.462882+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -31050,14 +31054,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先2件のうち、本文確認1件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -31156,14 +31160,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -31448,14 +31452,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 6,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 6,
-        "text": "参照先6件のうち、本文確認0件、未着手6件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 5,
+        "text": "参照先6件のうち、本文確認1件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -31505,14 +31509,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -32618,14 +32622,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -33039,14 +33043,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 4,
+        "text": "参照先5件のうち、本文確認1件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -33283,14 +33287,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:01:16.588634+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -33339,14 +33343,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -33504,14 +33508,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -33900,14 +33904,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -34012,14 +34016,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35219,14 +35223,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:02:48.350833+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35354,14 +35358,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:04:14.001373+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 1,
+        "text": "参照先3件のうち、本文確認2件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35690,14 +35694,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:04:14.001373+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35747,14 +35751,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:04:14.001373+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35804,14 +35808,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:04:14.001373+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35860,14 +35864,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:04:14.001373+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -35994,14 +35998,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-13T23:15:05.517167+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 4,
+        "text": "参照先5件のうち、本文確認1件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36111,14 +36115,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:06:58.511920+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36168,14 +36172,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:06:58.511920+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36285,14 +36289,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:06:58.511920+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36343,14 +36347,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:08:28.995566+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36400,14 +36404,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:06:58.511920+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36459,14 +36463,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:08:28.995566+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36515,14 +36519,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:06:58.511920+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36668,14 +36672,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:08:28.995566+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36785,14 +36789,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:08:28.995566+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -36931,14 +36935,14 @@
         "original_comparison": "保存資料の範囲で部分照合"
       },
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:08:28.995566+00:00",
         "source_count": 5,
-        "body_read_count": 0,
+        "body_read_count": 5,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 5,
-        "text": "参照先5件のうち、本文確認0件、未着手5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先5件のうち、本文確認5件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -37103,14 +37107,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -37159,14 +37163,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -37324,14 +37328,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -37380,14 +37384,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -37585,14 +37589,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -37949,14 +37953,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38007,14 +38011,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:09:54.448894+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38119,14 +38123,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:11:15.742513+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38176,14 +38180,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38210,7 +38214,8 @@
       "notes": [
         "全アイテム・配置の網羅結果ではない。額縁と同じ扱いという説明は推測。",
         "本人の簡易検証と訂正",
-        "当人の公開報告。発祥・世界初の認定ではない。"
+        "当人の公開報告。発祥・世界初の認定ではない。",
+        "補足出典の12月9日夜の投稿は、箱・ラック・ラック・箱と重ねて収納内容を見せつつ誤操作を避ける配置例。センサーの入出力を検証した本文とは区別する。"
       ],
       "origin_status": "公開報告の記録。単独の発祥認定ではない。",
       "record_kind": "notebook",
@@ -38235,14 +38240,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 4,
-        "body_read_count": 0,
+        "body_read_count": 4,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 4,
-        "text": "参照先4件のうち、本文確認0件、未着手4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先4件のうち、本文確認4件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38390,14 +38395,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:11:15.742513+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38503,14 +38508,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:11:15.742513+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38560,14 +38565,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38619,14 +38624,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 3,
-        "body_read_count": 0,
+        "body_read_count": 3,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 3,
-        "text": "参照先3件のうち、本文確認0件、未着手3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先3件のうち、本文確認3件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38676,14 +38681,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 2,
-        "body_read_count": 0,
+        "body_read_count": 2,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 2,
-        "text": "参照先2件のうち、本文確認0件、未着手2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先2件のうち、本文確認2件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38732,14 +38737,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -38789,14 +38794,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39149,14 +39154,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:12:44.149460+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39209,14 +39214,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39268,14 +39273,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39324,14 +39329,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39429,14 +39434,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39485,14 +39490,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39541,14 +39546,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39597,14 +39602,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39654,14 +39659,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {
@@ -39710,14 +39715,14 @@
       },
       "publication_status": "published",
       "source_browser_review": {
-        "checked_at": null,
+        "checked_at": "2026-12-14T00:14:05.204931+00:00",
         "source_count": 1,
-        "body_read_count": 0,
+        "body_read_count": 1,
         "partial_count": 0,
         "unavailable_count": 0,
         "pending_retry_count": 0,
-        "not_reviewed_count": 1,
-        "text": "参照先1件のうち、本文確認0件、未着手1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
+        "not_reviewed_count": 0,
+        "text": "参照先1件のうち、本文確認1件。添付媒体の全編・全返信・過去の取得許諾は別の確認事項です。"
       }
     },
     {

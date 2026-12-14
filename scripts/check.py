@@ -225,6 +225,57 @@ if source_ui_review_path.exists():
     source_ui_review=json.loads(source_ui_review_path.read_text(encoding='utf-8'))
     check_source_browser_review(source_ui_review,sources,audit['sources'],rs,audit['records'],audit.get('browser_ui_source_counts'),require)
 
+def check_remaining_browser_review(ledger,browser_ledger,check):
+    """Verify the fixed chronological 423-source pass against actual observations."""
+    ids=ledger.get('source_ids',[])
+    statuses=set(browser_ledger.get('status_labels',{}))
+    check(len(ids)==len(set(ids))==ledger.get('target_count')==423,'Remaining Edge target coverage mismatch')
+    check(hashlib.sha256(('\n'.join(ids)+'\n').encode()).hexdigest()=='0da595fbe925823901639a85f63aeb19b11d12c32b51081e34c82e5a148b4a7f','Remaining Edge fixed target order changed')
+    check(set(ids)<=set(browser_ledger.get('followup_targets',{}).get('source_ids',[])),'Remaining Edge targets are outside the original follow-up')
+    check(ledger.get('status_labels')==browser_ledger.get('status_labels'),'Remaining Edge status labels drift')
+    check(bool(ledger.get('scope') and ledger.get('scope_note')),'Remaining Edge review lacks scope')
+    baseline=ledger.get('baseline',{})
+    check(baseline.get('git_commit')==ledger.get('baseline_git_commit')=='d568252f2ee28d9eacd7241106a8a7c12ef904ca','Remaining Edge baseline commit changed')
+    check(baseline.get('source_ui_sha256')=='2aebd1334291a02870e81db86a1360f56ccd23fafcdf345572b6a9ba9a208e0b','Remaining Edge baseline source ledger changed')
+    check(baseline.get('target_manifest_sha256')==ledger.get('target_manifest_sha256')=='416cc004ad32c7d80348b92a1cced3b6d6ad88007895575e04b08bb8a374dfec','Remaining Edge baseline manifest changed')
+    check(baseline.get('target_count')==423 and baseline.get('global_body_read')==306 and baseline.get('previous_followup_563_body_read')==140 and baseline.get('previous_primary_and_supplement_confirmed')==166,'Remaining Edge baseline counts changed')
+    check(Counter(baseline.get('global_status_counts',{}))==Counter(body_read=306,not_attempted=885,unavailable_after_5_attempts=2),'Remaining Edge baseline global status changed')
+    check(Counter(baseline.get('prior_563_status_counts',{}))==Counter(body_read=140,not_attempted=423),'Remaining Edge baseline follow-up status changed')
+    scope=browser_ledger.get('remaining_targets',{})
+    for field in ['target_count','source_ids','baseline_git_commit','target_manifest_sha256','status_counts','scope']:
+        check(ledger.get(field)==scope.get(field),'Remaining Edge global ledger '+field+' drift')
+    rows=ledger.get('sources',[])
+    check([row.get('source_id') for row in rows]==ids,'Remaining Edge row order/coverage drift')
+    source_map={row.get('source_id'):row for row in browser_ledger.get('sources',[])}
+    counts=Counter()
+    for row in rows:
+        key=row.get('source_id'); prefix='Remaining Edge '+str(key)+': '
+        source=source_map.get(key,{})
+        info=source.get('browser_ui',{})
+        observations=[o for o in info.get('observations',[]) if o.get('origin','').startswith('followup:remaining_423:')]
+        check(row.get('url')==source.get('url') and source_key(row.get('url'))==key,prefix+'source identity drift')
+        check(row.get('status')==info.get('status') and row.get('status') in statuses,prefix+'status drift')
+        check(row.get('observation_ids')==[o.get('observation_id') for o in observations],prefix+'observation references drift')
+        check(row.get('checked_at')==(observations[-1].get('checked_at') if observations else None),prefix+'last observation date drift')
+        check(bool(observations)==(row.get('status')!='not_attempted'),prefix+'attempt status lacks this-pass evidence')
+        for observation in observations:
+            check(bool(observation.get('checked_at') and observation.get('checked_at_utc')),prefix+'observation date missing')
+            if observation.get('outcome') in {'body_read','body_partial'}:
+                parts=observation.get('observed_parts',[])
+                check(any('本文' in part for part in parts),prefix+'body not included in observed parts')
+                check(any(any(token in part for token in ['投稿ID','ポストID','原投稿URL','投稿URL']) or part=='同IDの編集履歴リンク' for part in parts),prefix+'post identity not observed')
+        if row.get('status')=='body_read':
+            check(any(o.get('outcome')=='body_read' for o in observations),prefix+'confirmation lacks this-pass body reading')
+        counts[row.get('status')]+=1
+    check(set(ledger.get('status_counts',{}))==statuses,'Remaining Edge status keys mismatch')
+    check(counts==Counter(ledger.get('status_counts',{})),'Remaining Edge status totals mismatch')
+
+remaining_ui_review_path=ROOT/'data/remaining-ui-review.json'
+if remaining_ui_review_path.exists():
+    remaining_ui_review=json.loads(remaining_ui_review_path.read_text(encoding='utf-8'))
+    require(source_ui_review_path.exists(),'Remaining Edge review requires the global browser ledger')
+    check_remaining_browser_review(remaining_ui_review,source_ui_review if source_ui_review_path.exists() else {},require)
+
 def check_user_supplied_review(ledger,browser_ledger,record_rows,record_audit_rows,check):
     """Keep screenshot context evidence separate from verified source URLs."""
     observations=ledger.get('observations',[])
