@@ -38,7 +38,7 @@
           <a class="primary-link" href="#history-results" data-history-start>年表をすぐ読む</a>
           <a class="secondary-link" href="#find-tools" data-open-find>目的から探す</a>
         </div>
-        <a class="hero-path-link" href="#paths-view" data-open-paths>回路の改良・派生をたどる →</a>
+        <a class="hero-path-link" href="#paths-view" data-open-paths>仕組みの比較と改良をたどる →</a>
         <p class="hero-stats"><span><strong id="record-total">—</strong>件の投稿・記事</span><span><strong id="author-total">—</strong>人の投稿者</span></p>
       </div>
     </section>
@@ -102,7 +102,7 @@
 
       <div class="reading-switch" role="group" aria-label="読み方を選ぶ">
         <button type="button" data-view="timeline" aria-pressed="true">投稿の年表</button>
-        <button type="button" data-view="paths" aria-pressed="false">改良・派生の流れ</button>
+        <button type="button" data-view="paths" aria-pressed="false">比較・改良の流れ</button>
       </div>
 
       <div id="timeline-view">
@@ -165,14 +165,21 @@
       </div>
       <section id="paths-view" aria-labelledby="paths-title" hidden>
         <div id="paths-intro">
-          <h2 id="paths-title">改良・派生の流れをたどる</h2>
-          <p>似た記録を一緒に読むと、小型化・部品の置き換え・訂正が見えてきます。使いたい仕組みから選んでみてください。</p>
+          <h2 id="paths-title">仕組みの比較と改良をたどる</h2>
+          <p>同じ目的の別案、小型化、部品の置き換え、後から分かった条件や訂正をまとめています。使いたい仕組みから選んでみてください。</p>
           <p class="path-reading-note">新しい構成が、いつも自分に合うとは限りません。必要な部品や条件も比べてみましょう。</p>
           <label for="path-search">流れを探す</label>
           <input id="path-search" type="search" placeholder="例：時計、蓄積、収穫" autocomplete="off">
+          <details id="path-filter-tools"><summary>ジャンル・違い・並び順を選ぶ</summary><div class="path-filters">
+            <label>ジャンル<select id="path-category"><option value="">すべて</option></select></label>
+            <label>どんな違いを読みたい？<select id="path-change"><option value="">すべて</option><option value="improvement">改良・小型化</option><option value="alternative">別案・比較・部品置換</option><option value="correction">訂正・制約</option><option value="verification">測定・検証</option></select></label>
+            <label>並び順<select id="path-sort"><option value="oldest">始まりが古い順</option><option value="latest">続きが新しい順</option></select></label>
+          </div></details>
+          <button id="path-reset" class="path-back" type="button" hidden>流れの絞り込みを解除</button>
           <p id="paths-count" role="status" aria-live="polite"></p>
         </div>
         <div id="path-directory" class="path-directory"></div>
+        <button id="path-more" class="load-more" type="button" hidden>続きを表示する</button>
         <div id="path-detail" tabindex="-1" hidden></div>
       </section>
       <noscript><p class="noscript-note">検索と年表の表示にはJavaScriptが必要です。<a href="https://github.com/Bashii1646/pokopia-circuit-atlas">GitHubの資料一覧</a>からも読むことができます。</p></noscript>
@@ -191,7 +198,7 @@
   </main>
 
   <dialog id="record-dialog" aria-labelledby="record-dialog-title">
-    <div class="record-dialog-head"><h2 id="record-dialog-title">記録を読む</h2><button id="record-dialog-close" type="button">閉じる</button></div>
+    <div class="record-dialog-head"><h2 id="record-dialog-title">記録を読む</h2><button id="record-dialog-back" type="button" hidden>← 前の記録</button><button id="record-dialog-close" type="button">閉じる</button></div>
     <div id="record-dialog-body"></div>
   </dialog>
 

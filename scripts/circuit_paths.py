@@ -62,7 +62,9 @@ def validate_circuit_paths(document, records):
             if not is_visible(record):
                 raise ValueError(f'{path_id}: hidden record in path: {record_id}')
             try:
-                moment = datetime.fromisoformat(record['date_jst'].replace('Z', '+00:00')).timestamp()
+                date_value = record['date_jst'].replace('Z', '+00:00')
+                date_value = re.sub(r'([+-]\d{2})(\d{2})$', r'\1:\2', date_value)
+                moment = datetime.fromisoformat(date_value).timestamp()
             except (KeyError, TypeError, ValueError) as error:
                 raise ValueError(f'{path_id}: undated step: {record_id}') from error
             if previous_time is not None and moment < previous_time:

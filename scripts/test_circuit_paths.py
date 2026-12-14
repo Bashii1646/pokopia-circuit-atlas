@@ -26,6 +26,13 @@ class CitedParentTests(unittest.TestCase):
     def test_handle_and_domain_aliases_preserve_same_post(self):
         self.assertEqual(validate_circuit_paths(self.document, self.records), self.document['paths'])
 
+    def test_compact_timezone_offset_preserves_chronology(self):
+        self.records[1]['date_jst'] = '2026-03-02T09:00:00+0900'
+        self.assertEqual(validate_circuit_paths(self.document, self.records), self.document['paths'])
+        self.records[1]['date_jst'] = '2026-02-28T09:00:00+0900'
+        with self.assertRaisesRegex(ValueError, 'must be chronological'):
+            validate_circuit_paths(self.document, self.records)
+
     def test_wrong_post_in_relations_does_not_support_parent(self):
         self.records[1]['relations'][0]['url'] = 'https://x.com/NewHandle/status/99999'
         with self.assertRaisesRegex(ValueError, 'lacks a cited parent source'):

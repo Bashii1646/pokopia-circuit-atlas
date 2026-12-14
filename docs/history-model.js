@@ -24,7 +24,7 @@
     }
     if (!primary) return null;
     const path = url.pathname.replace(/\/+$/, '');
-    if (!path || /\/(?:search|explore|hashtag|profile|profiles|users?|author|authors|channel)(?:\/|$)/i.test(path)) return null;
+    if (!path || (host !== 'note.com' && /\/(?:search|explore|hashtag|profile|profiles|users?|author|authors|channel)(?:\/|$)/i.test(path))) return null;
     if (/^\/@/.test(path)) return null;
     if (host === 'note.com' && !/^\/[^/]+\/n\/[^/]+$/.test(path)) return null;
     if (host === 'github.com' && path.split('/').filter(Boolean).length < 2) return null;
@@ -80,5 +80,41 @@
       })]));
   }
 
-  return {canonicalSource, buildOverlapIndex};
+  // Resolve only explicit links, in both directions. No topic similarity or date inference.
+  function buildReferenceIndex(records) {
+    const visible = records.filter((record) => record && record.id && record.publication_status !== 'temporarily_hidden');
+    const sources = new Map();
+    const index = new Map(visible.map((record) => [record.id, {outgoing: [], incoming: []}]));
+    const order = new Map(visible.map((record) => [record.id, record.date_jst || record._date || '']));
+    for (const record of visible) {
+      const key = canonicalSource(record.source_url, true);
+      if (!key) continue;
+      if (!sources.has(key)) sources.set(key, []);
+      sources.get(key).push(record.id);
+    }
+    for (const record of visible) {
+      const seen = new Set();
+      const relations = Array.isArray(record._relations) ? record._relations : record.relations;
+      for (const relation of Array.isArray(relations) ? relations : []) {
+        if (!relation || typeof relation !== 'object') continue;
+        const key = canonicalSource(relation.url, true);
+        if (!key) continue;
+        for (const target of sources.get(key) || []) {
+          if (target === record.id || seen.has(`${target}:${relation.type}`)) continue;
+          seen.add(`${target}:${relation.type}`);
+          const entry = {type: relation.type || '関連', note: relation.note || '', url: relation.url};
+          index.get(record.id).outgoing.push({...entry, record_id: target});
+          index.get(target).incoming.push({...entry, record_id: record.id});
+        }
+      }
+    }
+    const compare = (a, b) => order.get(a.record_id).localeCompare(order.get(b.record_id)) || a.record_id.localeCompare(b.record_id);
+    for (const connections of index.values()) {
+      connections.outgoing.sort(compare);
+      connections.incoming.sort(compare);
+    }
+    return index;
+  }
+
+  return {canonicalSource, buildOverlapIndex, buildReferenceIndex};
 });
