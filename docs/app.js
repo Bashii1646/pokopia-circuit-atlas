@@ -274,8 +274,6 @@
         content.append(element('span', 'detail-label', '出典・保存資料の追加点検（2026年12月14日）'));
         content.append(element('p', '', `掲載文との照合範囲：${record.source_review.original_comparison}`));
         content.append(element('p', '', record.source_review.text));
-        content.append(element('p', '', '取得方法の許諾・規約適合、第三者素材の再配布許諾は未確認です。本文の保存や内容の照合とは区別しています。'));
-        content.append(link('出典と取得方法の扱い', 'https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/RIGHTS.md'));
       }
       if (record.source_browser_review) {
         content.append(element('span', 'detail-label', '参照先の原投稿確認'));
