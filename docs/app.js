@@ -2,6 +2,21 @@
   'use strict';
 
   const byId = (id) => document.getElementById(id);
+  function revealAnchor(hash, scroll = false) {
+    let id;
+    try { id = decodeURIComponent(hash.slice(1)); } catch (_) { return; }
+    const target = byId(id);
+    if (!target) return;
+    for (let node = target; node; node = node.parentElement) {
+      if (node.tagName === 'DETAILS') node.open = true;
+    }
+    if (scroll) target.scrollIntoView({behavior: 'instant', block: 'start'});
+  }
+  document.addEventListener('click', (event) => {
+    const anchor = event.target.closest('a[href^="#"]');
+    if (anchor && !event.defaultPrevented) revealAnchor(anchor.getAttribute('href'));
+  });
+  window.addEventListener('hashchange', () => revealAnchor(window.location.hash, true));
   const data = window.ATLAS_DATA;
   const timeline = byId('timeline');
   const pageSize = 24;
@@ -57,6 +72,7 @@
     byId('results-count').textContent = '資料を読み込めませんでした。ページを開き直してください。';
     byId('filter-form').hidden = true;
     byId('category-chips').hidden = true;
+    revealAnchor(window.location.hash, true);
     return;
   }
 
@@ -410,7 +426,6 @@
     byId('find-tools').open = false;
   });
   for (const entry of document.querySelectorAll('[data-open-find]')) entry.addEventListener('click', () => { byId('find-tools').open = true; });
-  for (const entry of document.querySelectorAll('a[href="#reading-rules"]')) entry.addEventListener('click', () => { byId('reading-rules').open = true; });
   for (const button of document.querySelectorAll('[data-purpose]')) button.addEventListener('click', () => {
     clearTimeout(searchTimer);
     for (const [key, field] of Object.entries(fields)) field.value = key === 'sort' ? 'oldest' : '';
@@ -425,4 +440,5 @@
   byId('empty-reset').addEventListener('click', () => { resetFilters(); fields.q.focus(); });
   byId('load-more').addEventListener('click', () => { visibleLimit += pageSize; refresh(false); });
   refresh(false);
+  revealAnchor(window.location.hash, true);
 })();

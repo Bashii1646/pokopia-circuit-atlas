@@ -19,7 +19,7 @@
     </a>
     <nav aria-label="メインナビゲーション">
       <a href="#read-first">読み方</a>
-      <a href="#history-results" data-history-start>歴史を読む</a>
+      <a href="#history-results" data-history-start>年表</a>
       <a href="#find-tools" data-open-find>探す</a>
       <a href="#contact">訂正・取り下げ</a>
     </nav>
@@ -28,49 +28,31 @@
   <main>
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
-        <p class="eyebrow">Xの投稿・返信からたどる、ぽこあの歴史</p>
-        <h1 id="page-title">発見から、次の工夫へ。<br>ぽこあの歩みをたどる。</h1>
-        <p class="hero-description"><strong>回路・ギミック・アイテム・その他仕様。</strong><br>Xで共有された投稿と返信を、発売当時から時系列にまとめた歴史資料室です。</p>
-        <p class="hero-purpose">試作、検証、訂正、改良の歩みを読みながら、<br class="desktop-break"><strong>いまの自分に合う仕組みやアイデア</strong>を見つけてください。</p>
-        <p class="hero-description"><strong>ご自身の投稿・作品の掲載を希望されない方へ：</strong>Xでの返信またはメッセージ（DM）でご連絡ください。<a href="#contact">連絡先・取り下げの案内</a></p>
+        <p class="eyebrow">回路・ギミック・アイテム・仕様</p>
+        <h1 id="page-title">ぽこあの工夫を、<br>歴史から探そう。</h1>
+        <p class="hero-description">いろいろな作者の発見・検証・改良を、原投稿へのリンク付きでたどる資料室です。</p>
         <div class="hero-actions">
-          <a class="primary-link" href="#history-results" data-history-start>発売当時から歴史を読む</a>
-          <a class="secondary-link" href="#find-tools" data-open-find>自分に合うものを探す</a>
+          <a class="primary-link" href="#history-results" data-history-start>年表をすぐ読む</a>
+          <a class="secondary-link" href="#find-tools" data-open-find>目的から探す</a>
         </div>
+        <p class="hero-stats"><span><strong id="record-total">—</strong>件の投稿・記事</span><span><strong id="author-total">—</strong>人の投稿者</span></p>
       </div>
-      <aside class="collection-note" aria-label="この資料室について">
-        <p class="note-kicker">このサイトで読めること</p>
-        <p class="note-title">いつ、誰が、何を試し、<br>どう変わってきたか。</p>
-        <ul class="history-themes"><li>発見・試作の記録</li><li>検証と、後からわかった訂正</li><li>ほかの人の工夫や応用へのつながり</li></ul>
-        <div class="collection-stats">
-          <div><strong id="record-total">—</strong><span>投稿・返信・記事</span></div>
-          <div><strong id="author-total">—</strong><span>年表の投稿者</span></div>
-        </div>
-      </aside>
     </section>
 
     <section class="guide-section" id="read-first" aria-labelledby="guide-title">
       <div class="section-heading">
-        <div><h2 id="guide-title">歴史を読み、自分の「使いたい」へ。</h2></div>
+        <div><h2 id="guide-title">読む前のご案内</h2></div>
       </div>
-      <div class="guide-grid">
-        <a class="guide-card" href="#history-results" data-history-start>
-          <div><h3>古い順にたどる</h3><p>どんな発見があり、どう試され、改良されてきたのかを読む。</p></div>
-        </a>
-        <a class="guide-card" href="#find-tools" data-open-find>
-          <div><h3>気になるものを見つける</h3><p>やりたいことやアイテム名で絞り、自分に合いそうな工夫を探す。</p></div>
-        </a>
-        <a class="guide-card" href="#reading-rules">
-          <div><h3>元の投稿で確かめる</h3><p>配置や動く条件、後日の訂正を読み、使いたい場面に合うか考える。</p></div>
-        </a>
-      </div>
-      <aside class="sharing-note" id="sharing-sources" aria-labelledby="sharing-title">
-        <h3 id="sharing-title">参考にして投稿する方へのお願い</h3>
+      <details class="intro-detail sharing-note" id="sharing-sources">
+        <summary id="sharing-title"><strong>参考にして投稿する方へ</strong><span>元投稿の引用、または参照元のリンクと作者名をお願いします。</span></summary>
+        <div class="intro-detail-body">
         <p>この資料室で見つけた回路・ギミック・検証などを参考に、X・動画・ブログなどで投稿するときは、<strong>元の投稿を引用するか、参照元のリンクと作者名を添えてください。</strong></p>
         <p>改良・応用した場合も、参考にした部分と自分の工夫が分かるようにしていただけるとうれしいです。資料室のリンクだけでなく、実際に参考にした作者の投稿へたどれる形でお願いします。</p>
-      </aside>
-      <aside class="version-notice" id="water-versions" aria-labelledby="water-version-title">
-        <h3 id="water-version-title">水運搬：8月5日より前の記録に注意</h3>
+        </div>
+      </details>
+      <details class="intro-detail version-notice" id="water-versions">
+        <summary id="water-version-title"><strong>水運搬：8月5日より前の記録に注意</strong><span>第1弾DLC後は挙動が変化。古い作例は現在の再現性を確認してください。</span></summary>
+        <div class="intro-detail-body">
         <p><strong>第1弾DLC配信日（2026年8月5日）より前の、水でアイテムを運ぶ作例が対象です。</strong>更新後は運搬の挙動が変わっているため、当時の配置や測定値をそのまま使えるとは限りません。8月5日当日と、それ以降の記録には一律の旧方式注意枠を付けていません。</p>
         <p>後日の失敗・訂正は各記録に残しています。複数時期をまとめたメモでは古い方式の部分だけを対象にします。投稿日から使用Verを決めたり、注意枠のない方式の動作を保証したりするものではありません。</p>
         <details class="version-history">
@@ -85,10 +67,13 @@
           <p><strong>説明の訂正は、ゲームの更新とは限りません。</strong><a href="https://note.com/hya_sa/n/n3d5255c4f947" target="_blank" rel="noopener noreferrer">水流モデルの29→31への訂正</a>は作者の検証・説明の改訂です。<a href="https://note.com/hya_sa/n/n5ce548a8552e" target="_blank" rel="noopener noreferrer">中級編のVer.2.0.1表記</a>も作者の記載として扱い、別の実演へ推定適用しません。</p>
           <a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/water-versions.md" target="_blank" rel="noopener noreferrer">出典と詳しい整理（GitHub）</a>
         </details>
-      </aside>
+        </div>
+      </details>
+      <a class="intro-contact" href="#contact"><strong>掲載を希望されない方へ</strong><span>返信・メッセージ（DM）でご連絡ください。連絡先・取り下げの案内 →</span></a>
       <details class="reading-rules" id="reading-rules">
-        <summary>はじめての方へ：記録の読み方</summary>
+        <summary>この資料室について・記録の読み方</summary>
         <div class="rules-content">
+          <p>回路・ギミック・アイテム・その他仕様に関するXの投稿と返信を、発売当時から古い順にまとめています。いつ、誰が、何を試し、どう変わってきたかを読みながら、自分に合う仕組みやアイデアを探すための資料室です。</p>
           <p><strong>歴史として読む：</strong>当時の発見や試作、後日の訂正・改良を残しています。古い記録には、現在のゲームでは条件が変わったものもあります。</p>
           <p><strong>前後の投稿も読む：</strong>「前後の投稿・参考元」から、本人の補足や別の作者による工夫へ進めます。確認できたつながりを掲載しています。</p>
           <p><strong>確認状況を見る：</strong>原投稿画面で確認した本文と、以前の保存資料による確認を区別しています。過去にミラーで保存した出典も、その後に原投稿を確認した場合があります。参照先ごとの確認件数と、画像・動画の確認範囲は各記録をご覧ください。本文を確認できたことと、取得方法の許諾は別です。</p>
