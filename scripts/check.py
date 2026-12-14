@@ -7,6 +7,7 @@ from collections import Counter
 from urllib.parse import urlparse,unquote
 from publication_policy import is_visible
 from reader_copy import load_reader_copy
+from circuit_paths import load_circuit_paths
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
 rs=d['records']; errors=[]
@@ -390,6 +391,10 @@ reader_static=(ROOT/'docs/reader-copy.js').read_text(encoding='utf-8')
 require(reader_static.startswith('window.ATLAS_READER_COPY = '),'Missing reader copy assignment')
 if reader_static.startswith('window.ATLAS_READER_COPY = '):
     require(json.loads(reader_static.removeprefix('window.ATLAS_READER_COPY = ').strip().removesuffix(';'))==load_reader_copy(rs),'Generated reader copy differs from approved copy')
+paths_static=(ROOT/'docs/circuit-paths.js').read_text(encoding='utf-8')
+require(paths_static.startswith('window.ATLAS_CIRCUIT_PATHS = '),'Missing circuit paths assignment')
+if paths_static.startswith('window.ATLAS_CIRCUIT_PATHS = '):
+    require(json.loads(paths_static.removeprefix('window.ATLAS_CIRCUIT_PATHS = ').strip().removesuffix(';'))==load_circuit_paths(rs),'Generated circuit paths differ from curated paths')
 if errors:
     print('\n'.join(errors)); raise SystemExit(1)
 print(f'PASS: {len(rs)} records, chronological order, categories, source URLs, privacy markers, Markdown links, follow-up queue and static reader data.')

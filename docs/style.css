@@ -310,3 +310,74 @@ input[type="search"],select,.sort-field select{font-size:16px;height:46px}select
   .site-header nav{justify-content:flex-start;gap:18px}
 }
 @media print{.hero{padding:20px 0}.hero-actions{display:none}}
+
+/* Reading a circuit's history stays vertical on phones. */
+.hero-path-link{display:inline-block;font-size:14px;font-weight:650;padding:12px 0 2px;min-height:44px}
+.reading-switch{display:flex;gap:8px;margin:0 0 22px;padding:5px;background:#e8ece3;border-radius:10px;max-width:520px}
+.reading-switch button{flex:1;min-height:48px;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--body);font-size:15px;font-weight:650;padding:10px}
+.reading-switch button[aria-pressed="true"]{background:var(--white);border-color:#c0cebd;color:var(--green);box-shadow:0 2px 6px #26392b0a}
+#paths-view,#path-detail,.path-step{scroll-margin-top:20px}
+#paths-intro{max-width:760px;margin-bottom:22px}
+#paths-intro h2,#path-detail>h2{font-size:25px;line-height:1.6;margin-bottom:12px}
+#paths-intro>p,.path-description{font-size:16px;line-height:1.9}
+.path-reading-note{font-size:14px!important;color:var(--muted);line-height:1.8;border-left:2px solid #b3c2ae;padding-left:12px;margin:16px 0 22px}
+#path-search{display:block;border:1px solid #b8c6b4;border-radius:8px;background:var(--white);padding:0 14px;max-width:560px;font-size:16px}
+#paths-count{font-size:13px!important;margin:10px 0 0;color:var(--muted)}
+.path-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.path-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0}
+.path-card h3{font-size:19px;line-height:1.7;margin-bottom:10px}
+.path-card p{font-size:15px;line-height:1.85;margin-bottom:14px}
+.path-card .path-meta{font-size:12px;color:var(--muted);margin-bottom:8px}
+.path-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;margin-bottom:12px}
+.path-role{display:inline-block;font-size:12px;line-height:1.6;color:#496047;background:#eef2e8;border-radius:5px;padding:3px 8px}
+.path-open{display:flex;align-items:center;min-height:44px;font-weight:650;font-size:14px}
+.path-empty{grid-column:1/-1;padding:20px;background:var(--white);border:1px dashed var(--line);border-radius:12px}
+.path-back{border:0;background:transparent;color:var(--green);font-size:15px;min-height:44px;padding:8px 0;margin-bottom:12px;text-decoration:underline;text-underline-offset:4px}
+#path-detail{max-width:850px}
+.path-choice{padding:18px 20px;background:var(--green-light);border-left:3px solid var(--green);border-radius:0 10px 10px 0}
+.path-choice strong{font-size:14px;color:var(--green)}
+.path-choice p{margin:6px 0 0;font-size:16px;line-height:1.9}
+.path-steps{list-style:none;padding:0;margin:0}
+.path-step{position:relative;border:1px solid var(--line);border-radius:12px;background:var(--white);padding:22px 24px;margin:0 0 18px}
+.path-step h3{font-size:19px;line-height:1.7;margin:0 0 12px}
+.step-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:9px}
+.step-meta time{font-size:13px;color:var(--muted)}
+.step-number{display:inline-flex;justify-content:center;align-items:center;width:27px;height:27px;border:1px solid #a3b5a0;border-radius:50%;font-size:13px;color:var(--green);font-weight:650}
+.step-author{font-size:14px;color:var(--green);margin:0 0 4px}
+.step-change{font-size:16px;line-height:1.9;margin-bottom:14px}
+.step-origin{font-size:13px;background:#f1f4ed;border-radius:6px;padding:10px 12px;line-height:1.8}
+.step-correction{border-left:4px solid #9b702c}
+.step-correction .path-role{color:#78531c;background:#f5ecdd}
+.step-warning{font-size:14px;color:#7c5224;background:#fff2df;border-radius:6px;padding:9px 12px;margin:10px 0}
+.step-actions{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;border-top:1px solid #e7ece1;padding-top:10px}
+.step-actions>a{min-height:44px;display:inline-flex;align-items:center;font-size:14px}
+.record-jump{border:0;background:transparent;color:var(--green);text-align:left;font-size:15px;line-height:1.65;font-weight:600;min-height:44px;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+.step-actions .record-jump{background:#edf2e7;border:1px solid #c5d1bf;border-radius:7px;padding:10px 14px;text-decoration:none}
+.record-paths{padding:12px 14px;border-radius:8px;background:#edf2e7;margin-bottom:14px}
+.record-paths strong{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+.record-paths>a{display:block;font-size:14px;line-height:1.7;padding:7px 0;min-height:40px}
+.overlap-records{border-top:1px solid #e0e6d9;margin-top:10px}
+.overlap-records>summary{font-size:14px;min-height:44px}
+.overlap-records>p{font-size:14px;color:var(--muted);margin:0 0 10px}
+.overlap-records>ul{list-style:none;padding:0;margin:0}
+.overlap-records li{padding:12px 0;border-top:1px solid #e9ece3}
+.shared-meta{display:block;font-size:12px;color:var(--muted)}
+.shared-sources{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:12px}
+.shared-sources>a{display:inline-flex;align-items:center;min-height:36px}
+#record-dialog{width:min(780px,calc(100% - 28px));max-height:90dvh;border:1px solid #aabcaa;border-radius:14px;padding:0;color:var(--body);background:var(--paper)}
+#record-dialog::backdrop{background:#172c29aa}
+.record-dialog-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:var(--paper);border-bottom:1px solid var(--line)}
+.record-dialog-head h2{font-size:16px;margin:0}
+.record-dialog-head button{min-height:44px;padding:8px 16px;border:1px solid #b6c4ae;border-radius:6px;background:var(--white);color:var(--green);font-size:15px}
+#record-dialog-body{padding:16px}
+#record-dialog-body>.record-card{margin:0;box-shadow:none}
+body:has(#record-dialog[open]){overflow:hidden}
+@media(max-width:650px){
+  .reading-switch{gap:4px;margin-bottom:20px}.reading-switch button{font-size:14px;padding:9px 6px}
+  .path-directory{grid-template-columns:1fr;gap:12px}.path-card{padding:18px 16px}
+  #paths-intro h2,#path-detail>h2{font-size:22px}.path-card h3,.path-step h3{font-size:18px}
+  .path-card p{font-size:16px}.path-card .path-meta{font-size:12px}
+  .path-choice{padding:15px 16px}.path-step{padding:18px 16px}.step-origin{font-size:14px}
+  #record-dialog-body{padding:10px}.record-dialog-head{padding:8px 12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

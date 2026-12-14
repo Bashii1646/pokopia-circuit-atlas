@@ -45,9 +45,15 @@
 
 Web画面の文言は `data/reader-copy.json` で補正できます。調査の手順や日付を表示から除き、動作条件・暫定値・資料から判断できない点は残します。元の記録や点検履歴は書き換えません。`scripts/build.py` が `docs/reader-copy.js` を生成し、検査では原投稿への関連リンクが欠けていないことも確認します。
 
+改良・派生の案内は `data/circuit-paths.json` に追加します。テーマごとに `title`（見出し）、`intro`（概要）、`choose`（選ぶときのポイント）、古い順の `steps` を持ちます。各段階は既存の `record_id`、`role`（公開例・改良・訂正など）、`change`（違いや変更点）を指定します。参考関係を根拠付きで確認できる段階だけに `from` を付けます。参照先は同じテーマの前の段階とし、子の `relations` に親の主出典が必要です。URLのつながりに加えて、本文がその参考関係を裏付けることも人が確認してください。
+
+同じ出典を含むだけでは、重複や改良と決めつけません。共通出典の表示は原記録を削除・統合せず、投稿と過去メモを行き来するために使います。新しい構成を無条件に推奨せず、部品・初期状態・方角・版差・訂正を残します。
+
 ```sh
 python scripts/build.py
 python scripts/check.py
+python scripts/test_circuit_paths.py
+node scripts/test-history-model.cjs
 node --check docs/app.js
 ```
 

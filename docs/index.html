@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
   <script src="reader-copy.js" defer></script>
+  <script src="history-model.js" defer></script>
+  <script src="circuit-paths.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -36,6 +38,7 @@
           <a class="primary-link" href="#history-results" data-history-start>年表をすぐ読む</a>
           <a class="secondary-link" href="#find-tools" data-open-find>目的から探す</a>
         </div>
+        <a class="hero-path-link" href="#paths-view" data-open-paths>回路の改良・派生をたどる →</a>
         <p class="hero-stats"><span><strong id="record-total">—</strong>件の投稿・記事</span><span><strong id="author-total">—</strong>人の投稿者</span></p>
       </div>
     </section>
@@ -97,6 +100,12 @@
       </div>
       <p class="coverage-note" id="coverage-note">公開投稿・返信をもとにした、確認できた範囲の記録です。全投稿の網羅や発祥の断定を意味しません。</p>
 
+      <div class="reading-switch" role="group" aria-label="読み方を選ぶ">
+        <button type="button" data-view="timeline" aria-pressed="true">投稿の年表</button>
+        <button type="button" data-view="paths" aria-pressed="false">改良・派生の流れ</button>
+      </div>
+
+      <div id="timeline-view">
       <details class="collection-picker" aria-labelledby="collection-heading">
         <summary id="collection-heading">表示する資料：投稿ごとの年表 / 過去メモ</summary>
         <div id="collection-options" class="collection-options" role="group" aria-label="資料の種類">
@@ -153,6 +162,19 @@
       <div id="timeline" class="timeline" aria-label="投稿の年表"></div>
       <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>該当する記録がありません</h3><p>キーワードを短くするか、絞り込みを解除してみてください。</p><button id="empty-reset" type="button" class="secondary-button">絞り込みを解除する</button></div>
       <div class="load-more-wrap"><button id="load-more" class="load-more" type="button" hidden>続きを表示する</button><p id="shown-count"></p></div>
+      </div>
+      <section id="paths-view" aria-labelledby="paths-title" hidden>
+        <div id="paths-intro">
+          <h2 id="paths-title">改良・派生の流れをたどる</h2>
+          <p>似た記録を一緒に読むと、小型化・部品の置き換え・訂正が見えてきます。使いたい仕組みから選んでみてください。</p>
+          <p class="path-reading-note">新しい構成が、いつも自分に合うとは限りません。必要な部品や条件も比べてみましょう。</p>
+          <label for="path-search">流れを探す</label>
+          <input id="path-search" type="search" placeholder="例：時計、蓄積、収穫" autocomplete="off">
+          <p id="paths-count" role="status" aria-live="polite"></p>
+        </div>
+        <div id="path-directory" class="path-directory"></div>
+        <div id="path-detail" tabindex="-1" hidden></div>
+      </section>
       <noscript><p class="noscript-note">検索と年表の表示にはJavaScriptが必要です。<a href="https://github.com/Bashii1646/pokopia-circuit-atlas">GitHubの資料一覧</a>からも読むことができます。</p></noscript>
     </section>
 
@@ -167,6 +189,11 @@
       <p>対象の記録・原投稿のURLと、ご希望の対応（訂正／取り下げ）をお知らせください。理由や補足は任意です。<strong>公開の返信に住所・電話番号・証明書などを載せる必要はありません。</strong></p>
     </section>
   </main>
+
+  <dialog id="record-dialog" aria-labelledby="record-dialog-title">
+    <div class="record-dialog-head"><h2 id="record-dialog-title">記録を読む</h2><button id="record-dialog-close" type="button">閉じる</button></div>
+    <div id="record-dialog-body"></div>
+  </dialog>
 
   <footer class="site-footer">
     <div><strong>ぽこあ ギミックと仕様の歴史資料室</strong><p>Xに残る工夫の歩みから、自分に合うものを見つける。</p></div>
