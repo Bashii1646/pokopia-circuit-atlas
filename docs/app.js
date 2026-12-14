@@ -74,6 +74,10 @@
     const match = text(date).match(/^(\d{4})-(\d{2})-(\d{2})/);
     return match ? `${match[1]}年${Number(match[2])}月${Number(match[3])}日` : '日付未確認';
   }
+  function recordDateLabel(record) {
+    return record.date_end && record.date_end.slice(0, 10) !== record._date.slice(0, 10)
+      ? `${dateLabel(record._date)}〜${dateLabel(record.date_end)}` : dateLabel(record._date);
+  }
   function monthLabel(month) {
     const match = text(month).match(/^(\d{4})-(\d{2})$/);
     return match ? `${match[1]}年${Number(match[2])}月` : '日付未確認';
@@ -437,17 +441,42 @@
     condition.append(element('strong', '', '使う前に確認'), element('span', '', pick.condition));
     const actions = element('div', 'starter-actions');
     actions.append(recordButton(record, 'この作例を読む'));
-    const compare = element('a', 'starter-compare', '別案・改良も比べる →');
+    const compare = element('a', 'starter-compare', '関連する記録を時系列で読む →');
     compare.href = `?view=paths&path=${encodeURIComponent(pick.path_id)}&start=${encodeURIComponent(id)}#path-detail`;
     compare.addEventListener('click', (event) => { event.preventDefault(); openPath(pick.path_id); });
     actions.append(compare, link('原投稿・資料を開く ↗', record.source_url));
     const reselect = element('a', 'starter-reselect', '目的を選び直す ↑');
     reselect.href = '#starter-choices';
-    const dateRange = record.date_end && record.date_end.slice(0, 10) !== record._date.slice(0, 10)
-      ? `${dateLabel(record._date)}〜${dateLabel(record.date_end)}` : dateLabel(record._date);
+    const dateRange = recordDateLabel(record);
     const kind = record._kind === 'notebook' ? ' · 過去メモ' : '';
+    const comparison = element('details', 'starter-comparison');
+    comparison.append(element('summary', '', '同じ目的の別案を比べる'));
+    comparison.append(element('p', 'starter-comparison-intro', 'やりたいことと、使える条件で選んでみてください。時期や方式が違う作例も並べています。'));
+    const options = element('div', 'starter-options');
+    for (const option of list(pick.options)) {
+      const alternative = recordMap.get(option.record_id);
+      if (!alternative || !pathMap.has(option.path_id)) continue;
+      const card = element('section', 'starter-option');
+      card.append(element('h4', '', option.label), element('p', 'starter-option-title', alternative.title),
+        element('p', 'starter-meta', `${alternative._authorName} · ${recordDateLabel(alternative)}${alternative._kind === 'notebook' ? ' · 過去メモ' : ''}`));
+      const fit = element('p');
+      fit.append(element('strong', '', 'こんなときに'), element('span', '', option.fit));
+      const limits = element('p');
+      limits.append(element('strong', '', '確認する条件'), element('span', '', option.condition));
+      card.append(fit, limits);
+      if (alternative.version_notice) card.append(element('p', 'step-warning', alternative.version_notice.label));
+      const optionActions = element('div', 'starter-option-actions');
+      optionActions.append(recordButton(alternative, 'この案の説明を読む'));
+      const history = element('a', '', '比較・改良の流れへ →');
+      history.href = `?view=paths&path=${encodeURIComponent(option.path_id)}&start=${encodeURIComponent(id)}#path-detail`;
+      history.addEventListener('click', (event) => { event.preventDefault(); openPath(option.path_id); });
+      optionActions.append(history);
+      card.append(optionActions);
+      options.append(card);
+    }
+    comparison.append(options);
     result.replaceChildren(element('p', 'starter-kicker', `${pick.label}なら、まずこの作例`),
-      heading, element('p', 'starter-meta', `${record._authorName} · ${dateRange}${kind}`), why, condition, actions, reselect);
+      heading, element('p', 'starter-meta', `${record._authorName} · ${dateRange}${kind}`), why, condition, actions, comparison, reselect);
     result.hidden = false;
     if (scroll) {
       byId('start-here').open = true;
@@ -606,7 +635,8 @@
     });
     detail.replaceChildren(back, heading, element('p', 'path-description', selected.intro), choice,
       element('p', 'path-reading-note', '日付順の記録です。隣り合うだけでは改良・派生を意味しません。「元になった記録」から参考関係をたどれます。'), steps);
-    if (starterMap.get(selectedStarter)?.path_id === selected.id) {
+    const starter = starterMap.get(selectedStarter);
+    if (starter?.path_id === selected.id || list(starter?.options).some((option) => option.path_id === selected.id)) {
       const returnToStarter = element('a', 'starter-return', '← はじめの作例に戻る');
       returnToStarter.href = '#starter-result';
       detail.prepend(returnToStarter);

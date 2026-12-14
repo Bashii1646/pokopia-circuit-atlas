@@ -6,13 +6,13 @@
   <meta name="description" content="Xで共有された、ぽこあポケモンの回路・ギミック・アイテム・その他仕様の歴史をたどる資料室。投稿と返信を古い順に読み、発見・検証・訂正・改良の中から自分に合う仕組みを探せます。">
   <meta name="theme-color" content="#f4f3ed">
   <title>ぽこあ ギミックと仕様の歴史資料室</title>
-  <link rel="stylesheet" href="style.css?v=ab4581ba8b9e">
+  <link rel="stylesheet" href="style.css?v=3598601d86c2">
   <script src="data.js?v=ba3f50593a15" defer></script>
   <script src="reader-copy.js?v=f1576303eb47" defer></script>
   <script src="history-model.js?v=375a6cbafcf1" defer></script>
   <script src="circuit-paths.js?v=c62861f12f8a" defer></script>
-  <script src="starter-picks.js?v=2051e09618ea" defer></script>
-  <script src="app.js?v=67b991a2cde4" defer></script>
+  <script src="starter-picks.js?v=9cb65ac07ca2" defer></script>
+  <script src="app.js?v=cca4c2518bb6" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#archive">資料一覧へ移動</a>
@@ -107,7 +107,20 @@
           <p class="starter-intro">気になる目的を一つ選んでください。最初に読む作例と、別案・改良への入口を紹介します。</p>
           <div id="starter-choices" class="starter-choices" role="group" aria-label="最初に試したいこと"></div>
           <article id="starter-result" class="starter-result" aria-labelledby="starter-title" hidden></article>
-          <p class="starter-help">言葉に迷ったら <a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">入力・出力の基礎ガイド ↗</a>へ。<a href="#find-tools" data-open-find>アイテム名や作者から探す →</a></p>
+          <p class="starter-help">言葉に迷ったら <a href="#basic-terms">回路の言葉と読み方</a>へ。<a href="#find-tools" data-open-find>アイテム名や作者から探す →</a></p>
+          <details class="starter-basics" id="basic-terms">
+            <summary>回路の言葉と、作例の読み方</summary>
+            <dl class="basic-terms">
+              <div><dt>入力</dt><dd>スイッチ操作など、仕組みを動かすきっかけ。</dd></div>
+              <div><dt>動作</dt><dd>家具が開く、回る、切り替わること。</dd></div>
+              <div><dt>出力</dt><dd>次のセンサーへ伝わる反応。動いた回数と同じとは限りません。</dd></div>
+              <div><dt>電源</dt><dd>電気を使う家具への給電。どの家具へつながるか確認します。</dd></div>
+            </dl>
+            <p><strong>作例は「操作する場所 → 起こる動作 → 次に伝わる反応」の順に読むと追いやすくなります。</strong>家具が動くだけで、次への信号も出るとは限りません。</p>
+            <p>作る前には、部品・向き・窓の開閉・電源などの初期状態を元投稿で確認します。繰り返し使いたい場合は、止め方とリセット後の使い方も見てみましょう。</p>
+            <p><strong>Fはフレーム数です。</strong>動作できるまでの待ち、次の出力までの待ち、信号の遅れは別々に読みます。方角による差や、後日の訂正も併せて確認してください。</p>
+            <a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">具体例付きの基礎ガイドを読む ↗</a>
+          </details>
         </div>
       </details>
 

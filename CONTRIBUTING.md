@@ -53,6 +53,8 @@ Web画面の文言は `data/reader-copy.json` で補正できます。調査の�
 
 最初に読む作例は `data/starter-picks.json` にまとめます。各目的に既存の `record_id` と、その記録を含む `path_id` を指定し、`why` に読む理由、`condition` に使う前の条件を書きます。最新・最良・発祥の認定ではなく、用途を理解するための入口として選びます。`scripts/build.py` が `docs/starter-picks.js` を生成し、公開状態と参照先の整合性も検査します。
 
+各目的の `options` は最初の作例を含む2〜3件です。各案の `record_id`・`path_id`、短い用途名の `label`、向く目的の `fit`、条件の `condition` を指定します。別方式や独立した作例も比較できますが、原記録にない性能・優劣・派生関係は加えません。
+
 ```sh
 python scripts/build.py
 python scripts/check.py
