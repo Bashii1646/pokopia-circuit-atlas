@@ -367,6 +367,10 @@ if user_supplied_review_path.exists():
     require(source_ui_review_path.exists(),'Screenshot confirmations require the separate browser ledger')
     check_user_supplied_review(user_supplied_review,source_ui_review if source_ui_review_path.exists() else {},rs,audit['records'],require)
 index=(ROOT/'docs/index.html').read_text(encoding='utf-8')
+asset_versions=re.findall(r'(?:src|href)="([^"?]+\.(?:js|css))\?v=([a-f0-9]{12})"',index)
+require(len(asset_versions)==7,'Static reader asset versions missing')
+for asset,digest in asset_versions:
+    require(hashlib.sha256((ROOT/'docs'/asset).read_bytes()).hexdigest()[:12]==digest,'Stale asset version: '+asset)
 require('id="contact"' in index and index.count('href="#contact"')>=2,'Contact must be accessible from header and footer')
 require('https://x.com/Bashii1646' in index,'X contact channel missing')
 require('issues/new' not in index,'Unmonitored GitHub contact route remains')

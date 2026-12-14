@@ -1,6 +1,7 @@
 """Build Markdown indexes and the offline static reader from public editorial data."""
 from pathlib import Path
 import collections
+import hashlib
 import json
 import re
 from review_policy import apply as apply_reviews
@@ -95,4 +96,11 @@ write('docs/data.js','window.ATLAS_DATA = '+json.dumps(d,ensure_ascii=False,sepa
 write('docs/reader-copy.js','window.ATLAS_READER_COPY = '+json.dumps(load_reader_copy(records),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
 write('docs/circuit-paths.js','window.ATLAS_CIRCUIT_PATHS = '+json.dumps(load_circuit_paths(records),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
 write('docs/starter-picks.js','window.ATLAS_STARTER_PICKS = '+json.dumps(load_starter_picks(records,load_circuit_paths(records)),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
+index=(ROOT/'docs/index.html').read_text(encoding='utf-8')
+for asset in ['style.css','data.js','reader-copy.js','history-model.js','circuit-paths.js','starter-picks.js','app.js']:
+    digest=hashlib.sha256((ROOT/'docs'/asset).read_bytes()).hexdigest()[:12]
+    pattern=r'((?:src|href)="'+re.escape(asset)+r')(?:\?v=[^"]*)?(\")'
+    index,count=re.subn(pattern,lambda match:match[1]+'?v='+digest+match[2],index)
+    if count!=1: raise ValueError('Expected one static asset reference: '+asset)
+write('docs/index.html',index)
 print(f'Built {len(records)} cards; {len(months)} monthly indexes; {len(labels)} category indexes.')

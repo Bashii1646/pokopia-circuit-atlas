@@ -63,6 +63,8 @@ node --check docs/app.js
 
 生成される月別年表・分類ページ・`docs/data.js` をまとめてコミットします。年月日の変更や訂正を追加した場合は、`guide/lineage.md` と `coverage.md` の該当箇所も確認します。
 
+表示用のJS・CSSを変更した場合も `scripts/build.py` を実行してください。`docs/index.html` 内の読み込みURLに内容に応じたバージョンが付き、更新前のキャッシュと新しい画面が混在するのを防ぎます。`scripts/check.py` でその一致も確認します。
+
 内部調査用の `research/` はGit管理対象外です。原投稿全文、取得した第三者メディア、認証情報、個人PCのパスをコミットしません。
 
 ## 公開と更新時の確認
