@@ -6,6 +6,7 @@ import hashlib
 from collections import Counter
 from urllib.parse import urlparse,unquote
 from publication_policy import is_visible
+from reader_copy import load_reader_copy
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
 rs=d['records']; errors=[]
@@ -385,6 +386,10 @@ static=(ROOT/'docs/data.js').read_text(encoding='utf-8')
 require(static.startswith('window.ATLAS_DATA = '),'Missing static reader data assignment')
 if static.startswith('window.ATLAS_DATA = '):
     require(json.loads(static.removeprefix('window.ATLAS_DATA = ').strip().removesuffix(';'))==d,'Static reader data differs from records.json')
+reader_static=(ROOT/'docs/reader-copy.js').read_text(encoding='utf-8')
+require(reader_static.startswith('window.ATLAS_READER_COPY = '),'Missing reader copy assignment')
+if reader_static.startswith('window.ATLAS_READER_COPY = '):
+    require(json.loads(reader_static.removeprefix('window.ATLAS_READER_COPY = ').strip().removesuffix(';'))==load_reader_copy(rs),'Generated reader copy differs from approved copy')
 if errors:
     print('\n'.join(errors)); raise SystemExit(1)
 print(f'PASS: {len(rs)} records, chronological order, categories, source URLs, privacy markers, Markdown links, follow-up queue and static reader data.')

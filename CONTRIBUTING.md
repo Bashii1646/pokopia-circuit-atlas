@@ -43,6 +43,8 @@
 
 `data/records.json` が公開用の編集データです。新規項目のフィールドは既存項目に合わせます。`data/sources.json` は採録項目で参照する出典メタデータです。
 
+Web画面の文言は `data/reader-copy.json` で補正できます。調査の手順や日付を表示から除き、動作条件・暫定値・資料から判断できない点は残します。元の記録や点検履歴は書き換えません。`scripts/build.py` が `docs/reader-copy.js` を生成し、検査では原投稿への関連リンクが欠けていないことも確認します。
+
 ```sh
 python scripts/build.py
 python scripts/check.py

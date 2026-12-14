@@ -18,6 +18,7 @@
   });
   window.addEventListener('hashchange', () => revealAnchor(window.location.hash, true));
   const data = window.ATLAS_DATA;
+  const readerCopy = window.ATLAS_READER_COPY;
   const timeline = byId('timeline');
   const pageSize = 24;
   let visibleLimit = pageSize;
@@ -26,7 +27,7 @@
   const fields = {
     q: byId('search-input'), category: byId('category-filter'),
     author: byId('author-filter'), month: byId('month-filter'),
-    evidence: byId('evidence-filter'), sort: byId('sort-order'),
+    sort: byId('sort-order'),
   };
 
   const text = (value) => typeof value === 'string' ? value : value == null ? '' : String(value);
@@ -68,7 +69,7 @@
   }
   const niceNumber = (value) => Number(value || 0).toLocaleString('ja-JP');
 
-  if (!data || !Array.isArray(data.records)) {
+  if (!data || !Array.isArray(data.records) || !readerCopy || typeof readerCopy !== 'object') {
     byId('results-count').textContent = '資料を読み込めませんでした。ページを開き直してください。';
     byId('filter-form').hidden = true;
     byId('category-chips').hidden = true;
@@ -78,7 +79,8 @@
 
   const categories = list(data.categories).filter((item) => item && item.id && item.label);
   const categoryMap = new Map(categories.map((item) => [text(item.id), item]));
-  const records = data.records.filter((item) => item && typeof item === 'object' && item.publication_status !== 'temporarily_hidden').map((item, index) => {
+  const records = data.records.filter((item) => item && typeof item === 'object' && item.publication_status !== 'temporarily_hidden').map((original, index) => {
+    const item = {...original, ...readerCopy[original.id]};
     const date = text(item.date_jst);
     const names = list(item.categories).map(text);
     const author = text(item.author || item.author_name || '著者未確認');
@@ -86,7 +88,6 @@
     const scope = list(item.review_scope).map(text).join(' / ');
     const notes = list(item.notes).map(text).filter(Boolean);
     const relations = list(item.relations).filter((entry) => entry && typeof entry === 'object');
-    const evidence = text(item.evidence_label || '補足確認待ち');
     const combinedText = [item.title, item.summary, author, authorName, ...names,
       ...names.map((id) => categoryMap.get(id)?.label || ''), ...notes, scope,
       ...relations.map((entry) => entry.note || ''), item.version_notice?.label,
@@ -96,7 +97,7 @@
       _month: /^\d{4}-\d{2}/.test(date) ? date.slice(0, 7) : '',
       _categories: names, _author: author, _authorName: authorName,
       _kind: item.record_kind || (text(item.id).startsWith('existing-') ? 'notebook' : 'post'),
-      _scope: scope, _notes: notes, _relations: relations, _evidence: evidence,
+      _scope: scope, _notes: notes, _relations: relations,
       _search: normalize(combinedText),
     };
   });
@@ -150,10 +151,6 @@
     byId('period-options').append(button);
     periodButtons.push(button);
   }
-  for (const evidence of [...new Set(records.map((item) => item._evidence))].sort((a, b) => a.localeCompare(b, 'ja'))) {
-    option(fields.evidence, evidence, evidence);
-  }
-
   const params = new URLSearchParams(window.location.search);
   if (['posts', 'notebook', 'all'].includes(params.get('collection'))) collection = params.get('collection');
   for (const [key, field] of Object.entries(fields)) {
@@ -164,6 +161,7 @@
   function updateUrl() {
     try {
       const url = new URL(window.location.href);
+      url.searchParams.delete('evidence');
       if (collection === 'posts') url.searchParams.delete('collection');
       else url.searchParams.set('collection', collection);
       for (const [key, field] of Object.entries(fields)) {
@@ -172,11 +170,6 @@
       }
       window.history.replaceState(null, '', url);
     } catch (_) { /* Filtering also works when file URLs disallow history changes. */ }
-  }
-  function evidenceKind(label) {
-    if (/引き継|既存|旧記録|過去/.test(label)) return 'archive';
-    if (/待ち|未確認|候補|未照合/.test(label)) return 'pending';
-    return 'checked';
   }
   function relationLabel(type) {
     const labels = { reply: '返信先', reply_parent: '返信先', reply_to: '返信先', quote: '引用先',
@@ -198,15 +191,9 @@
     else if (record.source_type === 'article') meta.append(element('span', 'record-kind', '解説記事'));
     else if (record.source_type === 'youtube') meta.append(element('span', 'record-kind', '動画資料'));
     else if (collection === 'all') meta.append(element('span', 'record-kind', '投稿・返信'));
-    const badge = element('span', 'evidence-badge', record._evidence);
-    badge.dataset.kind = evidenceKind(record._evidence);
-    meta.append(badge);
     const heading = element('h3', '', record.title || 'タイトル未設定');
     heading.id = headingId;
     card.append(meta, heading, element('p', 'record-summary', record.summary || '概要を整理しています。'));
-    if (['mirror_saved_only', 'no_matching_saved_x_body'].includes(record.source_review?.route)) {
-      card.append(element('p', 'source-review', record.source_review.text));
-    }
     if (record.version_notice) {
       const notice = element('aside', 'record-version');
       notice.append(element('strong', '', record.version_notice.label || '水運搬のバージョンに注意'));
@@ -240,7 +227,7 @@
         if (item) item.title = text(relation.note);
         if (item) credits.append(item);
       }
-      if (relatedPosts.length > 4) credits.append(element('span', '', `ほか${relatedPosts.length - 4}件は「条件・確認した範囲」へ`));
+      if (relatedPosts.length > 4) credits.append(element('span', '', `ほか${relatedPosts.length - 4}件は「条件・補足」へ`));
       card.append(credits);
     }
     const bottom = element('div', 'record-bottom');
@@ -268,27 +255,10 @@
     const secondaryUrls = [...new Set(list(record.source_urls).map(safeUrl).filter((url) => url && url !== primaryUrl))];
     if (record._scope || record._notes.length || record._relations.length || secondaryUrls.length) {
       const details = element('details', 'record-details');
-      details.append(element('summary', '', '条件・確認した範囲'));
+      details.append(element('summary', '', '条件・補足'));
       const content = element('div', 'record-detail-content');
-      if (record.source_review) {
-        content.append(element('span', 'detail-label', '出典・保存資料の追加点検（2026年12月14日）'));
-        content.append(element('p', '', `掲載文との照合範囲：${record.source_review.original_comparison}`));
-        content.append(element('p', '', record.source_review.text));
-      }
-      if (record.source_browser_review) {
-        content.append(element('span', 'detail-label', '参照先の原投稿確認'));
-        content.append(element('p', '', record.source_browser_review.text));
-      }
-      if (record.source_screenshot_review) {
-        content.append(element('span', 'detail-label', '提供画像による補助確認'));
-        content.append(element('p', '', record.source_screenshot_review.text));
-      }
-      if (record.publication_review) {
-        content.append(element('span', 'detail-label', '以前未照合だった項目の点検記録'));
-        content.append(element('p', '', record.publication_review.scope));
-      }
       if (record._scope) {
-        content.append(element('span', 'detail-label', 'これまでの調査で確認した範囲'));
+        content.append(element('span', 'detail-label', '資料の範囲'));
         content.append(element('p', '', record._scope));
       }
       if (record._notes.length) {
@@ -332,7 +302,6 @@
       (!fields.category.value || record._categories.includes(fields.category.value)) &&
       (!fields.author.value || record._author === fields.author.value) &&
       (!fields.month.value || record._month === fields.month.value) &&
-      (!fields.evidence.value || record._evidence === fields.evidence.value) &&
       terms.every((term) => record._search.includes(term)));
     const direction = fields.sort.value === 'newest' ? -1 : 1;
     return filtered.sort((a, b) => {

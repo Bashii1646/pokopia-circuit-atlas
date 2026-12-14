@@ -5,6 +5,7 @@ import json
 import re
 from review_policy import apply as apply_reviews
 from publication_policy import apply as apply_publication, is_visible
+from reader_copy import load_reader_copy
 
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
@@ -89,4 +90,5 @@ for handle,rs in sorted(by_author.items(),key=lambda x:x[0].lower()):
 write('authors.md','\n\n'.join(authorlines))
 (ROOT/'docs').mkdir(exist_ok=True)
 write('docs/data.js','window.ATLAS_DATA = '+json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
+write('docs/reader-copy.js','window.ATLAS_READER_COPY = '+json.dumps(load_reader_copy(records),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';')
 print(f'Built {len(records)} cards; {len(months)} monthly indexes; {len(labels)} category indexes.')

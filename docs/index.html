@@ -8,6 +8,7 @@
   <title>ぽこあ ギミックと仕様の歴史資料室</title>
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
+  <script src="reader-copy.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -50,6 +51,12 @@
         <p>改良・応用した場合も、参考にした部分と自分の工夫が分かるようにしていただけるとうれしいです。資料室のリンクだけでなく、実際に参考にした作者の投稿へたどれる形でお願いします。</p>
         </div>
       </details>
+      <details class="intro-detail version-notice" id="direction-notice">
+        <summary><strong>回路の方角・配置にも注意</strong><span>置く向きや方角によって、動作やタイミングが変わる場合があります。</span></summary>
+        <div class="intro-detail-body">
+          <p>元投稿の配置・方角・初期状態を確認してください。向きを変えて組むと、同じ結果にならない可能性があります。</p>
+        </div>
+      </details>
       <details class="intro-detail version-notice" id="water-versions">
         <summary id="water-version-title"><strong>水運搬：8月5日より前の記録に注意</strong><span>第1弾DLC後は挙動が変化。古い作例は現在の再現性を確認してください。</span></summary>
         <div class="intro-detail-body">
@@ -76,8 +83,7 @@
           <p>回路・ギミック・アイテム・その他仕様に関するXの投稿と返信を、発売当時から古い順にまとめています。いつ、誰が、何を試し、どう変わってきたかを読みながら、自分に合う仕組みやアイデアを探すための資料室です。</p>
           <p><strong>歴史として読む：</strong>当時の発見や試作、後日の訂正・改良を残しています。古い記録には、現在のゲームでは条件が変わったものもあります。</p>
           <p><strong>前後の投稿も読む：</strong>「前後の投稿・参考元」から、本人の補足や別の作者による工夫へ進めます。確認できたつながりを掲載しています。</p>
-          <p><strong>確認状況を見る：</strong>原投稿画面で確認した本文と、以前の保存資料による確認を区別しています。過去にミラーで保存した出典も、その後に原投稿を確認した場合があります。参照先ごとの確認件数と、画像・動画の確認範囲は各記録をご覧ください。</p>
-          <p><strong>自分に合うか確かめる：</strong>必要なアイテムや広さ、操作手順、方角や初期状態を元の投稿で確認します。記事だけでは分からない条件は、各記録の「条件・確認した範囲」に残しています。</p>
+          <p><strong>自分に合うか確かめる：</strong>必要なアイテムや広さ、操作手順、方角や初期状態を元の投稿で確認します。暫定値や、資料だけでは判断できない点は、各記録の「条件・補足」もご覧ください。</p>
           <p><strong>出典について：</strong>Xの投稿・返信を中心に、本人の解説記事なども併記しています。全投稿を網羅したものではなく、いちばん古く見つかった投稿だけで発祥者を確定しません。</p>
           <p>回路の言葉に迷ったら、<a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">入力・出力などの基礎ガイド（GitHub）</a>へ。</p>
         </div>
@@ -134,7 +140,6 @@
           <div class="filter-field"><label for="category-filter">ジャンル</label><select id="category-filter"><option value="">すべて</option></select></div>
           <div class="filter-field"><label for="author-filter">投稿者・著者</label><select id="author-filter"><option value="">すべて</option></select></div>
           <div class="filter-field"><label for="month-filter">投稿月</label><select id="month-filter"><option value="">すべての月</option></select></div>
-          <div class="filter-field"><label for="evidence-filter">確認度</label><select id="evidence-filter"><option value="">すべて</option></select></div>
         </div>
         <div class="filter-bottom"><button class="reset-button" id="reset-filters" type="button">絞り込みを解除</button><div class="sort-field"><label for="sort-order">並び順</label><select id="sort-order"><option value="oldest">古い順</option><option value="newest">新しい順</option></select></div></div>
       </form>
