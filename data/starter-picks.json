@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "picks": [
+    {
+      "id": "repeat-signal",
+      "label": "信号を繰り返す",
+      "description": "一度動かすと、同じ動作を繰り返す仕組み",
+      "record_id": "x-2032015938057539682",
+      "path_id": "water-clock-remote",
+      "why": "水路・開閉部品・センサーで、一度動かすと繰り返す信号を作る早期の例です。",
+      "condition": "元の水路・開閉部品・センサーの配置を確かめ、2026年3月当時の作例として読んでください。"
+    },
+    {
+      "id": "remote-operation",
+      "label": "離れた場所を動かす",
+      "description": "離れた場所の家具へ、操作を伝える仕組み",
+      "record_id": "existing-XSP08",
+      "path_id": "remote-power-every-input",
+      "why": "操作のたびに遠くの家電を動かすため、自動でOFFへ戻す役割が分かります。",
+      "condition": "OFF→ONで反応する家電向けで、自動でOFFへ戻るまで約0.5秒待つ構成です。"
+    },
+    {
+      "id": "count-order",
+      "label": "回数で動かす",
+      "description": "決まった回数で、扉などを動かす仕組み",
+      "record_id": "post-2073613717745574090",
+      "path_id": "counter-reproduction-to-counted-door",
+      "why": "カウントが4のときだけ扉が開く作例で、回数を数える回路の使い道が見えます。",
+      "condition": "まずは単体の扉の作例として読み、4桁の暗証番号への拡張は作者の構想と分けてください。"
+    },
+    {
+      "id": "farm-collection",
+      "label": "農作業を楽にする",
+      "description": "畑の世話や収穫を、装置に手伝ってもらう",
+      "record_id": "post-2097976041633681759",
+      "path_id": "carrot-farm-diagram-and-alternative",
+      "why": "上・横・正面の作り方図があり、にんじん畑の部品配置を追いやすい作例です。",
+      "condition": "水とマグマを使い、マグマ側の窓を開けた初期状態からチリソースで始動する構成です。"
+    },
+    {
+      "id": "curtain-performance",
+      "label": "カーテンを連動させる",
+      "description": "幕の開閉をつなげて、見せ場を作る",
+      "record_id": "existing-XM51",
+      "path_id": "curtain-linking-and-stage",
+      "why": "カーテンが順に連動する動きと、開く・閉じるときの時間の違いを一緒に読めます。",
+      "condition": "短い間隔の連打で周囲へ連動しない例があるため、方角と操作間隔の条件も確認してください。"
+    },
+    {
+      "id": "item-basics",
+      "label": "反応する範囲を知る",
+      "description": "何が反応し、どこまで信号が届くかを知る",
+      "record_id": "post-2034822486651805854",
+      "path_id": "switch-sensor-range-comparison",
+      "why": "床・壁スイッチとセンサーの作用範囲を図で確認でき、部品を置く前の手掛かりになります。",
+      "condition": "2026年3月当時の図で、家具を検知する範囲と信号で動かす範囲を分けて確認します。"
+    }
+  ]
+}

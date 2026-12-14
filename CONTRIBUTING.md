@@ -51,6 +51,8 @@ Web画面の文言は `data/reader-copy.json` で補正できます。調査の�
 
 「関連する前後の記録」は、公開用の `relations` が別の記録の主出典を指す場合に双方向で表示します。返信・引用・補足などの関係の種類を保ち、引用リンクだけから改良・派生とは判断しません。日付やキーワードが似ているだけでは、このリンクを追加しません。
 
+最初に読む作例は `data/starter-picks.json` にまとめます。各目的に既存の `record_id` と、その記録を含む `path_id` を指定し、`why` に読む理由、`condition` に使う前の条件を書きます。最新・最良・発祥の認定ではなく、用途を理解するための入口として選びます。`scripts/build.py` が `docs/starter-picks.js` を生成し、公開状態と参照先の整合性も検査します。
+
 ```sh
 python scripts/build.py
 python scripts/check.py

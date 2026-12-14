@@ -8,6 +8,7 @@ from urllib.parse import urlparse,unquote
 from publication_policy import is_visible
 from reader_copy import load_reader_copy
 from circuit_paths import load_circuit_paths
+from starter_picks import load_starter_picks
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'data/records.json').read_text(encoding='utf-8'))
 rs=d['records']; errors=[]
@@ -395,6 +396,10 @@ paths_static=(ROOT/'docs/circuit-paths.js').read_text(encoding='utf-8')
 require(paths_static.startswith('window.ATLAS_CIRCUIT_PATHS = '),'Missing circuit paths assignment')
 if paths_static.startswith('window.ATLAS_CIRCUIT_PATHS = '):
     require(json.loads(paths_static.removeprefix('window.ATLAS_CIRCUIT_PATHS = ').strip().removesuffix(';'))==load_circuit_paths(rs),'Generated circuit paths differ from curated paths')
+starter_static=(ROOT/'docs/starter-picks.js').read_text(encoding='utf-8')
+require(starter_static.startswith('window.ATLAS_STARTER_PICKS = '),'Missing starter picks assignment')
+if starter_static.startswith('window.ATLAS_STARTER_PICKS = '):
+    require(json.loads(starter_static.removeprefix('window.ATLAS_STARTER_PICKS = ').strip().removesuffix(';'))==load_starter_picks(rs,load_circuit_paths(rs)),'Generated starter picks differ from curated picks')
 if errors:
     print('\n'.join(errors)); raise SystemExit(1)
 print(f'PASS: {len(rs)} records, chronological order, categories, source URLs, privacy markers, Markdown links, follow-up queue and static reader data.')

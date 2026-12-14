@@ -11,6 +11,7 @@
   <script src="reader-copy.js" defer></script>
   <script src="history-model.js" defer></script>
   <script src="circuit-paths.js" defer></script>
+  <script src="starter-picks.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -36,7 +37,7 @@
         <p class="hero-description">いろいろな作者の発見・検証・改良を、原投稿へのリンク付きでたどる資料室です。</p>
         <div class="hero-actions">
           <a class="primary-link" href="#history-results" data-history-start>年表をすぐ読む</a>
-          <a class="secondary-link" href="#find-tools" data-open-find>目的から探す</a>
+          <a class="secondary-link" href="#start-here">目的から選ぶ</a>
         </div>
         <a class="hero-path-link" href="#paths-view" data-open-paths>仕組みの比較と改良をたどる →</a>
         <p class="hero-stats"><span><strong id="record-total">—</strong>件の投稿・記事</span><span><strong id="author-total">—</strong>人の投稿者</span></p>
@@ -100,6 +101,16 @@
       </div>
       <p class="coverage-note" id="coverage-note">公開投稿・返信をもとにした、確認できた範囲の記録です。全投稿の網羅や発祥の断定を意味しません。</p>
 
+      <details class="starter-guide" id="start-here">
+        <summary><strong>はじめの一件を選ぶ</strong><span>やりたいことから、作例とその続きへ。</span></summary>
+        <div class="starter-content">
+          <p class="starter-intro">気になる目的を一つ選んでください。最初に読む作例と、別案・改良への入口を紹介します。</p>
+          <div id="starter-choices" class="starter-choices" role="group" aria-label="最初に試したいこと"></div>
+          <article id="starter-result" class="starter-result" aria-labelledby="starter-title" hidden></article>
+          <p class="starter-help">言葉に迷ったら <a href="https://github.com/Bashii1646/pokopia-circuit-atlas/blob/main/guide/first-steps.md" target="_blank" rel="noopener noreferrer">入力・出力の基礎ガイド ↗</a>へ。<a href="#find-tools" data-open-find>アイテム名や作者から探す →</a></p>
+        </div>
+      </details>
+
       <div class="reading-switch" role="group" aria-label="読み方を選ぶ">
         <button type="button" data-view="timeline" aria-pressed="true">投稿の年表</button>
         <button type="button" data-view="paths" aria-pressed="false">比較・改良の流れ</button>
@@ -117,9 +128,9 @@
       </details>
 
       <details class="find-tools" id="find-tools">
-        <summary>自分に合うものを探す</summary>
+        <summary>一覧を絞り込む・作者やアイテムで探す</summary>
         <div class="find-content">
-        <p class="find-intro">やりたいことを選ぶと、関連する記録を古い順に読めます。アイテム名や気になる言葉でも探せます。</p>
+        <p class="find-intro">年表の記録をまとめて絞り込めます。使い道、アイテム名、作者、気になる言葉から探してみてください。</p>
         <div class="purpose-grid" role="group" aria-label="やりたいことから探す">
           <button type="button" data-purpose="automation"><strong>農作業や回収を楽にしたい</strong><span>水やり・収穫・素材集め</span></button>
           <button type="button" data-purpose="water-remote"><strong>離れた場所から動かしたい</strong><span>水・蓄積・遠隔操作</span></button>
@@ -168,6 +179,7 @@
           <h2 id="paths-title">仕組みの比較と改良をたどる</h2>
           <p>同じ目的の別案、小型化、部品の置き換え、後から分かった条件や訂正をまとめています。使いたい仕組みから選んでみてください。</p>
           <p class="path-reading-note">新しい構成が、いつも自分に合うとは限りません。必要な部品や条件も比べてみましょう。</p>
+          <p class="path-starter-link"><a href="#start-here">どこから読むか迷ったら、はじめの一件を選ぶ →</a></p>
           <label for="path-search">流れを探す</label>
           <input id="path-search" type="search" placeholder="例：時計、蓄積、収穫" autocomplete="off">
           <details id="path-filter-tools"><summary>ジャンル・違い・並び順を選ぶ</summary><div class="path-filters">

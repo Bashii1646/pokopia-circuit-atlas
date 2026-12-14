@@ -33,6 +33,7 @@
   let selectedPath = '';
   let pathVisibleLimit = 12;
   let focusedRecord = '';
+  let selectedStarter = '';
   const recordTrail = [];
   const fields = {
     q: byId('search-input'), category: byId('category-filter'),
@@ -116,6 +117,9 @@
   const paths = list(window.ATLAS_CIRCUIT_PATHS).filter((path) =>
     path && path.id && list(path.steps).length > 1 && path.steps.every((step) => recordMap.has(step.record_id)));
   const pathMap = new Map(paths.map((path) => [path.id, path]));
+  const starterPicks = list(window.ATLAS_STARTER_PICKS).filter((pick) => pick && recordMap.has(pick.record_id)
+    && pathMap.get(pick.path_id)?.steps.some((step) => step.record_id === pick.record_id));
+  const starterMap = new Map(starterPicks.map((pick) => [pick.id, pick]));
   const pathEndDate = (path) => path.steps.map((step) => {
     const record = recordMap.get(step.record_id);
     return text(record.date_end || record._date).slice(0, 10);
@@ -186,6 +190,7 @@
   if (params.get('view') === 'paths' || pathMap.has(params.get('path'))) readingView = 'paths';
   if (pathMap.has(params.get('path'))) selectedPath = params.get('path');
   if (recordMap.has(params.get('record'))) focusedRecord = params.get('record');
+  if (starterMap.has(params.get('start'))) selectedStarter = params.get('start');
   for (const [key, field] of Object.entries(pathFields)) {
     const value = params.get(key);
     if (value != null && (key === 'pathq' || [...field.options].some((item) => item.value === value))) field.value = value;
@@ -206,6 +211,8 @@
       else url.searchParams.delete('path');
       if (focusedRecord) url.searchParams.set('record', focusedRecord);
       else url.searchParams.delete('record');
+      if (selectedStarter) url.searchParams.set('start', selectedStarter);
+      else url.searchParams.delete('start');
       for (const [key, field] of Object.entries(pathFields)) {
         if (field.value.trim() && !(key === 'pathsort' && field.value === 'oldest')) url.searchParams.set(key, field.value.trim());
         else url.searchParams.delete(key);
@@ -412,6 +419,46 @@
     button.addEventListener('click', () => showRecord(record.id));
     return button;
   }
+  function showStarter(id, scroll = false) {
+    const pick = starterMap.get(id);
+    if (!pick) return;
+    selectedStarter = id;
+    const record = recordMap.get(pick.record_id);
+    for (const button of byId('starter-choices').querySelectorAll('button')) {
+      button.setAttribute('aria-pressed', String(button.dataset.starter === id));
+    }
+    const result = byId('starter-result');
+    const heading = element('h3', '', record.title);
+    heading.id = 'starter-title';
+    heading.tabIndex = -1;
+    const why = element('p', 'starter-why');
+    why.append(element('strong', '', 'ここから読む理由'), element('span', '', pick.why));
+    const condition = element('p', 'starter-condition');
+    condition.append(element('strong', '', '使う前に確認'), element('span', '', pick.condition));
+    const actions = element('div', 'starter-actions');
+    actions.append(recordButton(record, 'この作例を読む'));
+    const compare = element('a', 'starter-compare', '別案・改良も比べる →');
+    compare.href = `?view=paths&path=${encodeURIComponent(pick.path_id)}&start=${encodeURIComponent(id)}#path-detail`;
+    compare.addEventListener('click', (event) => { event.preventDefault(); openPath(pick.path_id); });
+    actions.append(compare, link('原投稿・資料を開く ↗', record.source_url));
+    const reselect = element('a', 'starter-reselect', '目的を選び直す ↑');
+    reselect.href = '#starter-choices';
+    const dateRange = record.date_end && record.date_end.slice(0, 10) !== record._date.slice(0, 10)
+      ? `${dateLabel(record._date)}〜${dateLabel(record.date_end)}` : dateLabel(record._date);
+    const kind = record._kind === 'notebook' ? ' · 過去メモ' : '';
+    result.replaceChildren(element('p', 'starter-kicker', `${pick.label}なら、まずこの作例`),
+      heading, element('p', 'starter-meta', `${record._authorName} · ${dateRange}${kind}`), why, condition, actions, reselect);
+    result.hidden = false;
+    if (scroll) {
+      byId('start-here').open = true;
+      const url = new URL(window.location.href);
+      url.hash = 'starter-result';
+      window.history.replaceState(null, '', url);
+      result.scrollIntoView({behavior: 'instant', block: 'start'});
+      heading.focus({preventScroll: true});
+    }
+    updateUrl();
+  }
   function showRecord(id, goingBack = false) {
     const record = recordMap.get(id);
     if (!record) return;
@@ -449,6 +496,7 @@
     if (!pathMap.has(id)) return;
     if (byId('record-dialog').open) byId('record-dialog').close();
     selectedPath = id;
+    byId('start-here').open = false;
     switchView('paths', true);
   }
   function renderPaths() {
@@ -558,6 +606,11 @@
     });
     detail.replaceChildren(back, heading, element('p', 'path-description', selected.intro), choice,
       element('p', 'path-reading-note', '日付順の記録です。隣り合うだけでは改良・派生を意味しません。「元になった記録」から参考関係をたどれます。'), steps);
+    if (starterMap.get(selectedStarter)?.path_id === selected.id) {
+      const returnToStarter = element('a', 'starter-return', '← はじめの作例に戻る');
+      returnToStarter.href = '#starter-result';
+      detail.prepend(returnToStarter);
+    }
   }
   function filteredRecords() {
     const terms = normalize(fields.q.value).split(/\s+/).filter(Boolean);
@@ -690,6 +743,20 @@
   byId('reset-filters').addEventListener('click', resetFilters);
   byId('empty-reset').addEventListener('click', () => { resetFilters(); fields.q.focus(); });
   byId('load-more').addEventListener('click', () => { visibleLimit += pageSize; refresh(false); });
+  for (const pick of starterPicks) {
+    const button = element('button', 'starter-choice');
+    button.type = 'button';
+    button.dataset.starter = pick.id;
+    button.setAttribute('aria-pressed', 'false');
+    button.setAttribute('aria-controls', 'starter-result');
+    button.append(element('strong', '', pick.label), element('span', '', pick.description));
+    button.addEventListener('click', () => showStarter(pick.id, true));
+    byId('starter-choices').append(button);
+  }
+  if (selectedStarter) {
+    showStarter(selectedStarter);
+    if (!selectedPath && !focusedRecord) byId('start-here').open = true;
+  }
   refresh(false);
   switchView(readingView);
   if (focusedRecord) showRecord(focusedRecord);
